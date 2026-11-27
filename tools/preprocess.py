@@ -1,7 +1,7 @@
 """전처리 칸 ②③ — 시험지·해설지 PDF 의 글자 층에서 AI 없이 뽑을 수 있는 것을 모두 뽑는다 (docs/graph-plan.md).
 
 뽑는 것 (문항마다)
-- 번호, 쪽, 문항 영역(쪽 비율 좌표), 배점 [n점], 선택형/단답형, 한글 발문(글자 층 — 수식은 빠져 있음)
+- 번호, 쪽, 문항 영역(쪽 비율 좌표), 배점 [n점], 선택형/단답형, 글자 층 글(한글 + 해독한 수식 글자, 수식 모양은 없음)
 - 문항 하나만 자른 그림 (q01.png …) — 전사 팀원은 쪽 전체 대신 이것만 본다
 - 해설지 정답표의 정답, 해설의 [출제의도] 문구 (분류 후보를 좁히는 힌트)
 
@@ -18,6 +18,9 @@ import sys
 from pathlib import Path
 
 import pymupdf as fitz
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import hwpeq  # noqa: E402
 
 # 한글 수식 글꼴(HyhwpEQ)은 숫자를 사용자 영역 코드로 넣는다: U+E034~E03C = 1~9, U+E03D = 0
 # (2026-11-28, 검수된 단답형 정답과 맞춰 확인). 해설지 정답표의 단답형 정답이 이 코드로 들어 있다.
@@ -86,8 +89,20 @@ def column_box(page, col):
     return x0, x1, max(l[3] for l in ls)
 
 
+def lift_tops(doc, starts):
+    """문항 윗경계를 번호 줄이 아니라 그 줄에 붙은 수식의 맨 위로 (분수 분자·지수가 번호 줄보다 위에 있음)."""
+    for s in starts:
+        page = doc[s["page"]]
+        mid = col_split(page)
+        near = [l[1] for l in page_lines(page) if (l[0] < mid) == (s["col"] == 0)
+                and s["y"] - 20 <= l[1] < s["y"] and l[3] >= s["y"] - 12
+                and any(0xE000 <= ord(c) <= 0xF8FF for c in l[4])]  # 수식 글꼴 줄만 (머리말·쪽 번호 제외)
+        s["y"] = min([s["y"], *near])
+
+
 def cut_problems(doc, starts):
     """문항 영역: 시작 줄부터 같은 단의 다음 문항 시작 전(또는 단 끝)까지."""
+    lift_tops(doc, starts)
     probs = []
     for i, s in enumerate(starts):
         page = doc[s["page"]]
@@ -98,6 +113,10 @@ def cut_problems(doc, starts):
         nxt = starts[i + 1] if i + 1 < len(starts) else None
         same = nxt and nxt["page"] == s["page"] and nxt["col"] == s["col"]
         y1 = nxt["y"] - 4 if same else cy1 + 4
+        # 시험지 끝 안내문('※ 확인 사항 …')은 문항이 아니다
+        tail = [l[1] for l in page_lines(page) if "확인 사항" in l[4] and l[1] > s["y"] and cx0 - 10 <= l[0] <= cx1]
+        if tail:
+            y1 = min(y1, min(tail) - 4)
         rect = fitz.Rect(cx0 - 6, s["y"] - 6, cx1 + 6, y1)
         text = page.get_text("text", clip=rect)
         pts = re.findall(r"\[\s*(\d)\s*점\s*\]", text)
@@ -109,7 +128,7 @@ def cut_problems(doc, starts):
                     round((rect.x1 - r.x0) / r.width, 4), round((rect.y1 - r.y0) / r.height, 4)],
             "points": int(pts[-1]) if pts else None,
             "type": "선택형" if sum(c in text for c in CIRCLED) >= 4 else "단답형",
-            "text": " ".join(text.split()),
+            "text": " ".join(hwpeq.decode(text).split()),  # 수식 글자도 보통 글자로 (모양은 없음)
             "_rect": rect,
         })
     return probs
