@@ -55,6 +55,9 @@ def exam_month(it: dict) -> tuple[int, int] | None:
         m2 = re.search(r"(\d{1,2})월", t)
         if m2:
             return y, int(m2.group(1))
+    m = re.search(r"(\d{1,2})월", t)  # "고3 9월 모평(평가원) 미적분" 처럼 연도가 없으면 EBSi 목록의 연도 칸
+    if m and re.fullmatch(r"\d{4}", str(it.get("year", ""))):
+        return int(it["year"]), int(m.group(1))
     return None
 
 
@@ -99,6 +102,8 @@ def place(out: Path, dry: bool) -> dict:
         return res
     used = set()
     for it in json.loads(manifest.read_text(encoding="utf-8")):
+        if "짝수형" in it.get("title", ""):  # 수능 짝수형은 홀수형과 문항이 같고 순서만 다름 → 홀수형만 받는다
+            continue
         base = inbox_name(it)
         if not base:
             res["이름 못 정함"].append(it.get("title", "?"))
