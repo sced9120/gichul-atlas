@@ -1,0 +1,61 @@
+# EBSi 기출 자동 받기 — 매주 일요일 밤 22:17(서울), 밤 기출 분석(00시) 전에 새 시험지를 inbox/ 에 넣는다.
+# 하는 일은 tools/ebsi_auto.py 설명 참고. 로그인 쿠키는 저장소 비밀 값 EBSI_COOKIE (선생님이 넣음).
+# 실패하면 GitHub 가 저장소 주인에게 메일을 보낸다 — 대개 쿠키 만료이니 비밀 값을 새로 넣으면 된다.
+name: EBSi 기출 자동 받기
+
+on:
+  schedule:
+    - cron: "17 13 * * 0" # UTC 일요일 13:17 = 서울 일요일 22:17
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "목록만 보기 (아무것도 받지 않음)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: download-ebsi
+  cancel-in-progress: false
+
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 목록만 보기 (수동 실행에서 dry_run 을 켰을 때)
+      - name: 목록만 보기
+        if: github.event_name == 'workflow_dispatch' && inputs.dry_run
+        env:
+          EBSI_COOKIE: ${{ secrets.EBSI_COOKIE }}
+        run: python3 tools/ebsi_auto.py --dry-run
+
+      # 받기 → inbox 이름으로 넣기 → 진행 기록 갱신. 받기가 실패해도 받은 것까지는 커밋한 뒤 실패로 끝낸다(메일 알림).
+      - name: 받아서 inbox 에 넣기
+        if: github.event_name == 'schedule' || !inputs.dry_run
+        env:
+          EBSI_COOKIE: ${{ secrets.EBSI_COOKIE }}
+        run: |
+          set +e
+          python3 tools/ebsi_auto.py
+          code=$?
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add inbox analysis-team/ebsi-backfill.json
+          if git diff --cached --quiet; then
+            echo "새로 받은 시험지 없음"
+          else
+            git commit -m "EBSi 기출 자동 추가 [자동]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          exit $code

@@ -143,6 +143,9 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true", help="목록만 확인")
     ap.add_argument("--cookie", help='로그인이 필요할 때 브라우저의 쿠키 문자열 ("a=b; c=d")')
     a = ap.parse_args()
+    # GitHub Actions 에서는 비밀 값 EBSI_COOKIE 를 환경 변수로 받는다 (명령줄에 쿠키가 드러나지 않게)
+    import os
+    a.cookie = a.cookie or os.environ.get("EBSI_COOKIE") or None
 
     out = Path(a.out)
     print(f"EBSi 수학 기출 {a.y0}~{a.y1}, {', '.join(a.grades)} → {out}")
