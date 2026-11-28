@@ -1859,8 +1859,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/261103_미적분-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/261103_미적분.pdf"
+   "status": "done",
+   "pdf": "inbox/261103_미적분.pdf",
+   "finished_at": "2026-11-28T14:46+09:00"
   },
   {
    "id": "kice-2027-11-geom",

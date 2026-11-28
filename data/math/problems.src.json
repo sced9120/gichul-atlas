@@ -23836,5 +23836,281 @@
   ],
   "stem": "모든 항이 양수인 수열 $\\{a_n\\}$이 있다. 모든 자연수 $n$에 대하여\n$a_n = a_{n+6} = a_{n+9}$\n이고, 다음 조건이 성립한다.\n(가) $3a_5 + 2a_6 + 3a_{10} = 11$\n(나) $\\sum_{k=1}^{20} a_k = 26$, $\\sum_{k=1}^{35} \\log_2 a_k = -10$\n$\\sum_{k=1}^{40} \\frac{1}{a_k a_{k+1}}$의 값을 구하시오.",
   "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2027-11-calc-q23",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 11,
+   "grade": "고3",
+   "no": 23,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "로그함수의 극한",
+   "e의 정의"
+  ],
+  "stem": "$\\lim_{x \\to 0} \\frac{\\ln(1-3x)}{x}$ 의 값은?",
+  "outOfCurriculum": false,
+  "choices": [
+   "$-3$",
+   "$-1$",
+   "$0$",
+   "$1$",
+   "$3$"
+  ]
+ },
+ {
+  "id": "kice-2027-11-calc-q24",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 11,
+   "grade": "고3",
+   "no": 24,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "적분법",
+  "standards": [
+   "[12미적Ⅱ-03-03]",
+   "[12미적Ⅱ-03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "부분적분법",
+   "삼각함수의 정적분"
+  ],
+  "stem": "$\\int_{0}^{\\pi} x \\sin 4x dx$ 의 값은?",
+  "outOfCurriculum": false,
+  "choices": [
+   "$-\\pi$",
+   "$-\\frac{3\\pi}{4}$",
+   "$-\\frac{\\pi}{2}$",
+   "$-\\frac{\\pi}{4}$",
+   "$0$"
+  ]
+ },
+ {
+  "id": "kice-2027-11-calc-q25",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 11,
+   "grade": "고3",
+   "no": 25,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-03]",
+   "[12미적Ⅱ-01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "등비수열의 극한",
+   "수열의 극한의 성질"
+  ],
+  "stem": "등비수열 $\\{a_{n}\\}$에 대하여 $\\lim_{n \\to \\infty} \\frac{a_{2n}+a_{n}}{3 \\times 4^{n-1}}=1$ 일 때, $a_{4}$의 값은?",
+  "outOfCurriculum": false,
+  "choices": [
+   "$12$",
+   "$14$",
+   "$16$",
+   "$18$",
+   "$20$"
+  ]
+ },
+ {
+  "id": "kice-2027-11-calc-q26",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 11,
+   "grade": "고3",
+   "no": 26,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "적분법",
+  "standards": [
+   "[12미적Ⅱ-03-06]",
+   "[12미적Ⅱ-03-03]",
+   "[12미적Ⅱ-03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "입체도형의 부피",
+   "부분적분법",
+   "지수·삼각함수의 정적분"
+  ],
+  "stem": "그림과 같이 곡선 $y=\\sqrt{(2x+1)e^{x}+\\sin \\pi x}$ $(x \\geq 0)$과 $x$축, $y$축 및 직선 $x=2$로 둘러싸인 부분을 밑면으로 하는 입체도형이 있다. 이 입체도형을 $x$축에 수직인 평면으로 자른 단면이 모두 정삼각형일 때, 이 입체도형의 부피는?",
+  "outOfCurriculum": false,
+  "choices": [
+   "$\\frac{\\sqrt{3}(3e^{2}-2)}{8}$",
+   "$\\frac{\\sqrt{3}(3e^{2}+1)}{8}$",
+   "$\\frac{\\sqrt{3}(3e^{2}+4)}{8}$",
+   "$\\frac{\\sqrt{3}(3e^{2}-2)}{4}$",
+   "$\\frac{\\sqrt{3}(3e^{2}+1)}{4}$"
+  ],
+  "figure": "images/kice-2027-11-calc-q26-fig.png",
+  "figureWidthMm": 60
+ },
+ {
+  "id": "kice-2027-11-calc-q27",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 11,
+   "grade": "고3",
+   "no": 27,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-07]",
+   "[12미적Ⅱ-02-08]",
+   "[12미적Ⅱ-02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "음함수의 미분법",
+   "곡선의 접선의 방정식"
+  ],
+  "stem": "양수 $a$에 대하여 곡선 $C: a^{2}x^{2}+axy+e^{y^{2}-1}=7$과 직선 $y=1$이 만나는 서로 다른 두 점을 P, Q라 하자. 곡선 $C$ 위의 점 P에서의 접선과 곡선 $C$ 위의 점 Q에서의 접선이 만나는 점을 R이라 할 때, 삼각형 PQR의 넓이는 5이다. $a$의 값은?",
+  "outOfCurriculum": false,
+  "choices": [
+   "$\\frac{5}{2}$",
+   "$\\frac{25}{8}$",
+   "$\\frac{25}{6}$",
+   "$\\frac{25}{4}$",
+   "$\\frac{25}{2}$"
+  ]
+ },
+ {
+  "id": "kice-2027-11-calc-q28",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 11,
+   "grade": "고3",
+   "no": 28,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-05]",
+   "[12미적Ⅱ-02-07]",
+   "[12미적Ⅱ-02-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "합성함수의 미분법",
+   "역함수의 미분법",
+   "지수함수의 미분"
+  ],
+  "stem": "역함수를 갖는 함수 $f(x)=axe^{-bx}+x$ $(0<a<e^2, b>0)$과 실수 전체의 집합에서 미분가능한 함수 $g(x)$에 대하여 다음 조건이 성립한다.\n(가) 모든 실수 $x$에 대하여 $f\\left(x-g(x)\\right)=x$이다.\n(나) $g(x)=\\frac{1}{b}$인 양수 $x$의 개수는 1이다.\n$g(k)=\\frac{1}{b}$인 양수 $k$에 대하여 $f(k)=k+1$일 때, $g(k)+g'(k+1)$의 값은? (단, $\\lim_{x \\to \\infty} xe^{-x}=0$이고, $a$와 $b$는 상수이다.)",
+  "outOfCurriculum": false,
+  "choices": [
+   "$\\frac{e^2-e-1}{2(e+1)}$",
+   "$\\frac{e(e-1)}{2(e+1)}$",
+   "$\\frac{e^2-5}{2(e-1)}$",
+   "$\\frac{(e+1)(e-2)}{2(e-1)}$",
+   "$\\frac{e^2-3}{2(e-1)}$"
+  ]
+ },
+ {
+  "id": "kice-2027-11-calc-q29",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 11,
+   "grade": "고3",
+   "no": 29,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-03]",
+   "[12미적Ⅱ-01-04]",
+   "[12미적Ⅱ-01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 12,
+  "concepts": [
+   "등비수열의 극한",
+   "급수의 발산",
+   "수열의 극한의 성질"
+  ],
+  "stem": "자연수 $k$에 대하여 수열 $\\{a_n\\}$의 일반항은\n$a_n=\\frac{6\\times(8k)^n}{(k^2+15)^n+10}+2k-15$\n이고, 수열 $\\{b_n\\}$은 모든 자연수 $n$에 대하여\n$b_n=1$ ($(a_n-1)\\times(a_{n+1}+1)<0$인 경우)\n$b_n=0$ (그 외의 경우)\n이다. 급수 $\\sum_{n=1}^{\\infty} b_n$이 발산하도록 하는 모든 자연수 $k$의 값의 합을 구하시오.",
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2027-11-calc-q30",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 11,
+   "grade": "고3",
+   "no": 30,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "적분법",
+  "standards": [
+   "[12미적Ⅱ-03-02]",
+   "[12미적Ⅱ-03-01]",
+   "[12미적Ⅰ-02-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 75,
+  "concepts": [
+   "치환적분법",
+   "삼각함수의 정적분",
+   "미분가능성"
+  ],
+  "stem": "실수 전체의 집합에서 미분가능한 함수 $f(x)$에 대하여 다음 조건이 성립한다.\n(가) 모든 실수 $x$에 대하여\n$|f(x)|=|\\sin x|\\left(\\sqrt{1+3\\cos^2 x}-1\\right)$\n이다.\n(나) $\\int_{0}^{2\\pi} f(x)dx>0$, $\\int_{\\frac{\\pi}{2}}^{\\frac{3\\pi}{2}} xf(x)dx>0$\n$\\int_{0}^{2\\pi} f(x)\\cos x dx+\\int_{\\frac{\\pi}{2}}^{\\pi} f(x)\\cos x dx=\\alpha$라 할 때, $90\\times \\alpha$의 값을 구하시오.",
+  "outOfCurriculum": false
  }
 ]
