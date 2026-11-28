@@ -6,6 +6,8 @@
  * 서버·AI 없이 브라우저에서 그린다. 수식·밑줄 변환은 호출하는 쪽(app.js)이 넘긴다.
  */
 
+import { choiceLayoutOf } from './layout.mjs?v=20261128c';
+
 const MARK = ['①', '②', '③', '④', '⑤'];
 export const PER_PAGE = 4;
 const PER_COL = PER_PAGE / 2;
@@ -24,7 +26,8 @@ export function problemHtml(p, no, { runs, esc, data }) {
   let ch = '';
   if (p.choiceRuns) {
     const items = p.choiceRuns.map((r, k) => `<div class="pp-c"><span class="pp-m">${MARK[k]}</span>${runs(r)}</div>`).join('');
-    ch = `<div class="pp-ch${p.choiceLayout === 'grid3' ? ' g3' : ''}">${items}</div>`;
+    const lay = choiceLayoutOf(p);
+    ch = `<div class="pp-ch${lay === 'row5' ? ' r5' : lay === 'grid3' ? ' g3' : ''}">${items}</div>`;
   }
   return `<div class="pp-prob"><div class="pp-stem"><b class="pp-no">${no}.</b> ${runs(p.stemRuns)} <span class="pp-pt">[${fmtPts(p.points)}점]</span></div>${fig}${ch}${src}</div>`;
 }
@@ -39,14 +42,17 @@ export function sheetHtml(items, { title, includeAnswers, runs, esc, data, tools
   const pages = [];
   for (let s = 0; s < items.length; s += PER_PAGE) pages.push(items.slice(s, s + PER_PAGE));
   const total = pages.length + (includeAnswers ? 1 : 0);
+  const first = items[0];
+  const label = first && first.type === '선택형' ? '5지선다형' : '단답형';
+  // 수능 시험지: 첫 쪽은 위에 시험 이름, 아래에 [제 2 교시] [수학 영역] [홀수형]. 다음 쪽은 쪽 번호 · 수학 영역 · 홀수형
   const head = n => n === 1
-    ? `<header class="pp-top first"><span class="pp-exam">${esc(title)}</span><b class="pp-subj">${SUBJECT}</b></header>`
-    : `<header class="pp-top"><span></span><b class="pp-subj sm">${SUBJECT}</b></header>`;
-  const foot = n => `<footer class="pp-foot"><span>${SUBJECT}</span><b>${n}</b><span class="pp-of">${n} / ${total}</span></footer>`;
+    ? `<header class="pp-top first"><div class="pp-name">${esc(title)}</div><div class="pp-row"><span class="pp-pill">제 2 교시</span><b class="pp-subj">${SUBJECT}</b><span class="pp-box">홀수형</span></div></header>`
+    : `<header class="pp-top"><b class="pp-pg">${n}</b><b class="pp-subj sm">${SUBJECT}</b><span class="pp-box sm">홀수형</span></header>`;
+  const foot = n => `<footer class="pp-foot"><span class="pp-pn"><b>${n}</b><i>/</i><b>${total}</b></span></footer>`;
 
   const html = pages.map((page, pi) => {
     const cols = [page.slice(0, PER_COL), page.slice(PER_COL)].map((col, ci) =>
-      `<div class="pp-col">${col.map((p, k) => {
+      `<div class="pp-col">${pi === 0 && ci === 0 ? `<div class="pp-label">${label}</div>` : ''}${col.map((p, k) => {
         const idx = pi * PER_PAGE + ci * PER_COL + k;
         const t = tools ? `<div class="pp-tools" data-id="${esc(p.id)}"><button type="button" data-act="up" aria-label="앞으로">↑</button><button type="button" data-act="down" aria-label="뒤로">↓</button><button type="button" data-act="del" aria-label="시험지에서 빼기">×</button></div>` : '';
         return `<div class="pp-blk" data-pv="${idx}">${t}${problemHtml(p, idx + 1, { runs, esc, data })}</div>`;
@@ -60,7 +66,7 @@ export function sheetHtml(items, { title, includeAnswers, runs, esc, data, tools
       lines.push(`<div class="pp-ansrow">${items.slice(i, i + 5).map((p, k) => `<span>${i + k + 1}. <b>${answerText(p)}</b></span>`).join('')}</div>`);
     }
     pages.push(null);
-    html.push(`<div class="pp-wrap"><section class="pp-page" aria-label="정답">${head(2)}<div class="pp-ans"><h3>정답</h3>${lines.join('')}</div>${foot(total)}</section></div>`);
+    html.push(`<div class="pp-wrap"><section class="pp-page" aria-label="정답">${head(total)}<div class="pp-ans"><h3>정답</h3>${lines.join('')}</div>${foot(total)}</section></div>`);
   }
   return html.join('');
 }

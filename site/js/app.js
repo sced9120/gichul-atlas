@@ -1,5 +1,5 @@
-import { buildExamHwpx, sortProblems } from './exam-hwpx.mjs?v=20261128b';
-import { sheetHtml, singleHtml } from './paper.mjs?v=20261128b';
+import { buildExamHwpx, sortProblems } from './exam-hwpx.mjs?v=20261128c';
+import { sheetHtml, singleHtml } from './paper.mjs?v=20261128c';
 
 const $ = id => document.getElementById(id);
 const AREA = 'math';

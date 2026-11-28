@@ -12,6 +12,8 @@
  *   saveAs(new Blob([bytes], { type: 'application/hwp+zip' }), '기출문항지.hwpx');
  */
 
+import { choiceLayoutOf } from './layout.mjs?v=20261128c';
+
 const MARK = ['①', '②', '③', '④', '⑤'];
 const HWP_PER_MM = 7200 / 25.4;
 
@@ -34,12 +36,12 @@ export function sortProblems(list) {
 export async function buildExamHwpx({ JSZip, template, style: S, problems, loadImage, options = {} }) {
   const opt = {
     title: '수학 기출 문항지',
-    subtitle: '이름 :                    학번 :              ',
+    subtitle: '제 2 교시　　　　　수학 영역　　　　　홀수형',
     includeAnswers: true,
     sort: true,
-    notes: ['※ 문항 번호는 1번부터 다시 매겼습니다.', '※ 문항마다 원래 시험의 출처를 적었습니다.', '※ 정답은 마지막 단에 있습니다.'],
-    footerLeft: '각 문항의 출처는 문항 아래에 적혀 있습니다.',
-    footerRight: '수학 영역 · ',
+    notes: ['5지선다형', '※ 문항 번호는 1번부터 다시 매겼습니다. 출처는 문항 아래에 있습니다.', '※ 정답은 마지막 단에 있습니다.'],
+    footerLeft: '',
+    footerRight: '',
     ...options,
   };
   const items = opt.sort ? sortProblems(problems) : [...problems];
@@ -155,7 +157,13 @@ export async function buildExamHwpx({ JSZip, template, style: S, problems, loadI
         inner.push(para(S.figurePara, run(S.choiceChar, picXml(binId, w, h))));
       }
       if (p.choiceRuns) {
-        if (p.choiceLayout === 'grid3') {
+        const layout = choiceLayoutOf(p);
+        if (layout === 'row5') {
+          // 수능 시험지처럼 ①~⑤ 를 한 줄에 5칸으로
+          const w5 = Math.floor(S.blockWidth / 5);
+          inner.push(para(S.tablePara,
+            run(S.choiceChar, table([p.choiceRuns.map((runs, k) => choiceCell(k, runs))], Array(5).fill(w5), { margin: [60, 0, S.choiceTable.cellMargin[2], S.choiceTable.cellMargin[3]] }))));
+        } else if (layout === 'grid3') {
           const cells = p.choiceRuns.map((runs, k) => choiceCell(k, runs));
           const emptyCell = para(S.choicePara, run(S.choiceChar, ''));
           inner.push(para(S.tablePara,
@@ -195,6 +203,11 @@ export async function buildExamHwpx({ JSZip, template, style: S, problems, loadI
   section = section.replace('</hs:sec>', out.join('') + '</hs:sec>');
   // 수능 시험지처럼 가운데 단 구분선을 실선으로 (양식은 점선)
   section = section.replace(/(<hp:colLine\s+type=)"DASH"/, '$1"SOLID"');
+  // 수능 시험지처럼 꼬리말 "쪽 / 전체 쪽", 윗단 상자는 실선
+  const pageCount = Math.ceil(items.length / S.perPage) + (opt.includeAnswers ? 1 : 0);
+  section = section.replace(/(<\/hp:autoNum><\/hp:ctrl>)<hp:t\/>/, `$1<hp:t> / ${pageCount}</hp:t>`);
+  section = section.replace(/(<hp:tbl id="1536275200"[^>]*?)borderFillIDRef="5"/, '$1borderFillIDRef="6"')
+    .replace(/(<hp:tbl id="1536275200"[\s\S]*?<hp:tc [^>]*?)borderFillIDRef="7"/, '$1borderFillIDRef="6"');
   // 글자를 바꾼 문단에 옛 줄 배치 정보(linesegarray)가 남으면 한글이 "문서가 손상되었거나 변조되었을 가능성" 경고를 띄운다.
   // 줄 배치는 한글이 열 때 다시 계산하므로 통째로 지운다.
   section = section.replace(/<hp:linesegarray>[\s\S]*?<\/hp:linesegarray>|<hp:linesegarray\s*\/>/g, '');
