@@ -84,3 +84,17 @@
 {"at": "2026-11-28T14:34+09:00", "exam": "edu-2026-10-g2", "role": "solve", "level": "haiku", "problems": 1, "sec": 23, "in": 321, "out": 21, "unit": "chars"}
 {"at": "2026-11-28T14:35+09:00", "exam": "edu-2026-10-g2", "role": "classify", "level": "opus-low", "problems": 1, "sec": 27, "in": 5207, "out": 169, "unit": "chars"}
 {"at": "2026-11-28T14:35+09:00", "exam": "edu-2026-10-g2", "role": "orbit", "level": "opus-low", "problems": 1, "sec": 33, "in": 1620, "out": 155, "unit": "chars"}
+{"at": "2026-11-28T14:38+09:00", "exam": "kice-2027-11-common", "role": "transcribe", "level": "sonnet-low", "problems": 5, "sec": 57, "in": 2006, "out": 836, "unit": "chars"}
+{"at": "2026-11-28T14:38+09:00", "exam": "kice-2027-11-common", "role": "transcribe", "level": "sonnet-low", "problems": 5, "sec": 55, "in": 2100, "out": 995, "unit": "chars"}
+{"at": "2026-11-28T14:38+09:00", "exam": "kice-2027-11-common", "role": "transcribe", "level": "sonnet-low", "problems": 5, "sec": 63, "in": 2630, "out": 1694, "unit": "chars"}
+{"at": "2026-11-28T14:38+09:00", "exam": "kice-2027-11-common", "role": "transcribe", "level": "sonnet-low", "problems": 5, "sec": 61, "in": 2657, "out": 1768, "unit": "chars"}
+{"at": "2026-11-28T14:38+09:00", "exam": "kice-2027-11-common", "role": "transcribe", "level": "sonnet-low", "problems": 2, "sec": 33, "in": 1675, "out": 707, "unit": "chars"}
+{"at": "2026-11-28T14:40+09:00", "exam": "kice-2027-11-common", "role": "solve", "level": "haiku", "problems": 10, "sec": 41, "in": 2236, "out": 202, "unit": "chars"}
+{"at": "2026-11-28T14:40+09:00", "exam": "kice-2027-11-common", "role": "solve", "level": "haiku", "problems": 10, "sec": 65, "in": 3793, "out": 215, "unit": "chars"}
+{"at": "2026-11-28T14:40+09:00", "exam": "kice-2027-11-common", "role": "solve", "level": "haiku", "problems": 2, "sec": 81, "in": 869, "out": 47, "unit": "chars"}
+{"at": "2026-11-28T14:40+09:00", "exam": "kice-2027-11-common", "role": "classify", "level": "opus-low", "problems": 10, "sec": 33, "in": 7501, "out": 1470, "unit": "chars"}
+{"at": "2026-11-28T14:40+09:00", "exam": "kice-2027-11-common", "role": "classify", "level": "opus-low", "problems": 10, "sec": 35, "in": 9086, "out": 1589, "unit": "chars"}
+{"at": "2026-11-28T14:40+09:00", "exam": "kice-2027-11-common", "role": "classify", "level": "opus-low", "problems": 2, "sec": 29, "in": 5115, "out": 426, "unit": "chars"}
+{"at": "2026-11-28T14:41+09:00", "exam": "kice-2027-11-common", "role": "orbit", "level": "opus-low", "problems": 8, "sec": 41, "in": 5397, "out": 599, "unit": "chars"}
+{"at": "2026-11-28T14:41+09:00", "exam": "kice-2027-11-common", "role": "orbit", "level": "opus-low", "problems": 8, "sec": 43, "in": 6535, "out": 621, "unit": "chars"}
+{"at": "2026-11-28T14:41+09:00", "exam": "kice-2027-11-common", "role": "orbit", "level": "opus-low", "problems": 6, "sec": 37, "in": 6038, "out": 515, "unit": "chars"}
