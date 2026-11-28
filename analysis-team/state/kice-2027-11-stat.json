@@ -1,0 +1,474 @@
+{
+ "exam": "kice-2027-11-stat",
+ "started": "2026-11-28T14:49+09:00",
+ "problems": {
+  "23": {
+   "id": "kice-2027-11-stat-q23",
+   "no": 23,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, 2^7=128 ③, 중복순열 분류 적합"
+   ],
+   "image": "analysis-team/work/kice-2027-11-stat/q23.png",
+   "page": 9,
+   "box": [
+    0.0973,
+    0.2272,
+    0.5197,
+    0.2882
+   ],
+   "text": "23. 2개의 문자 a, b 중에서 중복을 허용하여 7개를 택해 일렬로 나열하는 경우의 수는? [2점] ①120 ②124 ③128 ④132 ⑤136",
+   "type": "선택형",
+   "points": 2,
+   "key_answer": 3,
+   "intent": "중복순열을 이용하여 주 어진 조건을 만족시키는 경우의 수를 구 할 수 있는가?",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "2개의 문자 $a$, $b$ 중에서 중복을 허용하여 7개를 택해 일렬로 나열하는 경우의 수는?",
+   "choices": [
+    "120",
+    "124",
+    "128",
+    "132",
+    "136"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 3,
+   "answer": 3,
+   "subject": "확률과 통계",
+   "unit": "경우의 수",
+   "standards": [
+    "[12확통01-01]"
+   ],
+   "concepts": [
+    "중복순열"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "24": {
+   "id": "kice-2027-11-stat-q24",
+   "no": 24,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, 1/2+5/12-3/4=1/6 ②, 덧셈정리 분류 적합"
+   ],
+   "image": "analysis-team/work/kice-2027-11-stat/q24.png",
+   "page": 9,
+   "box": [
+    0.5114,
+    0.1894,
+    0.9215,
+    0.9399
+   ],
+   "text": "20 24. 두 사건 A, B에 대하여 P(A∪B)=4 3, P(A)=2 1, P(B)= 12 5 일 때, P(A∩B)의 값은? [3점] ① 12 1 ②6 1 ③4 1 ④3 1 ⑤ 12 5 이 문제지에 관한 저작권은 한국교육과정평가원에 있습니다.",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 2,
+   "intent": "확률의 덧셈정리를 이용 하여 확률을 구할 수 있는가?",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "두 사건 $A$, $B$에 대하여\n$\\mathrm{P}(A \\cup B)=\\frac{3}{4}$, $\\mathrm{P}(A)=\\frac{1}{2}$, $\\mathrm{P}(B)=\\frac{5}{12}$\n일 때, $\\mathrm{P}(A \\cap B)$의 값은?",
+   "choices": [
+    "$\\frac{1}{12}$",
+    "$\\frac{1}{6}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{5}{12}$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 0.9623,
+   "missing": "0224",
+   "extra": "",
+   "solved": 2,
+   "answer": 2,
+   "subject": "확률과 통계",
+   "unit": "확률",
+   "standards": [
+    "[12확통02-02]"
+   ],
+   "concepts": [
+    "확률의 덧셈정리"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "대조 0.9623",
+    "경계·교육과정"
+   ]
+  },
+  "25": {
+   "id": "kice-2027-11-stat-q25",
+   "no": 25,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, n·(2/9)=16→n=72, E=48, 합 120 ⑤"
+   ],
+   "image": "analysis-team/work/kice-2027-11-stat/q25.png",
+   "page": 10,
+   "box": [
+    0.0973,
+    0.1287,
+    0.5197,
+    0.2016
+   ],
+   "text": "25. 확률변수 X가 이항분포 B(n,3 2)를 따르고 σ(X)=4일 때, n+E(X)의 값은? [3점] ①100 ②105 ③110 ④115 ⑤120 2",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 5,
+   "intent": "이항분포의 평균과 분산 을 이용하여 문제를 해결할 수 있는가? 14",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "확률변수 $X$가 이항분포 $\\mathrm{B}\\left(n, \\frac{2}{3}\\right)$를 따르고 $\\sigma(X)=4$일 때, $n+\\mathrm{E}(X)$의 값은?",
+   "choices": [
+    "100",
+    "105",
+    "110",
+    "115",
+    "120"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 0.9896,
+   "missing": "2",
+   "extra": "",
+   "solved": 5,
+   "answer": 5,
+   "subject": "확률과 통계",
+   "unit": "통계",
+   "standards": [
+    "[12확통03-03]"
+   ],
+   "concepts": [
+    "이항분포의 평균",
+    "이항분포의 표준편차"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "26": {
+   "id": "kice-2027-11-stat-q26",
+   "no": 26,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, ab<5 8가지·ab>28 3가지 제외 25/36 ⑤"
+   ],
+   "image": "analysis-team/work/kice-2027-11-stat/q26.png",
+   "page": 10,
+   "box": [
+    0.5114,
+    0.1345,
+    0.9215,
+    0.9399
+   ],
+   "text": "20 26. 한 개의 주사위를 두 번 던져 나오는 눈의 수를 차례로 a, b라 하자. 5≤a× b≤28일 확률은? [3점] ①4 1 ② 36 13 ③ 36 17 ④ 12 7 ⑤ 36 25 이 문제지에 관한 저작권은 한국교육과정평가원에 있습니다.",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 5,
+   "intent": "수학적 확률을 구할 수 있는가?",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "한 개의 주사위를 두 번 던져 나오는 눈의 수를 차례로 $a$, $b$라 하자. $5 \\leq a \\times b \\leq 28$일 확률은?",
+   "choices": [
+    "$\\frac{1}{4}$",
+    "$\\frac{13}{36}$",
+    "$\\frac{17}{36}$",
+    "$\\frac{7}{12}$",
+    "$\\frac{25}{36}$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 0.9667,
+   "missing": "0226",
+   "extra": "",
+   "solved": 5,
+   "answer": 5,
+   "subject": "확률과 통계",
+   "unit": "확률",
+   "standards": [
+    "[12확통02-01]",
+    "[12확통02-03]"
+   ],
+   "concepts": [
+    "수학적 확률",
+    "여사건의 확률"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "대조 0.9667",
+    "경계·교육과정"
+   ]
+  },
+  "27": {
+   "id": "kice-2027-11-stat-q27",
+   "no": 27,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, x̄=260, 2·1.96σ/8=15.68→σ=32, 292 ①"
+   ],
+   "image": "analysis-team/work/kice-2027-11-stat/q27.png",
+   "page": 11,
+   "box": [
+    0.0973,
+    0.1349,
+    0.5197,
+    0.2818
+   ],
+   "text": "27. 어느 농장에서 생산하는 참외 1개의 무게는 평균이 m이고 표준편차가 σ인 정규분포를 따른다고 한다. 이 농장에서 생산하는 참외 중에서 64개를 임의추출하여 얻은 표본평균의 값이 x일 때, 이를 이용하여 구한 모평균 m에 대한 신뢰도 95%의 신뢰구간이 252.16≤m≤267.84이다. x+σ의 값은? (단, 무게의 단위는 g 이고, Z가 표준정규분포를 따르는 확률변수일 때, P(Z≤1.96)=0.95로 계산한다.) [3점] ①292 ②296 ③300 ④304 ⑤308 2",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 1,
+   "intent": "모평균에 대한 신뢰구간 을 이용하여 문제를 해결할 수 있는가?",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "어느 농장에서 생산하는 참외 1개의 무게는 평균이 $m$이고 표준편차가 $\\sigma$인 정규분포를 따른다고 한다. 이 농장에서 생산하는 참외 중에서 64개를 임의추출하여 얻은 표본평균의 값이 $\\overline{x}$일 때, 이를 이용하여 구한 모평균 $m$에 대한 신뢰도 95%의 신뢰구간이 $252.16 \\leq m \\leq 267.84$이다. $\\overline{x}+\\sigma$의 값은? (단, 무게의 단위는 g이고, $Z$가 표준정규분포를 따르는 확률변수일 때, $\\mathrm{P}(|Z| \\leq 1.96)=0.95$로 계산한다.)",
+   "choices": [
+    "292",
+    "296",
+    "300",
+    "304",
+    "308"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 0.9973,
+   "missing": "2",
+   "extra": "",
+   "solved": 1,
+   "answer": 1,
+   "subject": "확률과 통계",
+   "unit": "통계",
+   "standards": [
+    "[12확통03-07]",
+    "[12확통03-06]",
+    "[12확통03-04]"
+   ],
+   "concepts": [
+    "모평균의 신뢰구간",
+    "표본평균의 분포"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "28": {
+   "id": "kice-2027-11-stat-q28",
+   "no": 28,
+   "node": "done",
+   "level": {
+    "transcribe": 1
+   },
+   "reviews": 1,
+   "history": [
+    "transcribe: sonnet-low → sonnet-medium (자동 대조: 원본에 그래프·도형 그림이 있어 보이는데 figure 가 없음 — 글로 바꿀 수 없는 그림이면 figure )",
+    "orbit#1: PASS  발문·조건·선택지·배점이 원본과 일치하고, 카드 그림 조각이 온전하며, 정답 3이 해설지와 일치하고, 확통 경우의 수 분류가 적절함"
+   ],
+   "image": "analysis-team/work/kice-2027-11-stat/q28.png",
+   "page": 11,
+   "box": [
+    0.5114,
+    0.1287,
+    0.9215,
+    0.9399
+   ],
+   "text": "20 28. 숫자 2 1, 2 1, 1, 1, 1, 2, 2, 2, 4가 하나씩 적혀 있는 9장의 카드를 모두 한 번씩 사용하여 일렬로 나열하려고 한다. 나열된 카드에 적힌 수를 왼쪽에서부터 차례로 x1, x2, ⋯, x9라 할 때, 8 이하의 모든 자연수 k에 대하여 다음 조건이 성립하도록 나열하는 경우의 수는? (단, 같은 수가 적힌 카드끼리는 서로 구별하지 않는다.) [4점] xk× xk+1의 값이 자연수이거나 xk=xk+1이다. ①720 ②760 ③800 ④840 ⑤880 이 문제지에 관한 저작권은 한국교육과정평가원에 있습니다.",
+   "type": "선택형",
+   "points": 4,
+   "key_answer": 3,
+   "intent": "중복조합을 이용하여 경 우의 수를 구할 수 있는가?",
+   "figureHint": true,
+   "feedback": null,
+   "stem": "숫자 $\\frac{1}{2}$, $\\frac{1}{2}$, 1, 1, 1, 2, 2, 2, 4가 하나씩 적혀 있는 9장의 카드를 모두 한 번씩 사용하여 일렬로 나열하려고 한다. 나열된 카드에 적힌 수를 왼쪽에서부터 차례로 $x_1, x_2, \\cdots, x_9$라 할 때, 8 이하의 모든 자연수 $k$에 대하여 다음 조건이 성립하도록 나열하는 경우의 수는? (단, 같은 수가 적힌 카드끼리는 서로 구별하지 않는다.)\n$x_k \\times x_{k+1}$의 값이 자연수이거나 $x_k = x_{k+1}$이다.",
+   "choices": [
+    "720",
+    "760",
+    "800",
+    "840",
+    "880"
+   ],
+   "figure_box": {
+    "x0": 0.065,
+    "y0": 0.246,
+    "x1": 0.925,
+    "y1": 0.287
+   },
+   "figureWidthMm": 60,
+   "figure": "images/kice-2027-11-stat-q28-fig.png",
+   "match": 0.9884,
+   "missing": "0228",
+   "extra": "",
+   "solved": 3,
+   "answer": 3,
+   "subject": "확률과 통계",
+   "unit": "경우의 수",
+   "standards": [
+    "[12확통01-02]",
+    "[12확통01-01]"
+   ],
+   "concepts": [
+    "중복조합",
+    "같은 것이 있는 순열"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "그림",
+    "4점",
+    "경계·교육과정",
+    "사다리 올라감"
+   ]
+  },
+  "29": {
+   "id": "kice-2027-11-stat-q29",
+   "no": 29,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본 표와 일치, V=1 필요, k²=1/(10a²-6a+4) 최대 10/31→41"
+   ],
+   "image": "analysis-team/work/kice-2027-11-stat/q29.png",
+   "page": 12,
+   "box": [
+    0.0973,
+    0.1677,
+    0.5197,
+    0.3309
+   ],
+   "text": "29. 양수 k에 대하여 이산확률변수 X의 확률분포를 표로 나타내면 다음과 같다. X −3k −2k −k k 2k 3k 합계 P(X=x) a2 b a a b a2 1 1≤V(X)≤σ(X)가 성립할 때, k2의 최댓값은 p q이다. p+q의 값을 구하시오. (단, p와 q는 서로소인 자연수이다.) [4점]",
+   "type": "단답형",
+   "points": 4,
+   "key_answer": 41,
+   "intent": "이산확률분포의 평균, 분 산, 표준편차를 이용하여 문제를 해결할 수 있는가?",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "양수 $k$에 대하여 이산확률변수 $X$의 확률분포를 표로 나타내면 다음과 같다.\n$X$: $-3k$, $-2k$, $-k$, $k$, $2k$, $3k$, 합계\n$\\mathrm{P}(X=x)$: $a^2$, $b$, $a$, $a$, $b$, $a^2$, $1$\n$1 \\le \\mathrm{V}(X) \\le \\sigma(X)$가 성립할 때, $k^2$의 최댓값은 $\\frac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
+   "choices": null,
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 41,
+   "answer": 41,
+   "subject": "확률과 통계",
+   "unit": "통계",
+   "standards": [
+    "[12확통03-02]",
+    "[12확통03-01]"
+   ],
+   "concepts": [
+    "이산확률변수의 분산",
+    "이산확률변수의 표준편차",
+    "확률분포의 성질"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "4점",
+    "경계·교육과정"
+   ]
+  },
+  "30": {
+   "id": "kice-2027-11-stat-q30",
+   "no": 30,
+   "node": "done",
+   "level": {
+    "transcribe": 1
+   },
+   "reviews": 1,
+   "history": [
+    "transcribe: sonnet-low → sonnet-medium (자동 대조: 원본에 그래프·도형 그림이 있어 보이는데 figure 가 없음 — 글로 바꿀 수 없는 그림이면 figure )",
+    "orbit#1: PASS  발문·배점이 원본과 일치하고, 주머니 그림 조각이 온전하며, 정답 15가 해설지와 일치하고, 조건부확률·독립시행 분류가 적절함"
+   ],
+   "image": "analysis-team/work/kice-2027-11-stat/q30.png",
+   "page": 12,
+   "box": [
+    0.5114,
+    0.1299,
+    0.9215,
+    0.8122
+   ],
+   "text": "30. 1부터 6까지의 자연수가 하나씩 적힌 6장의 카드가 들어 있는 주머니가 있다. 이 주머니에서 임의로 3장의 카드를 동시에 꺼내어 카드에 적힌 수를 확인하고 다시 넣는 시행을 한다. 이 시행에서 꺼낸 3장의 카드에 적힌 세 수의 합이 3의 배수인 사건을 A, 꺼낸 3장의 카드에 적힌 세 수 중 가장 큰 수가 5 이상인 사건을 B라 하자. 이 시행을 3번 반복할 때, 사건 A가 일어난 횟수를 a, 사건 B가 일어난 횟수를 b라 하자. a+b=4일 때, 3번의 시행 모두에서 6이 적힌 카드가 나올 확률은 p q이다. p+q의 값을 구하시오. (단, p와 q는 서로소인 자연수이다.) [4점]",
+   "type": "단답형",
+   "points": 4,
+   "key_answer": 15,
+   "intent": "조건부확률을 이용하여 확률을 구할 수 있는가?",
+   "figureHint": true,
+   "feedback": null,
+   "stem": "1부터 6까지의 자연수가 하나씩 적힌 6장의 카드가 들어 있는 주머니가 있다. 이 주머니에서 임의로 3장의 카드를 동시에 꺼내어 카드에 적힌 수를 확인하고 다시 넣는 시행을 한다. 이 시행에서 꺼낸 3장의 카드에 적힌 세 수의 합이 3의 배수인 사건을 $A$, 꺼낸 3장의 카드에 적힌 세 수 중 가장 큰 수가 5 이상인 사건을 $B$라 하자.\n이 시행을 3번 반복할 때, 사건 $A$가 일어난 횟수를 $a$, 사건 $B$가 일어난 횟수를 $b$라 하자. $a+b=4$일 때, 3번의 시행 모두에서 6이 적힌 카드가 나올 확률은 $\\frac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
+   "choices": null,
+   "figure_box": {
+    "x0": 0.32,
+    "y0": 0.305,
+    "x1": 0.66,
+    "y1": 0.452
+   },
+   "figureWidthMm": 40,
+   "figure": "images/kice-2027-11-stat-q30-fig.png",
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 15,
+   "answer": 15,
+   "subject": "확률과 통계",
+   "unit": "확률",
+   "standards": [
+    "[12확통02-04]",
+    "[12확통02-05]",
+    "[12확통02-06]"
+   ],
+   "concepts": [
+    "조건부확률",
+    "독립시행의 확률",
+    "확률의 곱셈정리"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "그림",
+    "4점",
+    "경계·교육과정",
+    "사다리 올라감"
+   ]
+  }
+ }
+}

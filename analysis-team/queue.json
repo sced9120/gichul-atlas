@@ -1897,8 +1897,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/261103_확률과통계-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/261103_확률과통계.pdf"
+   "status": "done",
+   "pdf": "inbox/261103_확률과통계.pdf",
+   "finished_at": "2026-11-28T14:53+09:00"
   }
  ]
 }

@@ -112,3 +112,12 @@
 {"at": "2026-11-28T14:48+09:00", "exam": "kice-2027-11-geom", "role": "solve", "level": "haiku", "problems": 8, "sec": 65, "in": 2927, "out": 173, "unit": "chars"}
 {"at": "2026-11-28T14:48+09:00", "exam": "kice-2027-11-geom", "role": "classify", "level": "opus-low", "problems": 8, "sec": 27, "in": 6545, "out": 1230, "unit": "chars"}
 {"at": "2026-11-28T14:49+09:00", "exam": "kice-2027-11-geom", "role": "orbit", "level": "opus-low", "problems": 8, "sec": 31, "in": 6835, "out": 619, "unit": "chars"}
+{"at": "2026-11-28T14:49+09:00", "exam": "kice-2027-11-stat", "role": "transcribe", "level": "sonnet-low", "problems": 5, "sec": 25, "in": 2252, "out": 1314, "unit": "chars"}
+{"at": "2026-11-28T14:49+09:00", "exam": "kice-2027-11-stat", "role": "transcribe", "level": "sonnet-low", "problems": 3, "sec": 29, "in": 2303, "out": 1187, "unit": "chars"}
+{"at": "2026-11-28T14:50+09:00", "exam": "kice-2027-11-stat", "role": "solve", "level": "haiku", "problems": 6, "sec": 33, "in": 1936, "out": 128, "unit": "chars"}
+{"at": "2026-11-28T14:50+09:00", "exam": "kice-2027-11-stat", "role": "classify", "level": "opus-low", "problems": 6, "sec": 27, "in": 5401, "out": 891, "unit": "chars"}
+{"at": "2026-11-28T14:51+09:00", "exam": "kice-2027-11-stat", "role": "orbit", "level": "opus-low", "problems": 6, "sec": 37, "in": 4874, "out": 538, "unit": "chars"}
+{"at": "2026-11-28T14:52+09:00", "exam": "kice-2027-11-stat", "role": "transcribe", "level": "sonnet-medium", "problems": 2, "sec": 35, "in": 2224, "out": 891, "unit": "chars"}
+{"at": "2026-11-28T14:52+09:00", "exam": "kice-2027-11-stat", "role": "solve", "level": "haiku", "problems": 2, "sec": 53, "in": 993, "out": 44, "unit": "chars"}
+{"at": "2026-11-28T14:53+09:00", "exam": "kice-2027-11-stat", "role": "classify", "level": "opus-low", "problems": 2, "sec": 23, "in": 3953, "out": 333, "unit": "chars"}
+{"at": "2026-11-28T14:53+09:00", "exam": "kice-2027-11-stat", "role": "orbit", "level": "opus-low", "problems": 2, "sec": 31, "in": 2848, "out": 247, "unit": "chars"}
