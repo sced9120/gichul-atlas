@@ -27,3 +27,14 @@ console.log(`exam.hwpx ${bytes.length} bytes, ${(performance.now() - t0).toFixed
   if (/linesegarray/.test(sec)) { console.error('실패: section0.xml 에 linesegarray 가 남아 있음'); process.exit(1); }
   console.log('줄 배치 정보 없음 확인');
 }
+
+// 시험지 미리보기(수능 시험지 모양): 한 쪽 4문항·정답 쪽이 만들어지는지
+{
+  const { sheetHtml, singleHtml } = await import('../site/js/paper.mjs');
+  const ctx = { runs: r => (r || []).map(x => x.t ?? x.eq ?? '').join(''), esc: s => String(s), data: '/data/math/' };
+  const html = sheetHtml(problems.slice(0, 3), { title: '시험', includeAnswers: true, ...ctx });
+  const blks = (html.match(/class="pp-blk"/g) || []).length, pages = (html.match(/class="pp-page"/g) || []).length;
+  if (blks !== 3 || pages !== 2 || !html.includes('수학 영역') || !html.includes('정답')) { console.error('실패: 시험지 미리보기', blks, pages); process.exit(1); }
+  if (!singleHtml(problems[0], 1, ctx).includes('pp-one')) { console.error('실패: 단일 문항 미리보기'); process.exit(1); }
+  console.log('시험지 미리보기 확인');
+}

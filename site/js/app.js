@@ -1,4 +1,5 @@
-import { buildExamHwpx, sortProblems } from './exam-hwpx.mjs?v=20261128a';
+import { buildExamHwpx, sortProblems } from './exam-hwpx.mjs?v=20261128b';
+import { sheetHtml, singleHtml } from './paper.mjs?v=20261128b';
 
 const $ = id => document.getElementById(id);
 const AREA = 'math';
@@ -193,6 +194,7 @@ function syncSel() {
   const set = new Set(order);
   document.querySelectorAll('.pcard').forEach(c => {
     const on = set.has(c.dataset.id); c.classList.toggle('sel', on); c.querySelector('.pick').checked = on;
+    c.classList.toggle('view', typeof pv !== 'undefined' && pv.open && pv.mode === 'one' && c.dataset.id === pv.id);
   });
 }
 
@@ -226,7 +228,49 @@ $('tlist').addEventListener('drop', e => {
   const to = +li.dataset.i; const [m] = order.splice(dragFrom, 1); order.splice(to, 0, m); dragFrom = null; refreshSel();
 });
 
-function refreshSel() { renderTray(); syncSel(); save(); }
+function refreshSel() { renderTray(); syncSel(); renderPv(); save(); }
+
+// ---- 시험지 미리보기 (수능 시험지 모양, 한글 파일과 같은 구성)
+const pv = { open: false, mode: 'sheet', id: null };
+const pvCtx = () => ({ runs: runsToHtml, esc, data: DATA });
+const wideScreen = () => matchMedia('(min-width: 901px)').matches;
+function openPv(mode, id) {
+  if (mode) pv.mode = mode;
+  if (id !== undefined) pv.id = id;
+  pv.open = true; renderPv();
+}
+function closePv() { pv.open = false; renderPv(); }
+function renderPv() {
+  const el = $('pv'); el.classList.toggle('open', pv.open); el.setAttribute('aria-hidden', String(!pv.open)); el.inert = !pv.open;
+  document.body.classList.toggle('pv-open', pv.open);
+  document.querySelectorAll('.pcard').forEach(c => c.classList.toggle('view', pv.open && pv.mode === 'one' && c.dataset.id === pv.id));
+  $('pvN').textContent = order.length;
+  $('pvTabOne').setAttribute('aria-selected', String(pv.mode === 'one')); $('pvTabSheet').setAttribute('aria-selected', String(pv.mode === 'sheet'));
+  if (!pv.open) return;
+  const body = $('pvBody'), foot = $('pvFoot');
+  if (pv.mode === 'one') {
+    const p = byId.get(pv.id);
+    if (!p) { body.innerHTML = '<div class="pv-empty">왼쪽에서 문항을 누르면 시험지 모양으로 보여 드려요.</div>'; foot.textContent = ''; return; }
+    const at = order.indexOf(p.id);
+    body.innerHTML = singleHtml(p, at >= 0 ? at + 1 : 1, pvCtx()) + `<p class="pv-note">${at >= 0 ? `시험지 ${at + 1}번으로 담겨 있습니다.` : '아직 시험지에 담기지 않았습니다.'}</p>`;
+    foot.innerHTML = `<button class="btn primary" id="pvToggle" type="button">${at >= 0 ? '시험지에서 빼기' : '시험지에 담기'}</button><button class="btn" id="pvGoSheet" type="button">시험지 보기</button>`;
+    $('pvToggle').addEventListener('click', () => { setSel(p.id, at < 0); if (at < 0 && wideScreen()) { pv.mode = 'sheet'; refreshSel(); scrollPv(order.indexOf(p.id)); } else refreshSel(); });
+    $('pvGoSheet').addEventListener('click', () => { pv.mode = 'sheet'; renderPv(); });
+  } else {
+    const keep = body.scrollTop;
+    body.innerHTML = `<div class="pv-set"><input type="text" id="pvTitle" aria-label="시험지 제목" value="${esc($('title').value)}"><label class="check"><input type="checkbox" id="pvAns"${$('ans').checked ? ' checked' : ''}> 정답 포함</label></div>`
+      + sheetHtml(order.map(id => byId.get(id)), { title: $('title').value.trim() || '수학 기출 문항지', includeAnswers: $('ans').checked, tools: true, ...pvCtx() });
+    body.scrollTop = keep;
+    foot.innerHTML = `<button class="btn" id="pvSort" type="button">자동 정렬</button><button class="btn primary" id="pvDl" type="button"${order.length ? '' : ' disabled'}>한글 파일 받기</button>`;
+    $('pvSort').addEventListener('click', () => { autoSort(); refreshSel(); });
+    $('pvDl').addEventListener('click', openSheet);
+  }
+}
+function scrollPv(idx) {
+  const b = document.querySelector(`#pvBody .pp-blk[data-pv="${idx}"]`); if (!b) return;
+  b.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  b.classList.remove('flash'); void b.offsetWidth; b.classList.add('flash');
+}
 function update(push = false) {
   shown = problems.filter(match);
   $('count').innerHTML = `<b>${shown.length}</b>개 문항 <span class="muted" style="font-weight:400">(전체 ${problems.length}개)</span>`;
@@ -237,15 +281,37 @@ function update(push = false) {
 $('grid').addEventListener('click', e => {
   const card = e.target.closest('.pcard'); if (!card) return;
   if (e.target.closest('.pfoot')) return;
-  const id = card.dataset.id; const on = !order.includes(id);
-  if (e.target.classList.contains('pick')) { setSel(id, e.target.checked); }
-  else { setSel(id, on); }
-  refreshSel();
+  const id = card.dataset.id;
+  if (e.target.classList.contains('pick')) {
+    setSel(id, e.target.checked); refreshSel();
+    // 담으면 오른쪽에 시험지가 쌓여 보인다 (좁은 화면에서는 '미리보기' 버튼으로)
+    if (e.target.checked && wideScreen()) { openPv('sheet'); scrollPv(order.indexOf(id)); }
+  } else { openPv('one', id); }
 });
 $('selAll').addEventListener('click', () => { const ids = shown.map(p => p.id).filter(id => !order.includes(id)); if (ids.length) { order = sortProblems([...order, ...ids].map(id => byId.get(id))).map(p => p.id); } refreshSel(); });
 $('selNone').addEventListener('click', () => { order = []; refreshSel(); });
 $('autosort').addEventListener('click', () => { autoSort(); refreshSel(); });
-$('title').addEventListener('input', save); $('ans').addEventListener('change', save);
+$('title').addEventListener('input', () => { save(); if (pv.open && pv.mode === 'sheet') renderPv(); });
+$('ans').addEventListener('change', () => { save(); if (pv.open && pv.mode === 'sheet') renderPv(); });
+$('pvOpen').addEventListener('click', () => openPv('sheet')); $('dockPv').addEventListener('click', () => openPv('sheet'));
+$('pvClose').addEventListener('click', closePv);
+$('pvBody').addEventListener('click', e => {
+  const btn = e.target.closest('.pp-tools button'); if (!btn) return;
+  const id = btn.parentElement.dataset.id, i = order.indexOf(id); if (i < 0) return;
+  const act = btn.dataset.act, keep = $('pvBody').scrollTop;
+  if (act === 'del') order.splice(i, 1);
+  else { const j = act === 'up' ? i - 1 : i + 1; if (j < 0 || j >= order.length) return; [order[i], order[j]] = [order[j], order[i]]; }
+  refreshSel(); $('pvBody').scrollTop = keep;
+});
+$('pvBody').addEventListener('input', e => {   // 제목·정답 포함은 왼쪽 담기 패널과 같은 값
+  if (e.target.id === 'pvTitle') { $('title').value = e.target.value; save(); }
+});
+$('pvBody').addEventListener('change', e => {
+  if (e.target.id === 'pvAns') { $('ans').checked = e.target.checked; save(); renderPv(); }
+  if (e.target.id === 'pvTitle') renderPv();
+});
+$('pvTabOne').addEventListener('click', () => { pv.mode = 'one'; renderPv(); });
+$('pvTabSheet').addEventListener('click', () => { pv.mode = 'sheet'; renderPv(); });
 $('q').addEventListener('input', e => { F.q = e.target.value.trim(); update(); });
 const num = (id, key, d) => $(id).addEventListener('input', e => { const v = parseFloat(e.target.value); F[key] = Number.isFinite(v) ? v : d; update(); });
 num('rmin', 'rmin', 0); num('rmax', 'rmax', 100);
@@ -271,7 +337,7 @@ function closeSheet() { $('sheet').hidden = true; }
 $('dockBtn').addEventListener('click', openSheet);
 $('sheetClose').addEventListener('click', closeSheet); $('sheetCancel').addEventListener('click', closeSheet);
 $('sheet').addEventListener('click', e => { if (e.target === $('sheet')) closeSheet(); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('sheet').hidden) closeSheet(); });
+document.addEventListener('keydown', e => { if (e.key !== 'Escape') return; if (!$('sheet').hidden) closeSheet(); else if (pv.open) closePv(); });
 $('sheetOk').addEventListener('click', async () => { $('sheetOk').disabled = true; await doDownload(); $('sheetOk').disabled = false; if (!$('sheetStatus').classList.contains('err')) closeSheet(); });
 $('dl').addEventListener('click', () => doDownload());
 async function doDownload() {
@@ -313,7 +379,7 @@ async function doDownload() {
   }
   if (!s || !s.order) order = [];
   if (location.search) Object.assign(F, fromQuery(location.search));
-  buildFilters(); update(); renderTray(); syncSel();
+  buildFilters(); update(); renderTray(); syncSel(); renderPv();
   window.addEventListener('popstate', () => {
     Object.assign(F, structuredClone(DEF), fromQuery(location.search));
     buildFilters(); shown = problems.filter(match);

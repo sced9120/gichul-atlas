@@ -48,6 +48,7 @@ site/                 배포되는 정적 사이트 (Cloudflare)
   math/               수학 검색·다운로드 화면 (/math/)
   data/<교과>/        자동 생성: problems.json, images/ · 손으로 관리: curriculum.json
   js/exam-hwpx.mjs    한글 시험지 조립 엔진
+  js/paper.mjs        시험지 미리보기(수능 시험지 모양) HTML
   templates/          시험지 양식 HWPX + 스타일 번호
 test/run.mjs          엔진 테스트 (Node)
 docs/                 설계 문서
