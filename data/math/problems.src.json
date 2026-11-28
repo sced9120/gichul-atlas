@@ -24112,5 +24112,276 @@
   ],
   "stem": "실수 전체의 집합에서 미분가능한 함수 $f(x)$에 대하여 다음 조건이 성립한다.\n(가) 모든 실수 $x$에 대하여\n$|f(x)|=|\\sin x|\\left(\\sqrt{1+3\\cos^2 x}-1\\right)$\n이다.\n(나) $\\int_{0}^{2\\pi} f(x)dx>0$, $\\int_{\\frac{\\pi}{2}}^{\\frac{3\\pi}{2}} xf(x)dx>0$\n$\\int_{0}^{2\\pi} f(x)\\cos x dx+\\int_{\\frac{\\pi}{2}}^{\\pi} f(x)\\cos x dx=\\alpha$라 할 때, $90\\times \\alpha$의 값을 구하시오.",
   "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2027-11-geom-q23",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 11,
+   "grade": "고3",
+   "no": 23,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-02]",
+   "[12기하03-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "벡터의 성분",
+   "벡터의 덧셈과 실수배"
+  ],
+  "stem": "두 벡터 $\\vec{a}=(1, 0)$, $\\vec{b}=(3, -2)$에 대하여 $2\\vec{a}+\\vec{b}$의 모든 성분의 합은?",
+  "outOfCurriculum": false,
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ]
+ },
+ {
+  "id": "kice-2027-11-geom-q24",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 11,
+   "grade": "고3",
+   "no": 24,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "포물선의 초점과 꼭짓점",
+   "포물선의 방정식"
+  ],
+  "stem": "초점의 좌표가 $(3, 0)$, 꼭짓점의 좌표가 $(-1, 0)$인 포물선이 점 $(0, a)$를 지날 때, 양수 $a$의 값은?",
+  "outOfCurriculum": false,
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ]
+ },
+ {
+  "id": "kice-2027-11-geom-q25",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 11,
+   "grade": "고3",
+   "no": 25,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "공간도형과 공간좌표",
+  "standards": [
+   "[12기하02-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "좌표공간의 내분점",
+   "좌표공간의 외분점"
+  ],
+  "stem": "좌표공간의 서로 다른 두 점 $\\mathrm{A}(a, -3, 6)$, $\\mathrm{B}(-3, b, c)$에 대하여 선분 AB를 $2:1$로 내분하는 점이 $yz$평면 위에 있고, 선분 AB를 $3:2$로 외분하는 점이 $x$축 위에 있을 때, $a+b+c$의 값은?",
+  "outOfCurriculum": false,
+  "choices": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
+  ]
+ },
+ {
+  "id": "kice-2027-11-geom-q26",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 11,
+   "grade": "고3",
+   "no": 26,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "타원의 정의",
+   "타원의 초점"
+  ],
+  "stem": "두 초점이 F, F$'$인 타원 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ $(a>b>0)$이 있다. 점 F를 지나고 $x$축에 수직인 직선이 이 타원과 만나는 두 점을 P, Q라 하자. $\\overline{\\mathrm{PQ}}=6$, $\\overline{\\mathrm{PF}'}=7$일 때, $a^2+b^2$의 값은?",
+  "outOfCurriculum": false,
+  "choices": [
+   "32",
+   "34",
+   "36",
+   "38",
+   "40"
+  ]
+ },
+ {
+  "id": "kice-2027-11-geom-q27",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 11,
+   "grade": "고3",
+   "no": 27,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "공간도형과 공간좌표",
+  "standards": [
+   "[12기하02-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "삼수선 정리",
+   "삼각형의 넓이"
+  ],
+  "stem": "그림과 같이 한 변의 길이가 4인 정육각형을 밑면으로 하고 높이가 $2\\sqrt{6}$인 육각기둥 ABCDEF$-$GHIJKL이 있다. 선분 EF의 중점 M에 대하여 삼각형 MGI의 넓이는?",
+  "outOfCurriculum": false,
+  "choices": [
+   "$14\\sqrt{3}$",
+   "$\\frac{29\\sqrt{3}}{2}$",
+   "$15\\sqrt{3}$",
+   "$\\frac{31\\sqrt{3}}{2}$",
+   "$16\\sqrt{3}$"
+  ],
+  "figure": "images/kice-2027-11-geom-q27-fig.png",
+  "figureWidthMm": 55
+ },
+ {
+  "id": "kice-2027-11-geom-q28",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 11,
+   "grade": "고3",
+   "no": 28,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-03]",
+   "[12기하03-01]",
+   "[12기하03-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "벡터의 연산",
+   "벡터의 내적",
+   "내적의 최대·최소"
+  ],
+  "stem": "좌표평면에 $\\overline{OA}=2\\sqrt{2}$, $\\overline{OB}=\\overline{AB}=2$인 직각삼각형 OAB가 있다. 선분 OA 위를 움직이는 점 P와 선분 OB 위를 움직이는 점 Q에 대하여 점 R이 다음 조건을 만족시킨다.\n(가) $2\\overrightarrow{OP}=\\overrightarrow{OQ}+\\overrightarrow{OR}$\n(나) $2\\overrightarrow{OA}\\cdot\\overrightarrow{BR}-\\overrightarrow{OB}\\cdot\\overrightarrow{AR}\\geq 16$\n$\\overrightarrow{OR}\\cdot\\overrightarrow{BR}$의 최댓값과 최솟값을 각각 $M$, $m$이라 할 때, $M+m$의 값은?",
+  "outOfCurriculum": false,
+  "choices": [
+   "$\\frac{193}{5}$",
+   "$\\frac{194}{5}$",
+   "$39$",
+   "$\\frac{196}{5}$",
+   "$\\frac{197}{5}$"
+  ]
+ },
+ {
+  "id": "kice-2027-11-geom-q29",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 11,
+   "grade": "고3",
+   "no": 29,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-03]",
+   "[12기하01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 45,
+  "concepts": [
+   "포물선의 정의",
+   "쌍곡선의 정의",
+   "쌍곡선의 점근선"
+  ],
+  "stem": "초점이 F인 포물선 $y^2=4px$ $(p>0)$ 위에 있는 제1사분면 위의 한 점 A에서 이 포물선의 준선에 내린 수선의 발을 B라 하자. 두 초점이 A, B이고 점 F를 지나는 쌍곡선의 두 꼭짓점 중 점 B에 가까운 점을 C라 하고, 이 쌍곡선의 점근선 중 기울기가 양수인 직선을 $l$이라 하자. $8\\overline{BC}=\\overline{BF}$이고 점 F와 직선 $l$ 사이의 거리가 $15$일 때, 삼각형 ABF의 둘레의 길이를 구하시오. (단, $\\overline{AF}<2p$)",
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2027-11-geom-q30",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 11,
+   "grade": "고3",
+   "no": 30,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "공간도형과 공간좌표",
+  "standards": [
+   "[12기하02-03]",
+   "[12기하02-05]",
+   "[12기하02-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 223,
+  "concepts": [
+   "구와 평면의 교선",
+   "정사영의 넓이",
+   "구의 접평면"
+  ],
+  "stem": "좌표공간에 중심이 O이고 반지름의 길이가 $3\\sqrt{5}$인 구 $S_1$이 있다. $\\overline{OH}=2\\sqrt{5}$인 점 H를 지나고 직선 OH에 수직인 평면 $\\alpha$가 구 $S_1$과 만나서 생기는 원을 $C_1$이라 하자. 원 $C_1$ 위에 서로 다른 세 점 A, B, C를 $\\overline{AB}=10$, $\\overline{BC}=2\\sqrt{10}$이 되도록 잡는다.\n점 C를 지나고 평면 $\\alpha$에 수직인 직선이 구 $S_1$과 만나는 점 중 C가 아닌 점을 D라 하자. 중심이 D이고 평면 OAB에 접하는 구를 $S_2$라 하고, 두 구 $S_1$과 $S_2$가 만나서 생기는 원을 $C_2$라 하자. 원 $C_2$의 평면 $\\alpha$ 위로의 정사영의 넓이가 $\\frac{q}{p}\\pi$일 때, $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
+  "outOfCurriculum": false,
+  "figure": "images/kice-2027-11-geom-q30-fig.png",
+  "figureWidthMm": 60
  }
 ]

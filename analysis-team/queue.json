@@ -1878,8 +1878,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/261103_기하-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/261103_기하.pdf"
+   "status": "done",
+   "pdf": "inbox/261103_기하.pdf",
+   "finished_at": "2026-11-28T14:49+09:00"
   },
   {
    "id": "kice-2027-11-stat",
