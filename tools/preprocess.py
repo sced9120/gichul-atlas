@@ -119,6 +119,12 @@ def cut_problems(doc, starts):
             y1 = min(y1, min(tail) - 4)
         rect = fitz.Rect(cx0 - 6, s["y"] - 6, cx1 + 6, y1)
         text = page.get_text("text", clip=rect)
+        # 그림 흔적: 영역 안의 큰 선·도형(25pt 넘는 상자)이나 그림. 검수된 문항으로 재 보니 그림 문항 86% 를 잡고
+        # 그림 없는 문항 494개 중 6개만 잘못 표시 (2026-11-28) — 전사에게 알려 주고 ⑤ 에서 빠뜨림을 잡는 데 쓴다
+        big = any(((d["rect"] & rect).width > 25 and (d["rect"] & rect).height > 25)
+                  for d in page.get_drawings() if d["rect"].intersects(rect))
+        big = big or any(fitz.Rect(im["bbox"]).intersects(rect) and fitz.Rect(im["bbox"]).width > 25
+                         for im in page.get_image_info())
         pts = re.findall(r"\[\s*(\d)\s*점\s*\]", text)
         r = page.rect
         probs.append({
@@ -128,7 +134,8 @@ def cut_problems(doc, starts):
                     round((rect.x1 - r.x0) / r.width, 4), round((rect.y1 - r.y0) / r.height, 4)],
             "points": int(pts[-1]) if pts else None,
             "type": "선택형" if sum(c in text for c in CIRCLED) >= 4 else "단답형",
-            "text": " ".join(hwpeq.decode(text).split()),  # 수식 글자도 보통 글자로 (모양은 없음)
+            "text": " ".join(hwpeq.decode(text).split()),
+            "figureHint": big,  # 수식 글자도 보통 글자로 (모양은 없음)
             "_rect": rect,
         })
     return probs

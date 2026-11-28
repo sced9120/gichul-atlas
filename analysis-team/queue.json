@@ -333,8 +333,9 @@
    "subject": null,
    "curriculum": "2022",
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "next_no": 1,
+   "finished_at": "2026-11-28T11:11+09:00"
   },
   {
    "id": "edu-2026-06-g2",
@@ -348,8 +349,9 @@
    "subject": null,
    "curriculum": "2022",
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "next_no": 1,
+   "finished_at": "2026-11-28T11:19+09:00"
   },
   {
    "id": "edu-2026-09-g2",
@@ -363,8 +365,9 @@
    "subject": null,
    "curriculum": "2022",
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "next_no": 1,
+   "finished_at": "2026-11-28T11:26+09:00"
   },
   {
    "id": "edu-2026-10-g2",
@@ -378,8 +381,9 @@
    "subject": null,
    "curriculum": "2022",
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "next_no": 1,
+   "finished_at": "2026-11-28T14:35+09:00"
   }
  ]
 }

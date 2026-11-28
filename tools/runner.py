@@ -9,6 +9,7 @@
 
 실행기 (--exec)
   claude  : Claude Code 를 대화 없이 실행(`claude -p`) — 선생님 구독 한도 안에서. 사다리의 gemini 칸은 GEMINI_API_KEY 가 있을 때만.
+  files   : 지시문·답을 파일로 주고받음 (work/tasks/) — claude -p 를 못 쓰는 곳에서 바깥 세션이 모델을 띄워 답할 때.
   replay  : 시험용. 검수된 문항(problems.src.json)을 모델 답처럼 돌려준다 (--inject 로 일부러 틀린 답을 섞어 되돌림 화살표 시험).
 """
 
@@ -52,6 +53,7 @@ LADDER = {
 }
 BATCH = {"transcribe": 5, "solve": 10, "classify": 10, "light": 15, "orbit": 8}
 MAX_REVIEWS = 3
+PARALLEL = int(os.environ.get("RUNNER_PARALLEL", "4"))  # 동시에 부르는 묶음 수
 AUDIT_RATE = 0.10       # 가벼운 검수로 간 문항 중 오르빗도 보는 비율
 MATCH_MIN = 0.95        # ⑤ 글자 주머니 일치율 하한 (그림 없는 문항)
 MATCH_MIN_FIG = 0.90    # 그림 문항 (그림 속 글자만큼 원본이 많음)
@@ -181,6 +183,10 @@ def candidates(exam: dict, p: dict, wide: bool) -> list[tuple[str, str]]:
     return [(c, t) for c, t, _ in pool]
 
 
+def curriculum_subjects() -> list[dict]:
+    return load_json(ROOT / "site/data/math/curriculum.json", {"subjects": []})["subjects"]
+
+
 def standard_text(code: str) -> str:
     global STANDARDS
     STANDARDS = STANDARDS or load_standards()
@@ -279,6 +285,44 @@ class ReplayExec:
         return json.dumps(out, ensure_ascii=False), {"in": 0, "out": 0}
 
 
+class FilesExec:
+    """파일로 주고받는 실행기 — 러너가 지시문 파일을 쓰고, 바깥(사람 또는 에이전트를 띄우는 세션)이 답 파일을 쓴다.
+    claude -p 를 쓸 수 없는 곳에서 실제 모델로 시험할 때. 지시문: work/tasks/<번호>.prompt.md, 정보: .meta.json,
+    답: .answer.txt (모델 답 그대로). 답을 기다리는 동안 러너는 멈춰 있다."""
+    seq = 0
+
+    def __init__(self):
+        self.dir = WORK / "tasks"
+        self.dir.mkdir(parents=True, exist_ok=True)
+        import threading
+        self.lock = threading.Lock()
+
+    def call(self, level: str, prompt: str, images: list[Path], task: dict) -> tuple[str, dict]:
+        for old in sorted(self.dir.glob(f"*-{task['exam']}-{task['role']}-{level}.prompt.md")):
+            a = Path(str(old).replace(".prompt.md", ".answer.txt"))
+            if a.exists() and old.read_text(encoding="utf-8") == prompt:
+                return a.read_text(encoding="utf-8"), {"in": 0, "out": 0, "reused": True}
+        with self.lock:
+            FilesExec.seq += 1
+            name = f"{time.strftime('%H%M%S')}-{FilesExec.seq:04d}-{task['exam']}-{task['role']}-{level}"
+        base = self.dir / name
+        (base.with_suffix(".prompt.md")).write_text(prompt, encoding="utf-8")
+        save_json(base.with_suffix(".meta.json"), {"role": task["role"], "level": level, "exam": task["exam"],
+                                                   "problems": [i["no"] for i in task["items"]],
+                                                   "answer": str(base.with_suffix(".answer.txt"))})
+        ans = base.with_suffix(".answer.txt")
+        t_end = time.time() + 3600
+        while not ans.exists():
+            if time.time() > t_end:
+                raise TimeoutError
+            time.sleep(2)
+        time.sleep(0.5)
+        text = ans.read_text(encoding="utf-8")
+        if text.strip().startswith("LIMIT"):
+            raise LimitHit(level)
+        return text, {"in": len(prompt), "out": len(text), "unit": "chars"}
+
+
 def extract_json(text: str):
     """모델 답에서 JSON 배열/객체를 꺼낸다 (```json 감싸기, 앞뒤 말 허용)."""
     m = re.search(r"```(?:json)?\s*(.+?)```", text, re.S)
@@ -293,24 +337,32 @@ def extract_json(text: str):
 # 팀원이 역할 파일·기준 자료 전체를 읽지 않도록, 필요한 규칙과 자료만 지시문에 담는다.
 
 def rules(name: str) -> str:
-    return (TEAM / "roles" / f"{name}.md").read_text(encoding="utf-8")
+    """역할 파일의 규칙 부분만. 예전 방식의 입력·출력 파일 안내(work/…batch-….json)는 빼고, 답은 지시문 끝의 JSON 형식으로만."""
+    t = (TEAM / "roles" / f"{name}.md").read_text(encoding="utf-8")
+    t = "\n".join(l for l in t.splitlines() if not re.match(r"\s*(입력|출력|input|output)\s*:", l, re.I)
+                  and not l.startswith("  `") and not re.match(r"\s*`analysis-team/reference", l))
+    return re.sub(r"\n## 보고.*", "", t, flags=re.S).strip() + "\n"
 
 
 def prompt_transcribe(exam, items, feedback):
     lines = [
         "너는 기출 아틀라스 기출 분석 팀의 전사 담당이다. 아래 규칙을 그대로 따른다.", "",
         rules("transcriber").split("## 칸 쓰는 법")[0],
+        "파일을 만들거나 고치지 말고, 답은 맨 끝의 JSON 형식으로만 낸다.",
         "## 칸 쓰는 법 (요약)",
         "- stem: 발문. 수식은 $...$ 안 LaTeX. 조건 상자 (가)(나)·<보기> ㄱㄴㄷ 은 항목마다 줄바꿈 \\n. 발문 끝 조사까지.",
         "- choices: 선택형만 정확히 5개, ① 같은 번호는 빼고 내용만. 단답형은 null.",
         "- 쓸 수 있는 LaTeX: \\frac \\sqrt \\left( \\right) \\lim_{} \\int_{}^{} \\sum_{}^{} \\overline{} \\varnothing 같은 기본 명령.",
         "- figure: 글로 바꿀 수 없는 그래프·도형만. 있으면 **문항 그림 안에서** 그 부분의 위치를 0~1 비율로 {x0,y0,x1,y1}, 없으면 null. 글자(발문·선택지)가 섞이지 않게.",
         "- figureWidthMm: 그림이 있으면 원본에서 차지하는 폭(mm, 대개 30~60).",
-        "- 문항 번호·배점 [n점] 은 옮기지 않는다.", "",
+        "- 문항 번호·배점 [n점] 은 옮기지 않는다.",
+        "- LaTeX 띄어쓰기 명령(\\ , \\, \\; \\quad)은 쓰지 않는다 (한글 수식 변환이 받지 못함). 띄어쓰기는 수식 밖 보통 공백으로.", "",
         "각 문항의 그림 파일을 Read 로 열어 보고 옮긴다. '글자 층' 은 PDF 에서 기계로 뽑은 글자(수식 모양은 없음)로, 빠뜨린 글자가 없는지 확인할 때만 쓴다.", "",
     ]
     for it in items:
-        lines += [f"### {it['no']}번 ({it['type']}, {it['points']}점)", f"그림: {it['image']}", f"글자 층: {it['text']}"]
+        lines += [f"### {it['no']}번 ({it['type']}, {it['points']}점)", f"그림: {ROOT / it['image']}", f"글자 층: {it['text']}"]
+        if it.get("figureHint"):
+            lines.append("**이 문항 영역에 그래프·도형 같은 그림이 있어 보인다.** 글로 바꿀 수 없는 그림이면 figure 를 반드시 지정한다.")
         if feedback.get(it["no"]):
             lines.append(f"**이전 결과의 지적 — 이것만 고쳐라:** {feedback[it['no']]}")
         lines.append("")
@@ -322,7 +374,7 @@ def prompt_solve(exam, items, feedback):
     lines = ["다음 수학 문항을 직접 풀어 정답만 구하라. 선택형은 선택지 번호(1~5), 단답형은 자연수.",
              "문항 그림 파일을 Read 로 열어 원본을 보고 푼다.", ""]
     for it in items:
-        lines += [f"### {it['no']}번 ({it['type']})", f"그림: {it['image']}", f"옮긴 글: {it['stem']}",
+        lines += [f"### {it['no']}번 ({it['type']})", f"그림: {ROOT / it['image']}", f"옮긴 글: {it['stem']}",
                   f"선택지: {it.get('choices')}", ""]
     lines.append('답은 JSON 배열 하나만: [{"no":번호,"answer":정답}]')
     return "\n".join(lines)
@@ -332,15 +384,18 @@ def prompt_classify(exam, items, feedback, wide):
     c = rules("classifier")
     pool = candidates(exam, {"intent": " ".join(i.get("intent") or "" for i in items), "text": ""}, wide)
     lines = ["너는 기출 아틀라스 기출 분석 팀의 분류 담당이다. 아래 규칙을 그대로 따른다.", "",
-             c.split("## 보고")[0],
+             c, "파일을 만들거나 고치지 말고, 답은 맨 끝의 JSON 형식으로만 낸다.",
              f"시험: {exam['title']} · 적용 교육과정 {exam['curriculum']} 개정"
              + (" — 2015·2009 개정 문항도 분류는 2022 개정 과목·성취기준으로 한다." if exam["curriculum"] != "2022" else ""),
-             "단원(unit)은 site/data/math/curriculum.json 의 그 과목 units 중 하나를 그대로 쓴다.", "",
+             "기준 자료 파일이나 curriculum.json 을 열지 말고, 아래 과목·단원 목록과 성취기준 후보만 쓴다.",
+             "## 과목별 단원 (unit 은 이 중 하나를 그대로, 과목의 level 이 클수록 위 과목)",
+             *[f"- {s['name']} (level {s['level']}): {' / '.join(s['units'])}" for s in curriculum_subjects()
+               if wide or s["name"] in allowed_subjects(exam)], "",
              "## 성취기준 후보" + (" (전체)" if wide else f" (이 시험 학년에 나오는 과목만: {', '.join(allowed_subjects(exam))})"),
              *[f"- {code} {text}" for code, text in pool], ""]
     for it in items:
         hint = [code for code, _ in candidates(exam, it, wide)[:5]]
-        lines += [f"### {it['no']}번 ({it['points']}점)", f"그림: {it['image']}", f"발문: {it['stem']}",
+        lines += [f"### {it['no']}번 ({it['points']}점)", f"그림: {ROOT / it['image']}", f"발문: {it['stem']}",
                   f"선택지: {it.get('choices')}", f"정답: {it.get('answer')}",
                   f"출제의도(해설지): {it.get('intent') or '없음'} · 낱말이 비슷한 후보: {' '.join(hint)}"]
         if feedback.get(it["no"]):
@@ -371,13 +426,15 @@ def prompt_light(exam, items, feedback):
 
 def prompt_orbit(exam, items, feedback):
     o = rules("orbit")
-    lines = ["너는 오르빗, 기출 아틀라스의 최종 검수 담당이다. 아래 규칙을 그대로 따른다.", "", o.split("## 보고 형식")[0],
-             "원본은 문항 그림 파일(Read 로 열기), 잘라 낸 그림 조각이 있으면 그것도 연다.", ""]
+    lines = ["너는 오르빗, 기출 아틀라스의 최종 검수 담당이다. 아래 규칙을 그대로 따른다.", "", o, "파일을 고치지 않는다. 판정은 맨 끝의 JSON 형식으로만 낸다.",
+             "원본은 문항 그림 파일(Read 로 열기), 잘라 낸 그림 조각이 있으면 그것도 연다.",
+             "기준 자료 파일은 열지 말고, 문항마다 아래에 적은 성취기준 문장으로 대조한다. src 는 러너가 채우므로 보지 않는다.",
+             "FIX 의 role: 옮김·그림 → transcribe, 정답 → answer, 분류 → classify.", ""]
     for it in items:
         p, st = review_item(it)
-        lines += [f"### {it['no']}번", f"원본 문항 그림: {it['image']}"]
+        lines += [f"### {it['no']}번", f"원본 문항 그림: {ROOT / it['image']}"]
         if it.get("figure"):
-            lines.append(f"그림 조각: data/math/{it['figure']}")
+            lines.append(f"그림 조각: {ROOT / 'data/math' / it['figure']}")
         lines += [json.dumps(p, ensure_ascii=False), f"해설지 정답: {it.get('key_answer')}", "성취기준 문장:", *st,
                   f"자동 대조: 일치율 {it.get('match')} · 원본에만 '{it.get('missing', '')}' · 옮긴 글에만 '{it.get('extra', '')}'", ""]
     lines.append('답은 JSON 배열 하나만: [{"no":번호,"verdict":"PASS"|"FIX"|"NEEDS_TEACHER","role":"transcribe"|"answer"|"classify"|null,'
@@ -413,7 +470,7 @@ class Run:
                 "id": pid, "no": p["no"], "node": TRANSCRIBE, "level": {}, "reviews": 0, "history": [],
                 "image": str((self.work / p["image"]).relative_to(ROOT)), "page": p["page"], "box": p["box"],
                 "text": p["text"], "type": p["type"], "points": p["points"], "key_answer": p["answer"],
-                "intent": p["intent"], "feedback": None,
+                "intent": p["intent"], "figureHint": p.get("figureHint", False), "feedback": None,
             }
         for n in r["missing"]:
             probs[str(n)] = {"id": f"{self.exam['id']}-q{n}", "no": n, "node": TEACHER, "level": {}, "reviews": 0,
@@ -436,41 +493,52 @@ class Run:
         return True
 
     def call(self, role, items, make_prompt, **kw):
-        """같은 수준끼리 묶어 한 번에 부른다. 결과를 번호별 dict 로."""
+        """같은 수준끼리 묶어 부른다(묶음끼리는 동시에, 최대 PARALLEL 개). 결과를 번호별 dict 로."""
+        from concurrent.futures import ThreadPoolExecutor
         groups = {}
         for p in items:
             groups.setdefault(self.level(p, role), []).append(p)
+        chunks = [(lvl, ps[i: i + BATCH[role]]) for lvl, ps in groups.items() for i in range(0, len(ps), BATCH[role])]
+        if time.time() > self.deadline:
+            raise TimeoutError
+
+        def one(lvl, chunk):
+            fb = {p["no"]: p.get("feedback") for p in chunk}
+            prompt = make_prompt(self.exam, chunk, fb, **kw)
+            imgs = [ROOT / p["image"] for p in chunk if p.get("image")]
+            task = {"role": role, "level": lvl, "exam": self.exam["id"],
+                    "items": [{"id": p["id"], "no": p["no"], "problem": p} for p in chunk]}
+            t0 = time.time()
+            try:
+                text, usage = self.ex.for_level(lvl).call(lvl, prompt, imgs, task)
+                got = extract_json(text)
+                return chunk, (got if isinstance(got, list) else [got]), usage, round(time.time() - t0), None
+            except (LimitHit, ImportError, FileNotFoundError):
+                raise  # 사용 한도·설치 문제는 사다리로 해결되지 않는다
+            except Exception as e:  # noqa: BLE001
+                return chunk, None, None, round(time.time() - t0), e
+
+        with ThreadPoolExecutor(max_workers=PARALLEL) as pool:
+            outs = list(pool.map(lambda c: one(*c), chunks))
         res = {}
-        for lvl, ps in groups.items():
-            for i in range(0, len(ps), BATCH[role]):
-                if time.time() > self.deadline:
-                    raise TimeoutError
-                chunk = ps[i: i + BATCH[role]]
-                fb = {p["no"]: p.get("feedback") for p in chunk}
-                prompt = make_prompt(self.exam, chunk, fb, **kw)
-                imgs = [ROOT / p["image"] for p in chunk if p.get("image")]
-                task = {"role": role, "items": [{"id": p["id"], "no": p["no"], "problem": p} for p in chunk]}
-                t0 = time.time()
-                try:
-                    text, usage = self.ex.for_level(lvl).call(lvl, prompt, imgs, task)
-                    got = extract_json(text)
-                    got = got if isinstance(got, list) else [got]
-                except (LimitHit, ImportError, FileNotFoundError):
-                    raise  # 사용 한도·설치 문제는 사다리로 해결되지 않는다
-                except Exception as e:  # 형식 오류 — 여러 문항이면 하나씩 다시, 한 문항이면 그 문항만 한 칸 올린다
-                    self.log(f"  {role}@{lvl} 실패({len(chunk)}문항): {str(e)[:120]}")
-                    if len(chunk) > 1:
-                        for p in chunk:
-                            res.update(self.call(role, [p], make_prompt, **kw))
-                    else:
-                        self.bump(chunk[0], role, f"답 형식 오류: {str(e)[:80]}")
-                    continue
-                with COSTS.open("a", encoding="utf-8") as f:
-                    f.write(json.dumps({"at": now(), "exam": self.exam["id"], "role": role, "level": lvl,
-                                        "problems": len(chunk), "sec": round(time.time() - t0), **usage}) + "\n")
-                for g in got:
-                    if isinstance(g, dict) and "no" in g:
+        for (lvl, _), (chunk, got, usage, sec, err) in zip(chunks, outs):
+            if err is not None:  # 형식 오류 — 여러 문항이면 하나씩 다시, 한 문항이면 그 문항만 한 칸 올린다
+                self.log(f"  {role}@{lvl} 실패({len(chunk)}문항): {str(err)[:120]}")
+                if len(chunk) > 1:
+                    for p in chunk:
+                        res.update(self.call(role, [p], make_prompt, **kw))
+                else:
+                    self.bump(chunk[0], role, f"답 형식 오류: {str(err)[:80]}")
+                continue
+            with COSTS.open("a", encoding="utf-8") as f:
+                f.write(json.dumps({"at": now(), "exam": self.exam["id"], "role": role, "level": lvl,
+                                    "problems": len(chunk), "sec": sec, **usage}, ensure_ascii=False) + "\n")
+            for g in got:
+                if isinstance(g, dict) and "no" in g:
+                    try:
                         res[int(g["no"])] = g
+                    except (TypeError, ValueError):
+                        pass
         return res
 
     def step(self) -> bool:
@@ -493,13 +561,16 @@ class Run:
                          figureWidthMm=g.get("figureWidthMm"), feedback=None, node=CHECK)
             moved = True
 
-        # ⑤ 자동 대조 (스크립트)
+        # ⑤ 자동 대조 (스크립트) — 그림 조각도 여기서 잘라 둔다 (오르빗이 조각을 보고 판정하도록)
         for p in at(CHECK):
             fig = bool(p.get("figure_box"))
+            p["figure"] = crop_figure(self.exam, p) if fig else None
             c = hwpeq.compare(p["text_for_compare"] if "text_for_compare" in p else compare_text(p["text"]),
                               p["stem"] + " " + " ".join(p.get("choices") or []))
             p.update(match=c["match"], missing=c["missing"], extra=c["extra"])
             errs = check_fields(p)
+            if p.get("figureHint") and not fig and p["level"].get("transcribe", 0) == 0:
+                errs.append("원본에 그래프·도형 그림이 있어 보이는데 figure 가 없음 — 글로 바꿀 수 없는 그림이면 figure 위치를 지정")
             low = c["match"] < (MATCH_MIN_FIG if fig else MATCH_MIN)
             if low and p["level"].get("transcribe", 0) == 0:
                 errs.append(f"원본 글자와 다름 — 원본에만 '{c['missing'][:40]}', 옮긴 글에만 '{c['extra'][:40]}'")
@@ -512,7 +583,10 @@ class Run:
                 p["node"] = SOLVE
             moved = True
 
-        # ⑥ 독립 풀이
+        # ⑥ 독립 풀이 — 이미 풀어 정답표와 맞춰 본 문항(옮김만 고쳐 다시 온 것)은 건너뛴다
+        for p in at(SOLVE):
+            if p.get("solved") is not None and p.get("key_answer") is not None:
+                p["node"] = ROUTE if p.get("unit") and not p.get("reclassify") else CLASSIFY
         if ps := at(SOLVE):
             res = self.call("solve", ps, prompt_solve)
             for p in ps:
@@ -521,7 +595,7 @@ class Run:
                 a = (res.get(p["no"]) or {}).get("answer")
                 p["solved"] = a
                 p["answer"] = p["key_answer"] if p["key_answer"] is not None else a
-                p["node"] = CLASSIFY
+                p["node"] = ROUTE if p.get("unit") and not p.get("reclassify") else CLASSIFY
             moved = True
 
         # ⑦ 분류 (후보 좁히기 — 사다리 두 칸째부터는 전체 후보)
@@ -542,6 +616,7 @@ class Run:
                         continue
                     p.update({k: g.get(k) for k in ("subject", "unit", "standards", "concepts", "outOfCurriculum", "alsoIn")})
                     p["feedback"] = None
+                    p["reclassify"] = False
                     p["node"] = ROUTE
             moved = True
 
@@ -601,6 +676,7 @@ class Run:
             p["node"], p["teacher_reason"] = TEACHER, f"검수 {MAX_REVIEWS}회째 FIX: {g.get('reason')}"
         else:
             back = {"transcribe": TRANSCRIBE, "classify": CLASSIFY, "answer": SOLVE}.get(g.get("role"), CLASSIFY)
+            p["reclassify"] = back == CLASSIFY
             r = {"answer": "solve"}.get(g.get("role"), g.get("role") or "classify")
             p["feedback"] = g.get("reason")
             p["node"] = back if self.bump(p, r, f"{role} FIX: {(g.get('reason') or '')[:60]}") else TEACHER
@@ -668,7 +744,7 @@ def reflect(exam, st, log, commit: bool) -> tuple[int, int]:
                 obj["choices"] = p["choices"]
             if p.get("alsoIn"):
                 obj["alsoIn"] = p["alsoIn"]
-            fig = crop_figure(exam, p)
+            fig = p.get("figure") or crop_figure(exam, p)
             if fig:
                 obj["figure"], obj["figureWidthMm"] = fig, p.get("figureWidthMm") or 45
             if p["id"] in by_id:
@@ -707,11 +783,14 @@ class Executors:
     def __init__(self, kind: str, inject: float):
         self.kind = kind
         self.replay = ReplayExec(inject) if kind == "replay" else None
+        self.files = FilesExec() if kind == "files" else None
         self.claude, self.gemini = ClaudeExec(), GeminiExec()
 
     def for_level(self, lvl):
         if self.replay:
             return self.replay
+        if self.files:
+            return self.files
         return self.gemini if lvl == "gemini" else self.claude
 
 
@@ -722,12 +801,14 @@ def main() -> int:
     global LADDER_EFF
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd", choices=["register", "run", "status"])
-    ap.add_argument("--exec", default="claude", choices=["claude", "replay"])
+    ap.add_argument("--exec", default="claude", choices=["claude", "files", "replay"])
     ap.add_argument("--exams", type=int, default=4, help="한 실행에서 시작할 시험지 수 상한")
     ap.add_argument("--minutes", type=int, default=110, help="마감(분)")
     ap.add_argument("--only", help="이 시험지 id 만 (시험용)")
     ap.add_argument("--inject", type=float, default=0.0, help="replay: 일부러 틀릴 비율")
     ap.add_argument("--no-commit", action="store_true")
+    ap.add_argument("--order", default="queue", choices=["queue", "newest"], help="newest: 최신 시험부터 거꾸로")
+    ap.add_argument("--grade", help="이 학년만 (예: 고3)")
     a = ap.parse_args()
 
     if a.cmd == "register":
@@ -744,7 +825,7 @@ def main() -> int:
         return 0
 
     # 쓸 수 없는 칸은 사다리에서 뺀다 (Gemini 키가 없으면 gemini 칸 없음)
-    if a.exec == "claude" and not os.environ.get("GEMINI_API_KEY"):
+    if a.exec in ("claude", "files") and not os.environ.get("GEMINI_API_KEY"):
         LADDER_EFF = {k: [x for x in v if x != "gemini"] for k, v in LADDER.items()}
     ex = Executors(a.exec, a.inject)
     deadline = time.time() + a.minutes * 60
@@ -753,7 +834,14 @@ def main() -> int:
     log = lambda s: (print(s, flush=True), lines.append(s))
     t0 = time.time()
     exams = [it for it in q["items"] if it["status"] in ("doing", "todo") and (not a.only or it["id"] == a.only)]
-    exams.sort(key=lambda it: it["status"] != "doing")
+    if a.order == "newest":  # 최신 시험부터 (평가원은 학년도라 시행 연도 = 학년도 − 1). 같은 시험은 공통 먼저
+        held = lambda it: (it["year"] - (1 if it["org"] == "kice" else 0), it["month"])
+        exams.sort(key=lambda it: (it["status"] != "doing", [-x for x in held(it)], it["org"] != "kice",
+                                   not it["id"].endswith("-common"), it["id"]))
+    else:
+        exams.sort(key=lambda it: it["status"] != "doing")
+    if a.grade:
+        exams = [it for it in exams if it["grade"] == a.grade]
     total_add = total_t = done_exams = 0
     stop = None
     for exam in exams[: a.exams]:
