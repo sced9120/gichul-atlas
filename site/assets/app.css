@@ -292,7 +292,7 @@ body.has-dock { padding-bottom: 96px; }
 
 /* 종이: 가로폭에 비례해 글자 크기가 정해지므로 화면이 좁아져도 모양이 같다 */
 .pp-wrap { container-type: inline-size; width: 100%; flex: none; }
-.pp-page { aspect-ratio: 210 / 297; background: #fff; color: #111; border: 1px solid #cfcdc4; box-shadow: 0 2px 10px rgba(0,0,0,.12); display: flex; flex-direction: column; padding: 5cqw 5cqw 3cqw; font-family: var(--font-body); font-size: 1.95cqw; line-height: 1.75; }
+.pp-page { aspect-ratio: 210 / 297; background: #fff; color: #111; border: 1px solid #cfcdc4; box-shadow: 0 2px 10px rgba(0,0,0,.12); display: flex; flex-direction: column; padding: 5cqw 5cqw 3cqw; font-family: var(--exam-serif); font-size: 1.95cqw; line-height: 1.75; }
 .pp-page.one { aspect-ratio: auto; padding: 4cqw 7cqw; font-size: 2.6cqw; }
 .pp-top { display: flex; align-items: center; justify-content: space-between; border-bottom: 0.25cqw solid #111; padding-bottom: 1.2cqw; margin-bottom: 2cqw; }
 .pp-top .pp-subj { font-size: 4.2cqw; letter-spacing: .06em; }
@@ -336,3 +336,16 @@ body.has-dock { padding-bottom: 96px; }
 @keyframes ppflash { 0%, 60% { background: #fbe4d3; } 100% { background: transparent; } }
 @media (max-width: 1180px) { .pv { width: min(720px, 100vw); } }
 @media (prefers-reduced-motion: reduce) { .pv { transition: none; } .pp-blk.flash { animation: none; } }
+
+/* 수능 글씨체: 문제지 본문은 신명조(명조), 제목·상자는 견고딕 — 설치된 한글 글꼴을 먼저 쓰고, 없으면 같은 계열 */
+:root {
+  --exam-serif: "HY신명조", "HYSinMyeongJo-Medium", "함초롬바탕", "Batang", "바탕", "AppleMyungjo", "Noto Serif KR", "Nanum Myeongjo", serif;
+  --exam-gothic: "HY견고딕", "HY헤드라인M", "HYGothic-Extra", "함초롬돋움", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+}
+.pp-name, .pp-subj, .pp-pill, .pp-box, .pp-label, .pp-pg, .pp-pn, .pp-ans h3 { font-family: var(--exam-gothic); font-weight: 700; }
+.pp-no { font-family: var(--exam-gothic); font-weight: 700; }
+.pp-pt { font-weight: 400; }
+.pp-src { font-family: var(--exam-gothic); }
+.pp-page .eqk .katex { font-size: 1.04em; }
+.pp-page .katex { color: #111; }
+.pcard .eqk .katex { font-size: 1.02em; }

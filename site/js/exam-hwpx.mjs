@@ -218,6 +218,13 @@ export async function buildExamHwpx({ JSZip, template, style: S, problems, loadI
       ? hpf.replace(headerItem, m => m + imgItems.join(''))
       : hpf.replace('</opf:manifest>', imgItems.join('') + '</opf:manifest>');
   }
+  // 수능 글씨체: 본문·선택지는 HY신명조(글꼴 5), 제목·상자는 HY헤드라인M(글꼴 6). 양식 header.xml 글꼴 표에 이미 있는 번호만 쓴다.
+  let header = await zip.file('Contents/header.xml').async('string');
+  const setFont = (xml, ids, face) => ids.reduce((x, id) => x.replace(
+    new RegExp(`(<hh:charPr id="${id}"[^>]*>[\\s\\S]*?<hh:fontRef )[^>]*?(/>)`),
+    `$1hangul="${face}" latin="${face}" hanja="${face}" japanese="${face}" other="${face}" symbol="${face}" user="${face}"$2`), xml);
+  header = setFont(setFont(header, [18, 19, 23, 24, 35], 5), [8, 9, 10, 11, 15], 6);
+  zip.file('Contents/header.xml', header, { createFolders: false });
   zip.file('Contents/section0.xml', section, { createFolders: false });
   zip.file('Contents/content.hpf', hpf, { createFolders: false });
   zip.file('mimetype', 'application/hwp+zip', { compression: 'STORE' });

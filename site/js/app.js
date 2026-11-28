@@ -1,4 +1,4 @@
-import { buildExamHwpx, sortProblems } from './exam-hwpx.mjs?v=20261128c';
+import { buildExamHwpx, sortProblems } from './exam-hwpx.mjs?v=20261128d';
 import { sheetHtml, singleHtml } from './paper.mjs?v=20261128c';
 
 const $ = id => document.getElementById(id);
@@ -94,8 +94,21 @@ function eqToHtml(s) {
   return `<span class="eq">${t}</span>`;
 }
 const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+// 수식: 원본 LaTeX 를 KaTeX 로 그려 분수·극한·적분이 교과서처럼 보이게 한다. (한글 파일에는 한글 수식 편집기 수식이 그대로 들어간다)
+const texCache = new Map();
+function eqHtml(r) {
+  if (r.tex != null && window.katex) {
+    let h = texCache.get(r.tex);
+    if (h === undefined) {
+      try { h = window.katex.renderToString('\\displaystyle ' + r.tex, { throwOnError: true, strict: 'ignore' }); } catch { h = null; }
+      texCache.set(r.tex, h);
+    }
+    if (h) return `<span class="eqk">${h}</span>`;
+  }
+  return eqToHtml(r.eq);
+}
 function runsToHtml(runs) {
-  return (runs || []).map(r => r.eq != null ? eqToHtml(r.eq) : (r.u ? `<u>${esc(r.t)}</u>` : esc(r.t ?? ''))).join('');
+  return (runs || []).map(r => r.eq != null ? eqHtml(r) : (r.u ? `<u>${esc(r.t)}</u>` : esc(r.t ?? ''))).join('');
 }
 function runsPlain(runs) { return (runs || []).map(r => r.eq != null ? '' : (r.t ?? '')).join(''); }
 

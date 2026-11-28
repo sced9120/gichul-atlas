@@ -51,7 +51,7 @@ def to_runs(src: str) -> list[dict]:
                 runs.append({"t": part[pos:m.start()], **({"u": True} if under else {})})
             script = latex_to_eqedit(m.group(1))
             size = measure_equation(script, base_unit=BASE_UNIT)
-            runs.append({"eq": script, "w": size.width, "h": size.height, "bl": size.base_line})
+            runs.append({"eq": script, "w": size.width, "h": size.height, "bl": size.base_line, "tex": m.group(1)})  # tex: 화면 미리보기용 원본 LaTeX
             pos = m.end()
         if pos < len(part):
             runs.append({"t": part[pos:], **({"u": True} if under else {})})

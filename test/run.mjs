@@ -38,3 +38,18 @@ console.log(`exam.hwpx ${bytes.length} bytes, ${(performance.now() - t0).toFixed
   if (!singleHtml(problems[0], 1, ctx).includes('pp-one')) { console.error('실패: 단일 문항 미리보기'); process.exit(1); }
   console.log('시험지 미리보기 확인');
 }
+
+// 글꼴: 본문 글자 모양이 HY신명조(5), 제목 글자 모양이 HY헤드라인M(6)으로 바뀌었는지, 수식은 KaTeX 로 모두 그려지는지
+{
+  const z = await JSZip.loadAsync(bytes);
+  const hd = await z.file('Contents/header.xml').async('string');
+  const face = id => (hd.match(new RegExp(`<hh:charPr id="${id}"[^>]*>[\\s\\S]*?<hh:fontRef hangul="(\\d+)"`)) || [])[1];
+  if (face(18) !== '5' || face(19) !== '5' || face(8) !== '6') { console.error('실패: 수능 글꼴 적용', face(18), face(19), face(8)); process.exit(1); }
+  console.log('수능 글꼴 확인');
+  const katex = (await import('katex')).default;
+  const all = JSON.parse(await readFile(join(root, 'site/data/math/problems.json'), 'utf8'));
+  let n = 0;
+  for (const q of all) for (const r of [...(q.stemRuns || []), ...(q.choiceRuns || []).flat()])
+    if (r.tex != null) { try { katex.renderToString(r.tex, { throwOnError: true, strict: 'ignore' }); n++; } catch (e) { console.error('실패: 수식', q.id, r.tex, e.message); process.exit(1); } }
+  console.log(`수식 ${n}개 KaTeX 확인`);
+}

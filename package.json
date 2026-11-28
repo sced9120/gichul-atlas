@@ -8,6 +8,7 @@
     "serve": "python3 -m http.server 8765 --directory site"
   },
   "dependencies": {
-    "jszip": "3.10.1"
+    "jszip": "3.10.1",
+    "katex": "^0.16.47"
   }
 }
