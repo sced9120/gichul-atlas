@@ -1,4 +1,4 @@
-import { buildExamHwpx, sortProblems } from './exam-hwpx.mjs?v=20261128d';
+import { buildExamHwpx, sortProblems } from './exam-hwpx.mjs?v=20261128f';
 import { sheetHtml, singleHtml } from './paper.mjs?v=20261128c';
 
 const $ = id => document.getElementById(id);

@@ -104,14 +104,17 @@ export async function buildExamHwpx({ JSZip, template, style: S, problems, loadI
 
   // 한컴 정품 출력과 같은 순서: renderingInfo 바로 뒤에 hc:img, 그다음 imgRect·imgClip·inMargin·imgDim.
   // (hc:img 를 뒤쪽에 두면 한글 모바일 뷰어 등에서 그림 자리만 잡히고 그림이 비어 보였다.)
-  const picXml = (binId, w, h) =>
+  // imgClip·imgDim 은 "그림 파일의 픽셀 수 × 75"(96dpi 기준) 단위다. 화면에 놓는 크기(w, h)와 다르다.
+  // 이 둘을 화면 크기로 적으면 한글이 그림의 일부(왼쪽 위)만 잘라 크게 보여 준다. (2026-11-28 사고)
+  const PX = 75;
+  const picXml = (binId, w, h, pw, ph) =>
     `<hp:pic id="${nextId()}" zOrder="${z++}" numberingType="PICTURE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" href="" groupLevel="0" instid="${nextId()}" reverse="0">` +
     `<hp:offset x="0" y="0"/><hp:orgSz width="${w}" height="${h}"/><hp:curSz width="${w}" height="${h}"/><hp:flip horizontal="0" vertical="0"/>` +
     `<hp:rotationInfo angle="0" centerX="${w >> 1}" centerY="${h >> 1}" rotateimage="1"/>` +
     `<hp:renderingInfo><hc:transMatrix e1="1" e2="0" e3="0" e4="0" e5="1" e6="0"/><hc:scaMatrix e1="1" e2="0" e3="0" e4="0" e5="1" e6="0"/><hc:rotMatrix e1="1" e2="0" e3="0" e4="0" e5="1" e6="0"/></hp:renderingInfo>` +
     `<hc:img binaryItemIDRef="${binId}" bright="0" contrast="0" effect="REAL_PIC" alpha="0"/>` +
     `<hp:imgRect><hc:pt0 x="0" y="0"/><hc:pt1 x="${w}" y="0"/><hc:pt2 x="${w}" y="${h}"/><hc:pt3 x="0" y="${h}"/></hp:imgRect>` +
-    `<hp:imgClip left="0" right="${w}" top="0" bottom="${h}"/><hp:inMargin left="0" right="0" top="0" bottom="0"/><hp:imgDim dimwidth="${w}" dimheight="${h}"/>` +
+    `<hp:imgClip left="0" right="${pw * PX}" top="0" bottom="${ph * PX}"/><hp:inMargin left="0" right="0" top="0" bottom="0"/><hp:imgDim dimwidth="${pw * PX}" dimheight="${ph * PX}"/>` +
     `<hp:effects/>` +
     `<hp:sz width="${w}" widthRelTo="ABSOLUTE" height="${h}" heightRelTo="ABSOLUTE" protect="0"/>` +
     `<hp:pos treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="COLUMN" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>` +
@@ -144,7 +147,7 @@ export async function buildExamHwpx({ JSZip, template, style: S, problems, loadI
       const numW = 1700, w = S.blockWidth - numW - 300;
       const h = Math.round(w * p.imageSize[1] / p.imageSize[0]);
       inner.push(para(S.stemPara, run(S.stemChar, table(
-        [[para(S.stemPara, run(S.stemChar, `<hp:t>${no}.</hp:t>`)), para(S.choicePara, run(S.choiceChar, picXml(binId, w, h)))]],
+        [[para(S.stemPara, run(S.stemChar, `<hp:t>${no}.</hp:t>`)), para(S.choicePara, run(S.choiceChar, picXml(binId, w, h, p.imageSize[0], p.imageSize[1])))]],
         [numW, w + 200], { vAlign: 'TOP', minHeight: h, margin: [0, 0, 0, 0] }))));
     } else {
       // 발문: "N. ... [3.5점]"
@@ -152,9 +155,10 @@ export async function buildExamHwpx({ JSZip, template, style: S, problems, loadI
       // 그림: 그림 부분만 이미지로, 가운데
       if (p.figure) {
         const binId = await embedImage(p.figure);
-        const w = Math.round((p.figureWidthMm ?? 40) * HWP_PER_MM);
+        // 한 단(26301)보다 넓으면 한글이 그림을 잘라 보여 주므로 단 너비의 95% 로 줄인다
+        const w = Math.min(Math.round((p.figureWidthMm ?? 40) * HWP_PER_MM), Math.floor(S.blockWidth * 0.95));
         const h = Math.round(w * p.figureSize[1] / p.figureSize[0]);
-        inner.push(para(S.figurePara, run(S.choiceChar, picXml(binId, w, h))));
+        inner.push(para(S.figurePara, run(S.choiceChar, picXml(binId, w, h, p.figureSize[0], p.figureSize[1]))));
       }
       if (p.choiceRuns) {
         const layout = choiceLayoutOf(p);
@@ -223,7 +227,7 @@ export async function buildExamHwpx({ JSZip, template, style: S, problems, loadI
   const setFont = (xml, ids, face) => ids.reduce((x, id) => x.replace(
     new RegExp(`(<hh:charPr id="${id}"[^>]*>[\\s\\S]*?<hh:fontRef )[^>]*?(/>)`),
     `$1hangul="${face}" latin="${face}" hanja="${face}" japanese="${face}" other="${face}" symbol="${face}" user="${face}"$2`), xml);
-  header = setFont(setFont(header, [18, 19, 23, 24, 35], 5), [8, 9, 10, 11, 15], 6);
+  header = setFont(setFont(header, [15, 18, 19, 23, 24, 35], 5), [8, 9, 10, 11], 6);   // 15: 안내 상자 글자(신명조 굵게)
   zip.file('Contents/header.xml', header, { createFolders: false });
   zip.file('Contents/section0.xml', section, { createFolders: false });
   zip.file('Contents/content.hpf', hpf, { createFolders: false });
