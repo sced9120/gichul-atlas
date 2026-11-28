@@ -19,3 +19,11 @@ const bytes = await buildExamHwpx({
 await mkdir(join(root, 'out'), { recursive: true });
 await writeFile(join(root, 'out/exam.hwpx'), bytes);
 console.log(`exam.hwpx ${bytes.length} bytes, ${(performance.now() - t0).toFixed(0)} ms`);
+
+// 줄 배치 정보가 남으면 한글이 "손상·변조" 경고를 띄운다 (2026-11-28 사고) — 남아 있으면 실패.
+{
+  const z = await JSZip.loadAsync(bytes);
+  const sec = await z.file('Contents/section0.xml').async('string');
+  if (/linesegarray/.test(sec)) { console.error('실패: section0.xml 에 linesegarray 가 남아 있음'); process.exit(1); }
+  console.log('줄 배치 정보 없음 확인');
+}

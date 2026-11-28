@@ -193,6 +193,9 @@ export async function buildExamHwpx({ JSZip, template, style: S, problems, loadI
   };
   section = section.replace(/\{\{([A-Z0-9_]+)\}\}/g, (_, k) => esc(fill[k] ?? ''));
   section = section.replace('</hs:sec>', out.join('') + '</hs:sec>');
+  // 글자를 바꾼 문단에 옛 줄 배치 정보(linesegarray)가 남으면 한글이 "문서가 손상되었거나 변조되었을 가능성" 경고를 띄운다.
+  // 줄 배치는 한글이 열 때 다시 계산하므로 통째로 지운다.
+  section = section.replace(/<hp:linesegarray>[\s\S]*?<\/hp:linesegarray>|<hp:linesegarray\s*\/>/g, '');
 
   if (imgItems.length) {
     const headerItem = /<opf:item id="header"[^>]*\/>/;

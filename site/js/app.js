@@ -1,4 +1,4 @@
-import { buildExamHwpx, sortProblems } from './exam-hwpx.mjs?v=20261108c';
+import { buildExamHwpx, sortProblems } from './exam-hwpx.mjs?v=20261128a';
 
 const $ = id => document.getElementById(id);
 const AREA = 'math';
