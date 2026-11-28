@@ -4,3 +4,10 @@ __pycache__/
 *.raw.hwpx
 .DS_Store
 analysis-team/work/
+
+# 하네스: 이 컴퓨터만의 설정·비밀 값·가상 환경·로컬 기록
+.venv/
+harness.local.json
+.env.local
+analysis-team/.runner.lock
+analysis-team/log/local/

@@ -42,7 +42,7 @@ inbox/                시험지·정답표 PDF 넣는 곳 (분석 팀이 가져�
 analysis-team/        기출 분석 팀: RUNBOOK, roles/, queue.json, log/, reference/
 review/               선생님 확인이 필요한 문항 (needs_teacher.json)
 data/<교과>/          문항 원본(LaTeX)과 그림 — 지금은 data/math/
-tools/                배포·분석 스크립트 (build_problems, check_problems, pdf_pages, crop_pdf, prepare_template, preprocess, hwpeq, runner, ebsi_auto)
+tools/                배포·분석 스크립트 (build_problems, check_problems, pdf_pages, crop_pdf, prepare_template, preprocess, hwpeq, runner, harness, ebsi_auto)
 site/                 배포되는 정적 사이트 (Cloudflare)
   index.html          교과 고르는 홈 (site/data/areas.json)
   math/               수학 검색·다운로드 화면 (/math/)
