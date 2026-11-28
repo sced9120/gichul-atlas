@@ -9,7 +9,10 @@
 
 이 컴퓨터만의 설정은 저장소에 올리지 않는 두 파일에 둔다 (.gitignore):
   harness.local.json  — setup 이 기록하는 도구 경로 (claude, node, npm, git). 예약 작업은 셸 설정을 읽지 않아서 필요하다.
-  .env.local          — 비밀 값. 선생님이 직접 만든다. 예: GEMINI_API_KEY=…  (없으면 Gemini 칸을 건너뛰고 Claude 만 씀)
+  .env.local          — 비밀 값·이 컴퓨터 설정. 선생님이 직접 만든다. 예: GEMINI_API_KEY=… (없으면 Claude 만 씀), RUNNER_HOST=집-맥북,
+                        RUNNER_ARGS="--order newest --grade 고3" (예약 실행의 러너 옵션)
+
+컴퓨터 여러 대에서 돌려도 된다 — 시험지 맡기·최신 위 반영·멈출 때 저장 (tools/gitsync.py, docs/runner.md).
 """
 
 import argparse
@@ -171,6 +174,9 @@ def run(a, extra: list[str]) -> int:
     LOCK.write_text(f"{platform.node()} pid {os.getpid()} {stamp.isoformat(timespec='minutes')}", encoding="utf-8")
     e = env()
     py = str(vpy()) if vpy().exists() else sys.executable
+    if not extra and e.get("RUNNER_ARGS"):  # 예약 실행의 러너 옵션 — .env.local 의 RUNNER_ARGS="--order newest --grade 고3"
+        import shlex
+        extra = shlex.split(e["RUNNER_ARGS"])
     steps = [
         ("최신 받기", ["git", "pull", "-q", "--rebase", "--autostash", "origin", "main"]),
         ("접수", [py, "tools/runner.py", "register"]),
