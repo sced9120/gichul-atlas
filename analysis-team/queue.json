@@ -1734,10 +1734,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/260903_기하-1.pdf",
-   "status": "doing",
+   "status": "done",
    "pdf": "inbox/260903_기하.pdf",
-   "owner": "vm",
-   "claimed_at": "2026-11-29T10:04+09:00"
+   "finished_at": "2026-11-29T10:09+09:00"
   },
   {
    "id": "kice-2027-09-stat",
