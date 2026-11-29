@@ -1715,10 +1715,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/260903_미적분-1.pdf",
-   "status": "doing",
+   "status": "done",
    "pdf": "inbox/260903_미적분.pdf",
-   "owner": "vm",
-   "claimed_at": "2026-11-29T09:43+09:00"
+   "finished_at": "2026-11-29T09:50+09:00"
   },
   {
    "id": "kice-2027-09-geom",

@@ -1,0 +1,586 @@
+{
+ "exam": "kice-2027-09-calc",
+ "started": "2026-11-29T09:43+09:00",
+ "problems": {
+  "23": {
+   "id": "kice-2027-09-calc-q23",
+   "no": 23,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  발문·선택지 원본과 일치, 극한값 1/2(④) 직접 확인, 로그함수 극한 02-01 적절"
+   ],
+   "image": "analysis-team/work/kice-2027-09-calc/q23.png",
+   "page": 9,
+   "box": [
+    0.0973,
+    0.2203,
+    0.5197,
+    0.2959
+   ],
+   "text": "23. lim x→0 ln(2x+1) x 의 값은? [2점] ①5 1 ②4 1 ③3 1 ④2 1 ⑤1",
+   "type": "선택형",
+   "points": 2,
+   "key_answer": 4,
+   "intent": "로그함수의 극한값을 구 할 수 있는가?",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "$\\lim_{x\\to 0} \\frac{x}{\\ln(2x+1)}$ 의 값은?",
+   "choices": [
+    "$\\frac{1}{5}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{1}{2}$",
+    "$1$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 4,
+   "answer": 4,
+   "subject": "미적분II",
+   "unit": "미분법",
+   "standards": [
+    "[12미적Ⅱ-02-01]"
+   ],
+   "concepts": [
+    "로그함수의 극한"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "24": {
+   "id": "kice-2027-09-calc-q24",
+   "no": 24,
+   "node": "done",
+   "level": {
+    "transcribe": 1
+   },
+   "reviews": 1,
+   "history": [
+    "transcribe: sonnet-low → sonnet-medium (자동 대조: 원본 글자와 다름 — 원본에만 '0224', 옮긴 글에만 '')",
+    "orbit#1: PASS  발문·선택지·[3점] 원본과 일치('0224'는 쪽번호 잡음), 부분적분 [(3x+1)e^x]_0^1-3(e-1)=e+2 → ①로 정답표와 일치, 미적분II 적분법 03-03·03-01 적합"
+   ],
+   "image": "analysis-team/work/kice-2027-09-calc/q24.png",
+   "page": 9,
+   "box": [
+    0.5114,
+    0.1881,
+    0.9215,
+    0.9399
+   ],
+   "text": "20 24. ∫ 0 1 (3x+1)exdx의 값은? [3점] ①e+2 ②2e ③e+3 ④2e+1 ⑤2e+2 이 문제지에 관한 저작권은 한국교육과정평가원에 있습니다.",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 1,
+   "intent": "부분적분법을 이용하여 정적분을 계산할 수 있는가?",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "$\\int_{0}^{1} (3x+1)e^{x} dx$ 의 값은?",
+   "choices": [
+    "$e+2$",
+    "$2e$",
+    "$e+3$",
+    "$2e+1$",
+    "$2e+2$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 0.9429,
+   "missing": "0224",
+   "extra": "",
+   "solved": 1,
+   "answer": 1,
+   "subject": "미적분II",
+   "unit": "적분법",
+   "standards": [
+    "[12미적Ⅱ-03-03]",
+    "[12미적Ⅱ-03-01]"
+   ],
+   "concepts": [
+    "부분적분법",
+    "지수함수의 정적분"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "대조 0.9429",
+    "경계·교육과정",
+    "사다리 올라감"
+   ]
+  },
+  "25": {
+   "id": "kice-2027-09-calc-q25",
+   "no": 25,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본 일치(자동대조 '2'는 지수 표기 차이), -1<r≤1 → 4<k²≤36 → k=±3~±6 8개(③) 확인, 01-03 적절"
+   ],
+   "image": "analysis-team/work/kice-2027-09-calc/q25.png",
+   "page": 10,
+   "box": [
+    0.0973,
+    0.1349,
+    0.5197,
+    0.2481
+   ],
+   "text": "25. 정수 k에 대하여 수열 {an}의 일반항을 an=( 16 k2−20) n 이라 하자. 수열 {an}이 수렴하도록 하는 k의 개수는? [3점] ①2 ②5 ③8 ④11 ⑤14 2",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 3,
+   "intent": "등비수열의 수렴 조건을 이용하여 공비를 구할 수 있는가?",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "정수 $k$ 에 대하여 수열 $\\{a_n\\}$ 의 일반항을\n$a_n=\\left(\\frac{k^2-20}{16}\\right)^n$\n이라 하자. 수열 $\\{a_n\\}$ 이 수렴하도록 하는 $k$ 의 개수는?",
+   "choices": [
+    "$2$",
+    "$5$",
+    "$8$",
+    "$11$",
+    "$14$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 0.9912,
+   "missing": "2",
+   "extra": "",
+   "solved": 3,
+   "answer": 3,
+   "subject": "미적분II",
+   "unit": "수열의 극한",
+   "standards": [
+    "[12미적Ⅱ-01-03]"
+   ],
+   "concepts": [
+    "등비수열의 수렴 조건",
+    "공비의 범위"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "26": {
+   "id": "kice-2027-09-calc-q26",
+   "no": 26,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본 일치, 그림 조각은 그래프만 담고 잘림 없음, 접선 y=-3/2x+5/2·넓이 2ln(4/3)-1/4(②) 확인, 분류 적절"
+   ],
+   "image": "analysis-team/work/kice-2027-09-calc/q26.png",
+   "page": 10,
+   "box": [
+    0.5114,
+    0.1271,
+    0.9215,
+    0.9399
+   ],
+   "text": "20 26. 곡선 y= x2+x 2 (x>0) 위의 점 (1,1)에서의 접선을 l이라 하자. 곡선 y= x2+x 2 (x>0)과 직선 l 및 직선 x=2로 둘러싸인 부분의 넓이는? [3점] ①2ln3 4−3 1 ②2ln3 4−4 1 ③2ln3 4−8 1 ④2ln2 3−4 1 ⑤2ln2 3−8 1 이 문제지에 관한 저작권은 한국교육과정평가원에 있습니다.",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 2,
+   "intent": "곡선 위의 점에서의 접 선의 방정식을 구하고, 정적분을 이용하 여 넓이를 구할 수 있는가?",
+   "figureHint": true,
+   "feedback": null,
+   "stem": "곡선 $y=\\frac{2}{x^2+x}$ $(x>0)$ 위의 점 $(1, 1)$ 에서의 접선을 $l$ 이라 하자. 곡선 $y=\\frac{2}{x^2+x}$ $(x>0)$ 과 직선 $l$ 및 직선 $x=2$ 로 둘러싸인 부분의 넓이는?",
+   "choices": [
+    "$2\\ln\\frac{4}{3}-\\frac{1}{3}$",
+    "$2\\ln\\frac{4}{3}-\\frac{1}{4}$",
+    "$2\\ln\\frac{4}{3}-\\frac{1}{8}$",
+    "$2\\ln\\frac{3}{2}-\\frac{1}{4}$",
+    "$2\\ln\\frac{3}{2}-\\frac{1}{8}$"
+   ],
+   "figure_box": {
+    "x0": 0.12,
+    "y0": 0.195,
+    "x1": 0.86,
+    "y1": 0.445
+   },
+   "figureWidthMm": 50,
+   "figure": "images/kice-2027-09-calc-q26-fig.png",
+   "match": 0.9811,
+   "missing": "0226",
+   "extra": "",
+   "solved": 2,
+   "answer": 2,
+   "subject": "미적분II",
+   "unit": "적분법",
+   "standards": [
+    "[12미적Ⅱ-03-05]",
+    "[12미적Ⅱ-02-08]",
+    "[12미적Ⅱ-02-04]",
+    "[12미적Ⅱ-03-01]"
+   ],
+   "concepts": [
+    "접선의 방정식",
+    "함수의 몫의 미분",
+    "곡선과 직선으로 둘러싸인 넓이"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "그림",
+    "경계·교육과정"
+   ]
+  },
+  "27": {
+   "id": "kice-2027-09-calc-q27",
+   "no": 27,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본 일치, g'(0)=e^{2√3}/3, f'(1)=-3 → h'(1)=-e^{2√3}(⑤) 확인, 합성함수 미분 02-05 적절"
+   ],
+   "image": "analysis-team/work/kice-2027-09-calc/q27.png",
+   "page": 11,
+   "box": [
+    0.0973,
+    0.1286,
+    0.5197,
+    0.2978
+   ],
+   "text": "27. 함수 f(x)=(lnx)3−3lnx에 대하여 x≥−2에서 정의된 함수 g(x)는 x>−2에서 미분가능하고 t≥e인 모든 실수 t에 대하여 g(f(t))=t2을 만족시킨다. x>e 1에서 정의된 함수 h(x)=g(f(x))에 대하여 h′(1)의 값은? [3점] ①− 3 e2√3 ②− 5 2e2√3 ③− 2 e2√3 ④− 3 2e2√3 ⑤−e2√3 2",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 5,
+   "intent": "합성함수의 미분법을 이 용하여 주어진 함수의 미분계수를 구할 수 있는가?",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "함수 $f(x)=(\\ln x)^3-3\\ln x$ 에 대하여 $x\\ge -2$ 에서 정의된 함수 $g(x)$ 는 $x>-2$ 에서 미분가능하고 $t\\ge e$ 인 모든 실수 $t$ 에 대하여 $g(f(t))=t^2$ 을 만족시킨다. $x>\\frac{1}{e}$ 에서 정의된 함수 $h(x)=g(f(x))$ 에 대하여 $h'(1)$ 의 값은?",
+   "choices": [
+    "$-\\frac{e^{2\\sqrt{3}}}{3}$",
+    "$-\\frac{2e^{2\\sqrt{3}}}{5}$",
+    "$-\\frac{e^{2\\sqrt{3}}}{2}$",
+    "$-\\frac{2e^{2\\sqrt{3}}}{3}$",
+    "$-e^{2\\sqrt{3}}$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 0.9961,
+   "missing": "2",
+   "extra": "",
+   "solved": 5,
+   "answer": 5,
+   "subject": "미적분II",
+   "unit": "미분법",
+   "standards": [
+    "[12미적Ⅱ-02-05]",
+    "[12미적Ⅱ-02-01]"
+   ],
+   "concepts": [
+    "합성함수의 미분법",
+    "로그함수의 미분"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "28": {
+   "id": "kice-2027-09-calc-q28",
+   "no": 28,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본 일치, 그림 조각에 글자 없이 도형만, sinα=3/5에서 dθ/dα=17/13, dt/dα=2 → 17/26(④) 확인, 분류 적절"
+   ],
+   "image": "analysis-team/work/kice-2027-09-calc/q28.png",
+   "page": 11,
+   "box": [
+    0.5114,
+    0.1294,
+    0.9215,
+    0.9399
+   ],
+   "text": "20 28. 점 O를 중심으로 하고 반지름의 길이가 2인 원 C가 있다. OA =5인 점 A 에 대하여 선분 OA 와 원 C가 만나는 점을 B라 하자. 점 A 를 지나고 점 O를 지나지 않는 직선이 원 C와 서로 다른 두 점에서 만날 때, 두 점을 P , Q( AP < AQ)라 하자. 점 Q를 포함하지 않는 호 BP 와 두 선분 AB, AP 로 둘러싸인 도형의 넓이를 t라 할 때, ∠OPQ =f(t)라 하면 f(t)는 미분가능한 함수이다. tanf(k)=2 3인 실수 k에 대하여 f′(k)의 값은? [4점] ① 13 7 ② 26 15 ③ 13 8 ④ 26 17 ⑤ 13 9 이 문제지에 관한 저작권은 한국교육과정평가원에 있습니다.",
+   "type": "선택형",
+   "points": 4,
+   "key_answer": 4,
+   "intent": "사인법칙, 삼각함수의 덧 셈정리, 음함수의 미분법을 이용하여 미 분계수를 구할 수 있는가?",
+   "figureHint": true,
+   "feedback": null,
+   "stem": "점 $\\mathrm{O}$를 중심으로 하고 반지름의 길이가 $2$인 원 $C$가 있다. $\\overline{\\mathrm{OA}}=5$인 점 $\\mathrm{A}$에 대하여 선분 $\\mathrm{OA}$와 원 $C$가 만나는 점을 $\\mathrm{B}$라 하자. 점 $\\mathrm{A}$를 지나고 점 $\\mathrm{O}$를 지나지 않는 직선이 원 $C$와 서로 다른 두 점에서 만날 때, 두 점을 $\\mathrm{P}$, $\\mathrm{Q}$ $(\\overline{\\mathrm{AP}}<\\overline{\\mathrm{AQ}})$라 하자. 점 $\\mathrm{Q}$를 포함하지 않는 호 $\\mathrm{BP}$와 두 선분 $\\mathrm{AB}$, $\\mathrm{AP}$로 둘러싸인 도형의 넓이를 $t$라 할 때, $\\angle \\mathrm{OPQ}=f(t)$라 하면 $f(t)$는 미분가능한 함수이다. $\\tan f(k)=\\frac{3}{2}$인 실수 $k$에 대하여 $f'(k)$의 값은?",
+   "choices": [
+    "$\\frac{7}{13}$",
+    "$\\frac{15}{26}$",
+    "$\\frac{8}{13}$",
+    "$\\frac{17}{26}$",
+    "$\\frac{9}{13}$"
+   ],
+   "figure_box": {
+    "x0": 0.07,
+    "y0": 0.24,
+    "x1": 0.91,
+    "y1": 0.43
+   },
+   "figureWidthMm": 60,
+   "figure": "images/kice-2027-09-calc-q28-fig.png",
+   "match": 0.9897,
+   "missing": "0228",
+   "extra": "",
+   "solved": 4,
+   "answer": 4,
+   "subject": "미적분II",
+   "unit": "미분법",
+   "standards": [
+    "[12미적Ⅱ-02-07]",
+    "[12미적Ⅱ-02-02]",
+    "[12미적Ⅱ-02-03]"
+   ],
+   "concepts": [
+    "음함수의 미분법",
+    "삼각함수의 덧셈정리",
+    "사인법칙"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "그림",
+    "4점",
+    "경계·교육과정"
+   ]
+  },
+  "29": {
+   "id": "kice-2027-09-calc-q29",
+   "no": 29,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본 일치, r=-1/2, a1=24 → 36·a4·a6=81 확인, 등비급수·급수 분류 적절"
+   ],
+   "image": "analysis-team/work/kice-2027-09-calc/q29.png",
+   "page": 12,
+   "box": [
+    0.0973,
+    0.1677,
+    0.5197,
+    0.3872
+   ],
+   "text": "29. 수열 {an}은 등비수열이고, 수열 {bn}을 모든 자연수 n에 대하여 bn= an−a1 (an≥10) (an) 2 (an<10) 이라 하자. 수열 {bn}은 다음 조건을 만족시킨다. (가) (b2) 2=36b3 (나) 급수 ∑ n=1 ∞ bn은 수렴하고 그 합은 12이다. a1>0이고 a2<0일 때, 36× a4× a6의 값을 구하시오. [4점]",
+   "type": "단답형",
+   "points": 4,
+   "key_answer": 81,
+   "intent": "귀납적으로 정의된 수열 의 일반항을 구하고 등비급수의 합을 계 산할 수 있는가?",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "수열 $\\{a_n\\}$은 등비수열이고, 수열 $\\{b_n\\}$을 모든 자연수 $n$에 대하여\n$b_n=\\begin{cases} a_n-a_1 & (|a_n|\\geq 10) \\\\ (a_n)^2 & (|a_n|<10) \\end{cases}$\n이라 하자. 수열 $\\{b_n\\}$은 다음 조건을 만족시킨다.\n(가) $(b_2)^2=36b_3$\n(나) 급수 $\\sum_{n=1}^{\\infty} b_n$은 수렴하고 그 합은 $12$이다.\n$a_1>0$이고 $a_2<0$일 때, $36\\times a_4\\times a_6$의 값을 구하시오.",
+   "choices": null,
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 81,
+   "answer": 81,
+   "subject": "미적분II",
+   "unit": "수열의 극한",
+   "standards": [
+    "[12미적Ⅱ-01-05]",
+    "[12미적Ⅱ-01-03]",
+    "[12미적Ⅱ-01-04]"
+   ],
+   "concepts": [
+    "등비급수의 합",
+    "등비수열의 수렴",
+    "급수의 수렴 조건"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "4점",
+    "경계·교육과정"
+   ]
+  },
+  "30": {
+   "id": "kice-2027-09-calc-q30",
+   "no": 30,
+   "node": "done",
+   "level": {
+    "classify": 1
+   },
+   "reviews": 2,
+   "history": [
+    "orbit#1: FIX classify 옮김·정답(47√2/2 → 49) 맞음. 다만 ∫g dx 처리에 부분적분(또는 역함수 넓이 관계)이 필요하므로 [12미적Ⅱ-03-03] 부분적분법 추가가 필요하고, g'을 직접 구하지 않으므로 [12미적Ⅱ-02-07]은 핵심이 아님",
+    "classify: opus-low → opus-medium (orbit FIX: 옮김·정답(47√2/2 → 49) 맞음. 다만 ∫g dx 처리에 부분적분(또는 역함수 넓이 관계)이 필요하므)",
+    "orbit#2: PASS  발문·수식·[4점] 원본과 일치, x=f(t) 치환 시 둘째 적분=∫_0^2 2^{2t-½cosπt}dt, 첫째는 부분적분 후 t=s+1로 같은 항이 상쇄되어 ¼(3f(3)-f(1))=47√2/2 → p+q=49로 정답표와 일치, 분류(치환·부분적분·역함수 정적분) 적합"
+   ],
+   "image": "analysis-team/work/kice-2027-09-calc/q30.png",
+   "page": 12,
+   "box": [
+    0.5114,
+    0.1286,
+    0.9215,
+    0.8122
+   ],
+   "text": "30. 함수 f(x)=2 2x+2 1cosπx 의 역함수 g(x)는 양의 실수 전체의 집합에서 연속인 도함수를 갖는다. 4 1∫ f(3) f(1) g(x)dx+∫ f(2) f(0) x 24g(x)g′(x)dx=p q√2 일 때, p+q의 값을 구하시오. (단, p와 q는 서로소인 자연수이다.) [4점]",
+   "type": "단답형",
+   "points": 4,
+   "key_answer": 49,
+   "intent": "치환적분법과 정적분의 성질 및 삼각함수의 성질을 이용하여 주 어진 정적분의 값을 구할 수 있는가?",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "함수 $f(x)=2^{2x+\\frac{1}{2}\\cos \\pi x}$의 역함수 $g(x)$는 양의 실수 전체의 집합에서 연속인 도함수를 갖는다.\n$\\frac{1}{4}\\int_{f(1)}^{f(3)} g(x)dx+\\int_{f(0)}^{f(2)} \\frac{2^{4g(x)}g'(x)}{x}dx=\\frac{q}{p}\\sqrt{2}$\n일 때, $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
+   "choices": null,
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 49,
+   "answer": 49,
+   "subject": "미적분II",
+   "unit": "적분법",
+   "standards": [
+    "[12미적Ⅱ-03-02]",
+    "[12미적Ⅱ-03-03]",
+    "[12미적Ⅱ-03-01]",
+    "[12미적Ⅰ-03-03]",
+    "[10공수2-03-03]"
+   ],
+   "concepts": [
+    "치환적분법",
+    "부분적분법",
+    "역함수의 정적분",
+    "지수함수의 정적분"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "4점",
+    "경계·교육과정",
+    "사다리 올라감"
+   ]
+  }
+ },
+ "costs": [
+  {
+   "at": "2026-11-29T09:44+09:00",
+   "role": "transcribe",
+   "level": "sonnet-low",
+   "problems": 5,
+   "sec": 57,
+   "in": 2257,
+   "out": 1374,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T09:44+09:00",
+   "role": "transcribe",
+   "level": "sonnet-low",
+   "problems": 3,
+   "sec": 57,
+   "in": 2150,
+   "out": 1423,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T09:45+09:00",
+   "role": "solve",
+   "level": "haiku",
+   "problems": 7,
+   "sec": 87,
+   "in": 2848,
+   "out": 151,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T09:46+09:00",
+   "role": "classify",
+   "level": "opus-low",
+   "problems": 7,
+   "sec": 47,
+   "in": 7909,
+   "out": 1200,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T09:47+09:00",
+   "role": "orbit",
+   "level": "opus-low",
+   "problems": 7,
+   "sec": 79,
+   "in": 6767,
+   "out": 894,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T09:48+09:00",
+   "role": "transcribe",
+   "level": "sonnet-medium",
+   "problems": 1,
+   "sec": 45,
+   "in": 1322,
+   "out": 145,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T09:49+09:00",
+   "role": "solve",
+   "level": "haiku",
+   "problems": 1,
+   "sec": 37,
+   "in": 300,
+   "out": 23,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T09:49+09:00",
+   "role": "classify",
+   "level": "opus-low",
+   "problems": 1,
+   "sec": 31,
+   "in": 4502,
+   "out": 158,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T09:50+09:00",
+   "role": "classify",
+   "level": "opus-medium",
+   "problems": 1,
+   "sec": 35,
+   "in": 13046,
+   "out": 225,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T09:50+09:00",
+   "role": "orbit",
+   "level": "opus-low",
+   "problems": 2,
+   "sec": 43,
+   "in": 2424,
+   "out": 361,
+   "unit": "chars"
+  }
+ ]
+}
