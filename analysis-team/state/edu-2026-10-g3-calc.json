@@ -1,0 +1,513 @@
+{
+ "exam": "edu-2026-10-g3-calc",
+ "started": "2026-11-29T09:11+09:00",
+ "problems": {
+  "23": {
+   "id": "edu-2026-10-g3-calc-q23",
+   "no": 23,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 전사 일치, 극한값 5/2로 정답 ⑤ 확인, 로그함수 극한 02-01 분류 적절"
+   ],
+   "image": "analysis-team/work/edu-2026-10-g3-calc/q23.png",
+   "page": 9,
+   "box": [
+    0.0973,
+    0.2073,
+    0.5117,
+    0.2767
+   ],
+   "text": "23. lim x→0 2x2 ln(1+5x2)의 값은? [2점] ① 2 1 ② 1 ③ 2 3 ④ 2 ⑤ 2 5",
+   "type": "선택형",
+   "points": 2,
+   "key_answer": 5,
+   "intent": "로그함수의 극한값을 계산한다.",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "$\\lim_{x \\to 0} \\frac{\\ln(1+5x^2)}{2x^2}$ 의 값은?",
+   "choices": [
+    "$\\frac{1}{2}$",
+    "$1$",
+    "$\\frac{3}{2}$",
+    "$2$",
+    "$\\frac{5}{2}$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 5,
+   "answer": 5,
+   "subject": "미적분II",
+   "unit": "미분법",
+   "standards": [
+    "[12미적Ⅱ-02-01]"
+   ],
+   "concepts": [
+    "로그함수의 극한"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "24": {
+   "id": "edu-2026-10-g3-calc-q24",
+   "no": 24,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, ∫(1/x+1/x²)=ln2+1/2로 정답 ① 확인, 03-01 분류 적절"
+   ],
+   "image": "analysis-team/work/edu-2026-10-g3-calc/q24.png",
+   "page": 9,
+   "box": [
+    0.5034,
+    0.1766,
+    0.848,
+    0.2673
+   ],
+   "text": "24. ∫ 1 2 x2 x+1dx의 값은? [3점] ① ln2+2 1 ② ln2+1 ③ 2ln2+2 1 ④ 2ln2+1 ⑤ 2ln2+2 3",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 1,
+   "intent": "적분법을 이해하여 적분값을 구한다.",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "$\\int_{1}^{2} \\frac{x+1}{x^2} dx$ 의 값은?",
+   "choices": [
+    "$\\ln 2+\\frac{1}{2}$",
+    "$\\ln 2+1$",
+    "$2\\ln 2+\\frac{1}{2}$",
+    "$2\\ln 2+1$",
+    "$2\\ln 2+\\frac{3}{2}$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 1,
+   "answer": 1,
+   "subject": "미적분II",
+   "unit": "적분법",
+   "standards": [
+    "[12미적Ⅱ-03-01]"
+   ],
+   "concepts": [
+    "y=x^n의 정적분",
+    "1/x의 정적분"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "25": {
+   "id": "edu-2026-10-g3-calc-q25",
+   "no": 25,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, 1/(4k)=k에서 k=1/2로 정답 ② 확인, 극한 대소관계·성질 01-02 적절"
+   ],
+   "image": "analysis-team/work/edu-2026-10-g3-calc/q25.png",
+   "page": 10,
+   "box": [
+    0.0973,
+    0.139,
+    0.5117,
+    0.2487
+   ],
+   "text": "25. 상수 k(k>0)과 수열 {an}이 모든 자연수 n에 대하여 (k×an−n2) 2<n2 을 만족시킨다. lim n→∞ 4n2+1 an =k일 때, k의 값은? [3점] ① 4 1 ② 2 1 ③ 1 ④ 2 ⑤ 4",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 2,
+   "intent": "수열의 극한의 대소 관계를 이해하여",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "상수 $k$($k>0$)과 수열 $\\{a_n\\}$이 모든 자연수 $n$에 대하여\n$\\left(k \\times a_n-n^2\\right)^2 < n^2$\n을 만족시킨다. $\\lim_{n \\to \\infty} \\frac{a_n}{4n^2+1}=k$일 때, $k$의 값은?",
+   "choices": [
+    "$\\frac{1}{4}$",
+    "$\\frac{1}{2}$",
+    "$1$",
+    "$2$",
+    "$4$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 2,
+   "answer": 2,
+   "subject": "미적분II",
+   "unit": "수열의 극한",
+   "standards": [
+    "[12미적Ⅱ-01-02]"
+   ],
+   "concepts": [
+    "수열의 극한의 대소 관계",
+    "수열의 극한의 성질"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "26": {
+   "id": "edu-2026-10-g3-calc-q26",
+   "no": 26,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  발문·선택지 원본과 일치, 그림 조각은 도형만 포함(오른쪽 잘림은 원본 자체와 동일), 부피 π/8·(2e-3)로 정답 ③ 확인, 03-06·03-03 적절"
+   ],
+   "image": "analysis-team/work/edu-2026-10-g3-calc/q26.png",
+   "page": 10,
+   "box": [
+    0.5034,
+    0.1225,
+    0.876,
+    0.4036
+   ],
+   "text": "(미적분 26. 그림과 같이 곡선 y=√ 1+(lnx)2과 x축 및 두 직선 x=1, x=e로 둘러싸인 부분을 밑면으로 하는 입체도형이 있다. 이 입체도형을 x축에 수직인 평면으로 자른 단면이 모두 반원일 때, 이 입체도형의 부피는? [3점] ① 8 (e−1)π ② 16 (4e−7)π ③ 8 (2e−3)π ④ 16 (4e−5)π ⑤ 4 (e−1)π",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 3,
+   "intent": "적분법을 이해하여 입체도형의 부피를",
+   "figureHint": true,
+   "feedback": null,
+   "stem": "그림과 같이 곡선 $y=\\sqrt{1+(\\ln x)^2}$ 과 $x$축 및 두 직선 $x=1$, $x=e$로 둘러싸인 부분을 밑면으로 하는 입체도형이 있다. 이 입체도형을 $x$축에 수직인 평면으로 자른 단면이 모두 반원일 때, 이 입체도형의 부피는?",
+   "choices": [
+    "$\\frac{(e-1)\\pi}{8}$",
+    "$\\frac{(4e-7)\\pi}{16}$",
+    "$\\frac{(2e-3)\\pi}{8}$",
+    "$\\frac{(4e-5)\\pi}{16}$",
+    "$\\frac{(e-1)\\pi}{4}$"
+   ],
+   "figure_box": {
+    "x0": 0.05,
+    "y0": 0.38,
+    "x1": 1.0,
+    "y1": 0.8
+   },
+   "figureWidthMm": 60,
+   "figure": "images/edu-2026-10-g3-calc-q26-fig.png",
+   "match": 0.9795,
+   "missing": "26미분적",
+   "extra": "",
+   "solved": 3,
+   "answer": 3,
+   "subject": "미적분II",
+   "unit": "적분법",
+   "standards": [
+    "[12미적Ⅱ-03-06]",
+    "[12미적Ⅱ-03-03]"
+   ],
+   "concepts": [
+    "입체도형의 부피",
+    "부분적분법"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "그림",
+    "대조 0.9795",
+    "경계·교육과정"
+   ]
+  },
+  "27": {
+   "id": "edu-2026-10-g3-calc-q27",
+   "no": 27,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, e^b=2·a=2, f(x)=8에서 e^x=4·f'=10이므로 g'(8)=1/10 정답 ④ 확인, 역함수 미분·미분가능성 분류 적절"
+   ],
+   "image": "analysis-team/work/edu-2026-10-g3-calc/q27.png",
+   "page": 11,
+   "box": [
+    0.0973,
+    0.1421,
+    0.5117,
+    0.2684
+   ],
+   "text": "27. 두 상수 a, b에 대하여 함수 f(x)= e2x−2 (x<b) 2ex−8e−x+a (x≥b) 는 실수 전체의 집합에서 미분가능하다. 함수 f(x)의 역함수를 g(x)라 할 때, g′(8)의 값은? [3점] ① 40 1 ② 20 1 ③ 40 3 ④ 10 1 ⑤ 8 1",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 4,
+   "intent": "미분법을 이해하여 역함수의 미분계수",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "두 상수 $a$, $b$에 대하여 함수\n$f(x)=\\begin{cases} e^{2x}-2 & (x<b) \\\\ 2e^x-8e^{-x}+a & (x \\geq b) \\end{cases}$\n는 실수 전체의 집합에서 미분가능하다.\n함수 $f(x)$의 역함수를 $g(x)$라 할 때, $g'(8)$의 값은?",
+   "choices": [
+    "$\\frac{1}{40}$",
+    "$\\frac{1}{20}$",
+    "$\\frac{3}{40}$",
+    "$\\frac{1}{10}$",
+    "$\\frac{1}{8}$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 4,
+   "answer": 4,
+   "subject": "미적분II",
+   "unit": "미분법",
+   "standards": [
+    "[12미적Ⅱ-02-07]",
+    "[12미적Ⅱ-02-01]",
+    "[12미적Ⅰ-02-02]"
+   ],
+   "concepts": [
+    "역함수의 미분법",
+    "지수함수의 미분",
+    "미분가능성"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "28": {
+   "id": "edu-2026-10-g3-calc-q28",
+   "no": 28,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, f'(x)=x sec²x, s=π/4에서 g'(1/2)=(π²+2π)/4로 정답 ③ 확인, 접선·합성함수 미분 분류 적절"
+   ],
+   "image": "analysis-team/work/edu-2026-10-g3-calc/q28.png",
+   "page": 11,
+   "box": [
+    0.5034,
+    0.1383,
+    0.9036,
+    0.3331
+   ],
+   "text": "28. 열린구간 (0,2 π)에서 정의된 함수 f(x)=xtanx−ln(secx) 가 있다. 0<t<1인 실수 t에 대하여 곡선 y=f(x) 위의 점 (s,f(s))에서의 접선 l의 기울기가 t s가 되도록 하는 직선 l의 y절편을 g(t)라 하자. g′(2 1)의 값은? [4점] ① 8 π2+2π ② 4 π2+π ③ 4 π2+2π ④ 2 π2+π ⑤ 2 π2+2π",
+   "type": "선택형",
+   "points": 4,
+   "key_answer": 3,
+   "intent": "미분법을 이용하여 미분계수를 구하는",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "열린구간 $\\left(0, \\frac{\\pi}{2}\\right)$에서 정의된 함수\n$f(x)=x\\tan x-\\ln(\\sec x)$\n가 있다. $0<t<1$인 실수 $t$에 대하여 곡선 $y=f(x)$ 위의 점 $(s, f(s))$에서의 접선 $l$의 기울기가 $\\frac{s}{t}$가 되도록 하는 직선 $l$의 $y$절편을 $g(t)$라 하자. $g'\\left(\\frac{1}{2}\\right)$의 값은?",
+   "choices": [
+    "$\\frac{\\pi^2+2\\pi}{8}$",
+    "$\\frac{\\pi^2+\\pi}{4}$",
+    "$\\frac{\\pi^2+2\\pi}{4}$",
+    "$\\frac{\\pi^2+\\pi}{2}$",
+    "$\\frac{\\pi^2+2\\pi}{2}$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 0.9879,
+   "missing": "ces",
+   "extra": "",
+   "solved": 3,
+   "answer": 3,
+   "subject": "미적분II",
+   "unit": "미분법",
+   "standards": [
+    "[12미적Ⅱ-02-08]",
+    "[12미적Ⅱ-02-03]",
+    "[12미적Ⅱ-02-05]",
+    "[12미적Ⅱ-02-01]"
+   ],
+   "concepts": [
+    "접선의 방정식",
+    "삼각함수의 미분",
+    "합성함수의 미분법"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "4점",
+    "경계·교육과정"
+   ]
+  },
+  "29": {
+   "id": "edu-2026-10-g3-calc-q29",
+   "no": 29,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치(조건 (가)(나) 포함), k=5·r=-1/2·d=-1에서 합 144/11, p+q=155 확인, 등비급수 01-05·01-03 적절"
+   ],
+   "image": "analysis-team/work/edu-2026-10-g3-calc/q29.png",
+   "page": 12,
+   "box": [
+    0.0973,
+    0.1729,
+    0.5117,
+    0.3544
+   ],
+   "text": "29. 어떤 자연수 k에 대하여 첫째항과 공차가 모두 정수인 등차수열 {an}과 첫째항이 72이고 공비가 r(r≠0)인 등비수열 {bn}이 다음 조건을 만족시킨다. (가) ak=b3, ak+27=b4 (나) ∑ n=k ∞ bn=ak+15 ∑ n=1 ∞ kn bn=p q일 때, p+q의 값을 구하시오. (단, p와 q는 서로소인 자연수이다.) [4점]",
+   "type": "단답형",
+   "points": 4,
+   "key_answer": 155,
+   "intent": "등비급수를 이용하여 급수의 값을 구하",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "어떤 자연수 $k$에 대하여 첫째항과 공차가 모두 정수인 등차수열 $\\{a_n\\}$과 첫째항이 $72$이고 공비가 $r(r\\neq 0)$인 등비수열 $\\{b_n\\}$이 다음 조건을 만족시킨다.\n(가) $a_k=b_3$, $a_{k+27}=b_4$\n(나) $\\sum_{n=k}^{\\infty} b_n=a_{k+15}$\n$\\sum_{n=1}^{\\infty} \\frac{b_n}{k^n}=\\frac{q}{p}$일 때, $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
+   "choices": null,
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 155,
+   "answer": 155,
+   "subject": "미적분II",
+   "unit": "수열의 극한",
+   "standards": [
+    "[12미적Ⅱ-01-05]",
+    "[12미적Ⅱ-01-03]"
+   ],
+   "concepts": [
+    "등비급수의 합",
+    "등비수열의 수렴 조건"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "4점",
+    "경계·교육과정"
+   ]
+  },
+  "30": {
+   "id": "edu-2026-10-g3-calc-q30",
+   "no": 30,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, b+1=1/a, 첫 조건에서 a=5/12, f(2π)=19/10로 p+q=29 확인, 치환적분 03-02·03-01 적절"
+   ],
+   "image": "analysis-team/work/edu-2026-10-g3-calc/q30.png",
+   "page": 12,
+   "box": [
+    0.5034,
+    0.1381,
+    0.8981,
+    0.819
+   ],
+   "text": "30. 두 상수 a(a>0), b에 대하여 두 함수 f(x)=−sin(ax)+b+1, g(x)=(x−b)2이 ∫ 0 2π g′(f(x))f′(x)dx=4 5, ∫ b b+1 f(g(x))g′(x)dx= a cosa 를 만족시킨다. f(2π)=p q일 때, p+q의 값을 구하시오. (단, p와 q는 서로소인 자연수이다.) [4점]",
+   "type": "단답형",
+   "points": 4,
+   "key_answer": 29,
+   "intent": "적분법을 이용하여 함수를 추론한다.",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "두 상수 $a(a>0)$, $b$에 대하여 두 함수 $f(x)=-\\sin(ax)+b+1$, $g(x)=(x-b)^2$이\n$\\int_0^{2\\pi} \\left|g'(f(x))f'(x)\\right|dx=\\frac{5}{4}$,\n$\\int_b^{b+1} f(g(x))g'(x)dx=\\frac{\\cos a}{a}$\n를 만족시킨다. $f(2\\pi)=\\frac{q}{p}$일 때, $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
+   "choices": null,
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 29,
+   "answer": 29,
+   "subject": "미적분II",
+   "unit": "적분법",
+   "standards": [
+    "[12미적Ⅱ-03-02]",
+    "[12미적Ⅱ-03-01]"
+   ],
+   "concepts": [
+    "치환적분법",
+    "삼각함수의 정적분"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "4점",
+    "경계·교육과정"
+   ]
+  }
+ },
+ "costs": [
+  {
+   "at": "2026-11-29T09:12+09:00",
+   "role": "transcribe",
+   "level": "sonnet-low",
+   "problems": 5,
+   "sec": 63,
+   "in": 2230,
+   "out": 1373,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T09:12+09:00",
+   "role": "transcribe",
+   "level": "sonnet-low",
+   "problems": 3,
+   "sec": 61,
+   "in": 1948,
+   "out": 1137,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T09:14+09:00",
+   "role": "solve",
+   "level": "haiku",
+   "problems": 8,
+   "sec": 101,
+   "in": 2801,
+   "out": 172,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T09:15+09:00",
+   "role": "classify",
+   "level": "opus-low",
+   "problems": 8,
+   "sec": 53,
+   "in": 7828,
+   "out": 1286,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T09:16+09:00",
+   "role": "orbit",
+   "level": "opus-low",
+   "problems": 8,
+   "sec": 77,
+   "in": 6784,
+   "out": 967,
+   "unit": "chars"
+  }
+ ]
+}
