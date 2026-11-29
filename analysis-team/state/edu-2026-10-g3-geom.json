@@ -353,13 +353,14 @@
   "29": {
    "id": "edu-2026-10-g3-geom-q29",
    "no": 29,
-   "node": "transcribe",
+   "node": "done",
    "level": {},
-   "reviews": 0,
+   "reviews": 1,
    "history": [
     "orbit#1: FIX transcribe 발문은 원본과 일치하고 정답 640은 직접 풀어 확인(R(0,1,3), cos=4/5, S=8√10/5)했지만, 발문이 '그림과 같이'로 시작하는데 원본 그림 파일에 직육면체 그림이 없고 figure도 null이다. 그림이 잘렸거나 빠졌으니 그림 조각을 추가해야 한다",
     "transcribe: sonnet-low → sonnet-medium (orbit FIX: 발문은 원본과 일치하고 정답 640은 직접 풀어 확인(R(0,1,3), cos=4/5, S=8√10/5)했지)",
-    "접수: 자르기 영역이 그림을 빠뜨려 넓혀 다시 자름(처음부터 다시)"
+    "접수: 자르기 영역이 그림을 빠뜨려 넓혀 다시 자름(처음부터 다시)",
+    "orbit#1: PASS  발문·수식·배점(4점)이 원본과 같고 그림 조각에 글자가 없으며 잘림도 없음. 직접 풀이: R(0,1,0)(ER=1)이고 넓이 2√10인 삼각형 ARP를 cosθ=4/5로 정사영하면 S=8√10/5, 25S²=640으로 정답표와 같음. 분류 기하/공간도형과 공간좌표/[12기하02-03]·[12기하02-02]가 맞음"
    ],
    "image": "analysis-team/work/edu-2026-10-g3-geom/q29.png",
    "page": 12,
@@ -376,11 +377,16 @@
    "intent": "이면각의 크기를 구하여 정사영의 넓이",
    "figureHint": true,
    "feedback": null,
-   "stem": "그림과 같이 $\\overline{\\mathrm{AB}}=6$, $\\overline{\\mathrm{AD}}=6$, $\\overline{\\mathrm{AE}}=3$인 직육면체 $\\mathrm{ABCD-EFGH}$가 있다. 선분 $\\mathrm{AB}$를 $2:1$로 내분하는 점을 $\\mathrm{P}$, 선분 $\\mathrm{AD}$를 $1:2$로 내분하는 점을 $\\mathrm{Q}$라 하자. 선분 $\\mathrm{EH}$ 위의 점 $\\mathrm{R}$과 선분 $\\mathrm{FG}$ 위의 점 $\\mathrm{S}$에 대하여 두 직선 $\\mathrm{RS}$, $\\mathrm{EF}$는 서로 평행하다. 삼각형 $\\mathrm{QRS}$의 넓이가 $3\\sqrt{10}$이고 $\\overline{\\mathrm{ER}}<2$일 때, 삼각형 $\\mathrm{ARP}$의 평면 $\\mathrm{QRS}$ 위로의 정사영의 넓이를 $S$라 하자. $25S^2$의 값을 구하시오.",
+   "stem": "그림과 같이 $\\overline{AB}=6$, $\\overline{AD}=6$, $\\overline{AE}=3$인 직육면체 $ABCD-EFGH$가 있다. 선분 $AB$를 $2:1$로 내분하는 점을 $P$, 선분 $AD$를 $1:2$로 내분하는 점을 $Q$라 하자. 선분 $EH$ 위의 점 $R$과 선분 $FG$ 위의 점 $S$에 대하여 두 직선 $RS$, $EF$는 서로 평행하다. 삼각형 $QRS$의 넓이가 $3\\sqrt{10}$이고 $\\overline{ER}<2$일 때, 삼각형 $ARP$의 평면 $QRS$ 위로의 정사영의 넓이를 $S$라 하자. $25S^2$의 값을 구하시오.",
    "choices": null,
-   "figure_box": null,
-   "figureWidthMm": null,
-   "figure": null,
+   "figure_box": {
+    "x0": 0.12,
+    "y0": 0.47,
+    "x1": 0.92,
+    "y1": 0.98
+   },
+   "figureWidthMm": 60,
+   "figure": "images/edu-2026-10-g3-geom-q29-fig.png",
    "match": 1.0,
    "missing": "",
    "extra": "",
@@ -401,6 +407,7 @@
    "alsoIn": [],
    "reclassify": false,
    "risk": [
+    "그림",
     "4점",
     "경계·교육과정"
    ]
@@ -509,6 +516,26 @@
    "sec": 77,
    "in": 7409,
    "out": 1080,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T09:24+09:00",
+   "role": "transcribe",
+   "level": "sonnet-low",
+   "problems": 1,
+   "sec": 49,
+   "in": 1490,
+   "out": 436,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T09:25+09:00",
+   "role": "orbit",
+   "level": "opus-low",
+   "problems": 1,
+   "sec": 61,
+   "in": 1849,
+   "out": 229,
    "unit": "chars"
   }
  ]
