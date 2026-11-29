@@ -27432,5 +27432,275 @@
   ],
   "stem": "평면 $\\alpha$ 위에 있는 사다리꼴 ABCD가 다음 조건을 만족시킨다.\n(가) $\\overline{AB}=24$, $\\overline{AD}=\\overline{BC}=13\\sqrt{2}$, $\\angle \\text{ABC}=\\angle \\text{BAD}<\\frac{\\pi}{2}$\n(나) $\\overrightarrow{AB}\\cdot\\overrightarrow{DC}=\\overrightarrow{AD}\\cdot\\overrightarrow{BC}$\n$\\overrightarrow{XA}\\cdot\\overrightarrow{XD}=\\overrightarrow{XB}\\cdot\\overrightarrow{XC}=0$을 만족시키는 평면 $\\alpha$ 위의 모든 점 X에 대하여 $\\overrightarrow{AD}\\cdot\\overrightarrow{AX}$의 값의 합을 구하시오.",
   "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2027-09-stat-q23",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 9,
+   "grade": "고3",
+   "no": 23,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "같은 것이 있는 순열"
+  ],
+  "stem": "다섯 개의 숫자 $1, 2, 3, 3, 3$을 모두 일렬로 나열하는 경우의 수는?",
+  "outOfCurriculum": false,
+  "choices": [
+   "20",
+   "24",
+   "28",
+   "32",
+   "36"
+  ]
+ },
+ {
+  "id": "kice-2027-09-stat-q24",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 9,
+   "grade": "고3",
+   "no": 24,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-04]",
+   "[12확통02-03]",
+   "[12확통02-06]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "조건부확률",
+   "여사건의 확률",
+   "확률의 곱셈정리"
+  ],
+  "stem": "두 사건 $A$, $B$에 대하여\n$\\mathrm{P}(B|A)=\\frac{2}{3}$, $\\mathrm{P}(A^{C})=\\frac{2}{5}$\n일 때, $\\mathrm{P}(A \\cap B)$의 값은?",
+  "outOfCurriculum": false,
+  "choices": [
+   "$\\frac{1}{10}$",
+   "$\\frac{1}{5}$",
+   "$\\frac{3}{10}$",
+   "$\\frac{2}{5}$",
+   "$\\frac{1}{2}$"
+  ]
+ },
+ {
+  "id": "kice-2027-09-stat-q25",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 9,
+   "grade": "고3",
+   "no": 25,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "이항정리",
+   "전개식의 계수"
+  ],
+  "stem": "$\\left(2x^{3}+\\frac{1}{x^{2}}\\right)^{4}$의 전개식에서 $x^{2}$의 계수는?",
+  "outOfCurriculum": false,
+  "choices": [
+   "8",
+   "12",
+   "16",
+   "20",
+   "24"
+  ]
+ },
+ {
+  "id": "kice-2027-09-stat-q26",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 9,
+   "grade": "고3",
+   "no": 26,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-02]",
+   "[12확통02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "확률의 덧셈정리",
+   "수학적 확률"
+  ],
+  "stem": "한 개의 주사위를 두 번 던져 나오는 눈의 수를 차례로 $a$, $b$라 하자. $a$가 $3$ 이하이거나 $a \\times b$가 $8$의 배수일 확률은?",
+  "outOfCurriculum": false,
+  "choices": [
+   "$\\frac{5}{9}$",
+   "$\\frac{11}{18}$",
+   "$\\frac{2}{3}$",
+   "$\\frac{13}{18}$",
+   "$\\frac{7}{9}$"
+  ]
+ },
+ {
+  "id": "kice-2027-09-stat-q27",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 9,
+   "grade": "고3",
+   "no": 27,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "정규분포",
+   "표준화",
+   "표준정규분포표"
+  ],
+  "stem": "정규분포 $\\mathrm{N}(1, \\sigma^{2})$을 따르는 확률변수 $X$에 대하여\n$\\mathrm{P}\\left(\\frac{3}{2}\\sigma \\leq X \\leq 2\\sigma\\right)=0.044$\n일 때, $\\mathrm{P}\\left(X \\geq \\frac{10}{7}\\right)$의 값을 오른쪽 표준정규분포표를 이용하여 구한 것은? (단, $\\sigma$는 양수이다.)\n$z$ | $\\mathrm{P}(0 \\leq Z \\leq z)$\n$0.5$ | $0.1915$\n$1.0$ | $0.3413$\n$1.5$ | $0.4332$\n$2.0$ | $0.4772$\n$2.5$ | $0.4938$",
+  "outOfCurriculum": false,
+  "choices": [
+   "0.0062",
+   "0.0228",
+   "0.0668",
+   "0.1587",
+   "0.3085"
+  ]
+ },
+ {
+  "id": "kice-2027-09-stat-q28",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 9,
+   "grade": "고3",
+   "no": 28,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-04]",
+   "[12확통02-06]",
+   "[12확통02-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "조건부확률",
+   "확률의 곱셈정리",
+   "경우 나누기"
+  ],
+  "stem": "그림과 같이 문자 A가 적힌 3장의 카드와 문자 B가 적힌 3장의 카드가 1번째 자리에서부터 차례로 A, A, A, B, B, B가 보이도록 놓여 있다.\n이 6장의 카드와 한 개의 주사위를 사용하여 다음 시행을 한다.\n주사위를 한 번 던져 나온 눈의 수가 $k$일 때,\n$k \\le 5$이면 $k$번째 자리에 놓여 있는 카드와 $(k+1)$번째 자리에 놓여 있는 카드를 서로 바꾸어 놓고,\n$k=6$이면 놓여 있는 6장의 카드를 그대로 둔다.\n이 시행을 4번 반복한 후 6장의 카드가 1번째 자리에서부터 차례로 A, A, A, B, B, B가 보이도록 놓여 있을 때, 3번째 시행에서 나온 눈의 수가 6일 확률은?",
+  "outOfCurriculum": false,
+  "choices": [
+   "$\\frac{71}{373}$",
+   "$\\frac{69}{373}$",
+   "$\\frac{73}{371}$",
+   "$\\frac{71}{371}$",
+   "$\\frac{69}{371}$"
+  ],
+  "figure": "images/kice-2027-09-stat-q28-fig.png",
+  "figureWidthMm": 60
+ },
+ {
+  "id": "kice-2027-09-stat-q29",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 9,
+   "grade": "고3",
+   "no": 29,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 190,
+  "concepts": [
+   "중복조합",
+   "조건에 따른 경우 나누기"
+  ],
+  "stem": "다음 조건을 만족시키는 자연수 $a, b, c, d$의 모든 순서쌍 $(a, b, c, d)$의 개수를 구하시오.\n(가) $a+b+c+d=14$\n(나) $10a \\ge d$이고 $c < d^2$이다.",
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2027-09-stat-q30",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2027,
+   "month": 9,
+   "grade": "고3",
+   "no": 30,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-06]",
+   "[12확통03-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 170,
+  "concepts": [
+   "표본평균의 평균과 분산",
+   "이산확률변수의 기댓값"
+  ],
+  "stem": "숫자 0, 1, 2가 각각 하나씩 적혀 있는 세 개의 공이 들어 있는 주머니가 있다. 이 주머니에서 임의로 한 개의 공을 꺼내어 공에 적혀 있는 수를 확인한 후 다시 넣는 시행을 한다. 이 시행을 5번 반복하여 확인한 5개의 수의 평균을 $\\overline{X}$라 할 때, $\\sum_{k=1}^{10} \\left( k^2 \\times \\mathrm{P}\\left( \\overline{X} = \\frac{k}{5} \\right) \\right) = a$이다. $6 \\times a$의 값을 구하시오.",
+  "outOfCurriculum": false,
+  "figure": "images/kice-2027-09-stat-q30-fig.png",
+  "figureWidthMm": 35
  }
 ]
