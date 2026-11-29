@@ -1,0 +1,515 @@
+{
+ "exam": "edu-2026-10-g3-geom",
+ "started": "2026-11-29T09:17+09:00",
+ "problems": {
+  "23": {
+   "id": "edu-2026-10-g3-geom-q23",
+   "no": 23,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 발문·선택지·배점 일치, a-2b=(5,1)이므로 k=5(⑤) 정답 일치, 벡터 연산·성분 분류 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-10-g3-geom/q23.png",
+   "page": 9,
+   "box": [
+    0.0973,
+    0.2097,
+    0.5117,
+    0.2672
+   ],
+   "text": "23. 두 벡터 →a=(1,3), →b=(−2,1)에 대하여 →a−2→b=(k,1)일 때, k의 값은? [2점] ① 1 ② 2 ③ 3 ④ 4 ⑤ 5",
+   "type": "선택형",
+   "points": 2,
+   "key_answer": 5,
+   "intent": "두 벡터의 차를 계산한다.",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "두 벡터 $\\vec{a}=(1, 3)$, $\\vec{b}=(-2, 1)$에 대하여 $\\vec{a}-2\\vec{b}=(k, 1)$일 때, $k$의 값은?",
+   "choices": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 5,
+   "answer": 5,
+   "subject": "기하",
+   "unit": "벡터",
+   "standards": [
+    "[12기하03-01]",
+    "[12기하03-02]"
+   ],
+   "concepts": [
+    "벡터의 뺄셈과 실수배",
+    "벡터의 성분"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "24": {
+   "id": "edu-2026-10-g3-geom-q24",
+   "no": 24,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, 점근선 기울기 6/a=2에서 a=3(③) 정답 일치, 12기하01-03 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-10-g3-geom/q24.png",
+   "page": 9,
+   "box": [
+    0.5034,
+    0.177,
+    0.8878,
+    0.2439
+   ],
+   "text": "24. 쌍곡선 a2 x2 − 36 y2 =1의 한 점근선의 방정식이 y=2x일 때, 양수 a의 값은? [3점] ① 1 ② 2 ③ 3 ④ 4 ⑤ 5",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 3,
+   "intent": "쌍곡선의 점근선의 방정식을 이해하여",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "쌍곡선 $\\frac{x^2}{a^2}-\\frac{y^2}{36}=1$의 한 점근선의 방정식이 $y=2x$일 때, 양수 $a$의 값은?",
+   "choices": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 3,
+   "answer": 3,
+   "subject": "기하",
+   "unit": "이차곡선",
+   "standards": [
+    "[12기하01-03]"
+   ],
+   "concepts": [
+    "쌍곡선의 방정식",
+    "쌍곡선의 점근선"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "25": {
+   "id": "edu-2026-10-g3-geom-q25",
+   "no": 25,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, AB=2k=4에서 k=2, C(1,-2,-2), AC=4√2(④) 정답 일치, 12기하02-04 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-10-g3-geom/q25.png",
+   "page": 10,
+   "box": [
+    0.0973,
+    0.1381,
+    0.5117,
+    0.2212
+   ],
+   "text": "25. 좌표공간의 점 A(1,2,k)(k>0)을 xy평면에 대하여 대칭이동한 점을 B, 점 A 를 x축에 대하여 대칭이동한 점을 C라 하자. 선분 AB의 길이가 4일 때, 선분 AC의 길이는? [3점] ① √2 ② 2√2 ③ 3√2 ④ 4√2 ⑤ 5√2",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 4,
+   "intent": "좌표공간에서 점의 대칭이동을 이해하",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "좌표공간의 점 $\\mathrm{A}(1, 2, k)$ $(k>0)$을 $xy$평면에 대하여 대칭이동한 점을 $\\mathrm{B}$, 점 $\\mathrm{A}$를 $x$축에 대하여 대칭이동한 점을 $\\mathrm{C}$라 하자. 선분 $\\mathrm{AB}$의 길이가 $4$일 때, 선분 $\\mathrm{AC}$의 길이는?",
+   "choices": [
+    "$\\sqrt{2}$",
+    "$2\\sqrt{2}$",
+    "$3\\sqrt{2}$",
+    "$4\\sqrt{2}$",
+    "$5\\sqrt{2}$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 4,
+   "answer": 4,
+   "subject": "기하",
+   "unit": "공간도형과 공간좌표",
+   "standards": [
+    "[12기하02-04]"
+   ],
+   "concepts": [
+    "좌표공간에서 점의 대칭이동",
+    "두 점 사이의 거리"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "26": {
+   "id": "edu-2026-10-g3-geom-q26",
+   "no": 26,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, p/m=1·m=2에서 p=2, 접점(1/2,2), 준선 x=-2까지 거리 5/2(①) 정답 일치, 분류 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-10-g3-geom/q26.png",
+   "page": 10,
+   "box": [
+    0.5034,
+    0.1381,
+    0.8928,
+    0.218
+   ],
+   "text": "26. 양수 p에 대하여 포물선 y2=4px 위의 점 P 에서의 접선의 방정식이 y=2x+1일 때, 점 P 와 이 포물선의 준선 사이의 거리는? [3점] ① 2 5 ② 3 ③ 2 7 ④ 4 ⑤ 2 9",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 1,
+   "intent": "포물선의 접선의 방정식을 이해하여 점",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "양수 $p$에 대하여 포물선 $y^2=4px$ 위의 점 $\\mathrm{P}$에서의 접선의 방정식이 $y=2x+1$일 때, 점 $\\mathrm{P}$와 이 포물선의 준선 사이의 거리는?",
+   "choices": [
+    "$\\frac{5}{2}$",
+    "$3$",
+    "$\\frac{7}{2}$",
+    "$4$",
+    "$\\frac{9}{2}$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 1,
+   "answer": 1,
+   "subject": "기하",
+   "unit": "이차곡선",
+   "standards": [
+    "[12기하01-04]",
+    "[12기하01-01]"
+   ],
+   "concepts": [
+    "포물선의 접선의 방정식",
+    "포물선의 정의와 준선"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "27": {
+   "id": "edu-2026-10-g3-geom-q27",
+   "no": 27,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  발문·선택지 원본과 일치, 그림 조각에 글자 없이 잘림 없음. CD=4√3, D와 AB 사이 거리 √(12+h²)=6에서 h=2√6(②) 정답 일치, 분류 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-10-g3-geom/q27.png",
+   "page": 11,
+   "box": [
+    0.0973,
+    0.1381,
+    0.5117,
+    0.405
+   ],
+   "text": "27. 그림과 같이 지름의 길이가 8인 두 원 C1, C2를 두 밑면으로 하는 원기둥이 있고, 원 C1 위에 AB =8인 두 점 A, B가 있다. 점 B에서 원 C2를 포함하는 평면에 내린 수선의 발을 C라 하자. 원 C2 위의 점 D에 대하여 두 직선 AB, CD가 이루는 예각의 크기가 6 π이고 삼각형 ABD의 넓이가 24일 때, 이 원기둥의 높이는? [3점] ① √ 22 ② 2√6 ③ √ 26 ④ 2√7 ⑤ √ 30",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 2,
+   "intent": "삼수선의 정리를 이해하여 원기둥의 높",
+   "figureHint": true,
+   "feedback": null,
+   "stem": "그림과 같이 지름의 길이가 $8$인 두 원 $C_1$, $C_2$를 두 밑면으로 하는 원기둥이 있고, 원 $C_1$ 위에 $\\overline{\\mathrm{AB}}=8$인 두 점 $\\mathrm{A}$, $\\mathrm{B}$가 있다. 점 $\\mathrm{B}$에서 원 $C_2$를 포함하는 평면에 내린 수선의 발을 $\\mathrm{C}$라 하자. 원 $C_2$ 위의 점 $\\mathrm{D}$에 대하여 두 직선 $\\mathrm{AB}$, $\\mathrm{CD}$가 이루는 예각의 크기가 $\\frac{\\pi}{6}$이고 삼각형 $\\mathrm{ABD}$의 넓이가 $24$일 때, 이 원기둥의 높이는?",
+   "choices": [
+    "$\\sqrt{22}$",
+    "$2\\sqrt{6}$",
+    "$\\sqrt{26}$",
+    "$2\\sqrt{7}$",
+    "$\\sqrt{30}$"
+   ],
+   "figure_box": {
+    "x0": 0.23,
+    "y0": 0.49,
+    "x1": 0.76,
+    "y1": 0.9
+   },
+   "figureWidthMm": 55,
+   "figure": "images/edu-2026-10-g3-geom-q27-fig.png",
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 2,
+   "answer": 2,
+   "subject": "기하",
+   "unit": "공간도형과 공간좌표",
+   "standards": [
+    "[12기하02-02]",
+    "[12기하02-01]"
+   ],
+   "concepts": [
+    "삼수선의 정리",
+    "두 직선이 이루는 각",
+    "원기둥의 높이"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "그림",
+    "경계·교육과정"
+   ]
+  },
+  "28": {
+   "id": "edu-2026-10-g3-geom-q28",
+   "no": 28,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, cosθ=3/4·FQ=2c·a=3c/2·c=3√2에서 둘레 4a+2c=24√2(③) 정답 일치, 12기하01-02 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-10-g3-geom/q28.png",
+   "page": 11,
+   "box": [
+    0.5034,
+    0.1381,
+    0.8928,
+    0.2916
+   ],
+   "text": "28. 두 초점이 F(c,0), F′(−c,0)(c>0)인 타원 C가 있다. 타원 C 위에 있는 제1사분면 위의 점 P 에 대하여 직선 F′P 위에 점 Q를 선분 F′Q의 길이와 타원 C의 장축의 길이가 같도록 잡을 때, 직선 FQ가 타원 C와 만나는 점 중 y좌표가 음수인 점을 R이라 하자. 직선 F′P 의 기울기가 3 √7이고, ∠FF′P =∠QFP 이다. 삼각형 PFQ의 넓이가 6√7일 때, 삼각형 F′RQ의 둘레의 길이는? [4점] ① 20√2 ② 22√2 ③ 24√2 ④ 26√2 ⑤ 28√2",
+   "type": "선택형",
+   "points": 4,
+   "key_answer": 3,
+   "intent": "타원의 성질을 이용하여 삼각형의 둘레",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "두 초점이 $\\mathrm{F}(c, 0)$, $\\mathrm{F}'(-c, 0)$ $(c>0)$인 타원 $C$가 있다. 타원 $C$ 위에 있는 제1사분면 위의 점 $\\mathrm{P}$에 대하여 직선 $\\mathrm{F'P}$ 위에 점 $\\mathrm{Q}$를 선분 $\\mathrm{F'Q}$의 길이와 타원 $C$의 장축의 길이가 같도록 잡을 때, 직선 $\\mathrm{FQ}$가 타원 $C$와 만나는 점 중 $y$좌표가 음수인 점을 $\\mathrm{R}$이라 하자. 직선 $\\mathrm{F'P}$의 기울기가 $\\frac{\\sqrt{7}}{3}$이고, $\\angle \\mathrm{FF'P}=\\angle \\mathrm{QFP}$이다. 삼각형 $\\mathrm{PFQ}$의 넓이가 $6\\sqrt{7}$일 때, 삼각형 $\\mathrm{F'RQ}$의 둘레의 길이는?",
+   "choices": [
+    "$20\\sqrt{2}$",
+    "$22\\sqrt{2}$",
+    "$24\\sqrt{2}$",
+    "$26\\sqrt{2}$",
+    "$28\\sqrt{2}$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 3,
+   "answer": 3,
+   "subject": "기하",
+   "unit": "이차곡선",
+   "standards": [
+    "[12기하01-02]"
+   ],
+   "concepts": [
+    "타원의 정의",
+    "타원의 초점",
+    "삼각형의 둘레"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "4점",
+    "경계·교육과정"
+   ]
+  },
+  "29": {
+   "id": "edu-2026-10-g3-geom-q29",
+   "no": 29,
+   "node": "transcribe",
+   "level": {},
+   "reviews": 0,
+   "history": [
+    "orbit#1: FIX transcribe 발문은 원본과 일치하고 정답 640은 직접 풀어 확인(R(0,1,3), cos=4/5, S=8√10/5)했지만, 발문이 '그림과 같이'로 시작하는데 원본 그림 파일에 직육면체 그림이 없고 figure도 null이다. 그림이 잘렸거나 빠졌으니 그림 조각을 추가해야 한다",
+    "transcribe: sonnet-low → sonnet-medium (orbit FIX: 발문은 원본과 일치하고 정답 640은 직접 풀어 확인(R(0,1,3), cos=4/5, S=8√10/5)했지)",
+    "접수: 자르기 영역이 그림을 빠뜨려 넓혀 다시 자름(처음부터 다시)"
+   ],
+   "image": "analysis-team/work/edu-2026-10-g3-geom/q29.png",
+   "page": 12,
+   "box": [
+    0.0973,
+    0.1667,
+    0.5117,
+    0.455
+   ],
+   "text": "29. 그림과 같이 AB =6, AD =6, AE =3인 직육면체 ABCD−EFGH 가 있다. 선분 AB를 2:1로 내분하는 점을 P, 선분 AD를 1:2로 내분하는 점을 Q라 하자. 선분 EH 위의 점 R과 선분 FG 위의 점 S 에 대하여 두 직선 RS, EF 는 서로 평행하다. 삼각형 QRS 의 넓이가 3√ 10이고 ER <2일 때, 삼각형 ARP 의 평면 QRS 위로의 정사영의 넓이를 S라 하자. 25S2의 값을 구하시오. [4점]",
+   "type": "단답형",
+   "points": 4,
+   "key_answer": 640,
+   "intent": "이면각의 크기를 구하여 정사영의 넓이",
+   "figureHint": true,
+   "feedback": null,
+   "stem": "그림과 같이 $\\overline{\\mathrm{AB}}=6$, $\\overline{\\mathrm{AD}}=6$, $\\overline{\\mathrm{AE}}=3$인 직육면체 $\\mathrm{ABCD-EFGH}$가 있다. 선분 $\\mathrm{AB}$를 $2:1$로 내분하는 점을 $\\mathrm{P}$, 선분 $\\mathrm{AD}$를 $1:2$로 내분하는 점을 $\\mathrm{Q}$라 하자. 선분 $\\mathrm{EH}$ 위의 점 $\\mathrm{R}$과 선분 $\\mathrm{FG}$ 위의 점 $\\mathrm{S}$에 대하여 두 직선 $\\mathrm{RS}$, $\\mathrm{EF}$는 서로 평행하다. 삼각형 $\\mathrm{QRS}$의 넓이가 $3\\sqrt{10}$이고 $\\overline{\\mathrm{ER}}<2$일 때, 삼각형 $\\mathrm{ARP}$의 평면 $\\mathrm{QRS}$ 위로의 정사영의 넓이를 $S$라 하자. $25S^2$의 값을 구하시오.",
+   "choices": null,
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 640,
+   "answer": 640,
+   "subject": "기하",
+   "unit": "공간도형과 공간좌표",
+   "standards": [
+    "[12기하02-03]",
+    "[12기하02-02]"
+   ],
+   "concepts": [
+    "정사영의 넓이",
+    "이면각",
+    "삼수선의 정리"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "4점",
+    "경계·교육과정"
+   ]
+  },
+  "30": {
+   "id": "edu-2026-10-g3-geom-q30",
+   "no": 30,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치(자동 대조의 ⋅/× 차이는 OCR 차이로, \\cdot 전사가 맞음), cosA=1/9·Q=c-(2/3)b에서 AQ·BC=40/3이므로 p+q=43 정답 일치, 분류 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-10-g3-geom/q30.png",
+   "page": 12,
+   "box": [
+    0.5034,
+    0.1323,
+    0.8935,
+    0.3
+   ],
+   "text": "30. 좌표평면에서 AB = AC =3인 예각삼각형 ABC와 선분 AC 위의 점 P, 직선 BP 위의 점 Q가 5→ BP =2→ BA +3→ BC, → AP⋅→ PQ =→ CP⋅→ PB, → AP⋅→ BP >0 을 만족시킨다. 삼각형 APQ의 넓이가 5 4√5일 때, → AQ⋅→ BC =p q이다. p+q의 값을 구하시오. (단, p와 q는 서로소인 자연수이다.) [4점]",
+   "type": "단답형",
+   "points": 4,
+   "key_answer": 43,
+   "intent": "평면벡터의 관계를 추론하여 내적의 값",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "좌표평면에서 $\\overline{\\mathrm{AB}}=\\overline{\\mathrm{AC}}=3$인 예각삼각형 $\\mathrm{ABC}$와 선분 $\\mathrm{AC}$ 위의 점 $\\mathrm{P}$, 직선 $\\mathrm{BP}$ 위의 점 $\\mathrm{Q}$가\n$5\\overrightarrow{\\mathrm{BP}}=2\\overrightarrow{\\mathrm{BA}}+3\\overrightarrow{\\mathrm{BC}}$, $\\overrightarrow{\\mathrm{AP}}\\cdot\\overrightarrow{\\mathrm{PQ}}=\\overrightarrow{\\mathrm{CP}}\\cdot\\overrightarrow{\\mathrm{PB}}$, $\\overrightarrow{\\mathrm{AP}}\\cdot\\overrightarrow{\\mathrm{BP}}>0$\n을 만족시킨다. 삼각형 $\\mathrm{APQ}$의 넓이가 $\\frac{4\\sqrt{5}}{5}$일 때, $\\overrightarrow{\\mathrm{AQ}}\\cdot\\overrightarrow{\\mathrm{BC}}=\\frac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
+   "choices": null,
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 0.9706,
+   "missing": "⋅⋅⋅⋅",
+   "extra": "××××",
+   "solved": 43,
+   "answer": 43,
+   "subject": "기하",
+   "unit": "벡터",
+   "standards": [
+    "[12기하03-03]",
+    "[12기하03-01]"
+   ],
+   "concepts": [
+    "벡터의 내적",
+    "벡터의 덧셈과 실수배",
+    "선분의 내분점"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "4점",
+    "대조 0.9706",
+    "경계·교육과정"
+   ]
+  }
+ },
+ "costs": [
+  {
+   "at": "2026-11-29T09:18+09:00",
+   "role": "transcribe",
+   "level": "sonnet-low",
+   "problems": 5,
+   "sec": 57,
+   "in": 2275,
+   "out": 1444,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T09:18+09:00",
+   "role": "transcribe",
+   "level": "sonnet-low",
+   "problems": 3,
+   "sec": 55,
+   "in": 2101,
+   "out": 1902,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T09:20+09:00",
+   "role": "solve",
+   "level": "haiku",
+   "problems": 8,
+   "sec": 97,
+   "in": 3596,
+   "out": 173,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T09:20+09:00",
+   "role": "classify",
+   "level": "opus-low",
+   "problems": 8,
+   "sec": 45,
+   "in": 7045,
+   "out": 1239,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T09:22+09:00",
+   "role": "orbit",
+   "level": "opus-low",
+   "problems": 8,
+   "sec": 77,
+   "in": 7409,
+   "out": 1080,
+   "unit": "chars"
+  }
+ ]
+}
