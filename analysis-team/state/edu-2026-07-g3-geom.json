@@ -1,0 +1,576 @@
+{
+ "exam": "edu-2026-07-g3-geom",
+ "started": "2026-11-29T10:26+09:00",
+ "problems": {
+  "23": {
+   "id": "edu-2026-07-g3-geom-q23",
+   "no": 23,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, a+b=(1,2) 성분 합 3 → ①, 분류 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-07-g3-geom/q23.png",
+   "page": 9,
+   "box": [
+    0.0944,
+    0.2289,
+    0.5119,
+    0.3025
+   ],
+   "text": "23. 두 벡터 →a=(3,1), →b=(−2,1)에 대하여 →a+→b의 모든 성분의 합은? [2점] ①3 ②4 ③5 ④6 ⑤7",
+   "type": "선택형",
+   "points": 2,
+   "key_answer": 1,
+   "intent": "벡터의 합 계산하기",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "두 벡터 $\\vec{a}=(3, 1)$, $\\vec{b}=(-2, 1)$ 에 대하여 $\\vec{a}+\\vec{b}$ 의 모든 성분의 합은?",
+   "choices": [
+    "$3$",
+    "$4$",
+    "$5$",
+    "$6$",
+    "$7$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 1,
+   "answer": 1,
+   "subject": "기하",
+   "unit": "벡터",
+   "standards": [
+    "[12기하03-01]",
+    "[12기하03-02]"
+   ],
+   "concepts": [
+    "벡터의 덧셈",
+    "벡터의 성분"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "24": {
+   "id": "edu-2026-07-g3-geom-q24",
+   "no": 24,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, a=7·준선 x=2 → 거리 5 → ②, 분류 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-07-g3-geom/q24.png",
+   "page": 9,
+   "box": [
+    0.5002,
+    0.1873,
+    0.8717,
+    0.2586
+   ],
+   "text": "24. 포물선 y2=4(x−3) 위의 점 (a,4)와 포물선의 준선 사이의 거리는? [3점] ①3 ②5 ③7 ④9 ⑤11",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 2,
+   "intent": "포물선의 성질 이해하기",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "포물선 $y^2=4(x-3)$ 위의 점 $(a, 4)$ 와 포물선의 준선 사이의 거리는?",
+   "choices": [
+    "$3$",
+    "$5$",
+    "$7$",
+    "$9$",
+    "$11$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 2,
+   "answer": 2,
+   "subject": "기하",
+   "unit": "이차곡선",
+   "standards": [
+    "[12기하01-01]"
+   ],
+   "concepts": [
+    "포물선의 정의",
+    "포물선의 준선"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "25": {
+   "id": "edu-2026-07-g3-geom-q25",
+   "no": 25,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, 직선 2√2x−y−12=0과 원점 거리 4 → ⑤, 분류 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-07-g3-geom/q25.png",
+   "page": 10,
+   "box": [
+    0.0944,
+    0.1334,
+    0.5119,
+    0.2376
+   ],
+   "text": "25. 점 (3√2,0)을 지나고 방향벡터가 →u=(1,2√2)인 직선 위의 점 P 에 대하여 → OP 의 최솟값은? (단, O 는 원점이다.) [3점] ①3 8 ②3 ③ 3 10 ④ 3 11 ⑤4 2",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 5,
+   "intent": "벡터를 이용한 직선의 방정식",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "점 $(3\\sqrt{2}, 0)$ 을 지나고 방향벡터가 $\\vec{u}=(1, 2\\sqrt{2})$ 인 직선 위의 점 P 에 대하여 $\\left|\\overrightarrow{\\mathrm{OP}}\\right|$ 의 최솟값은? (단, O 는 원점이다.)",
+   "choices": [
+    "$\\frac{8}{3}$",
+    "$3$",
+    "$\\frac{10}{3}$",
+    "$\\frac{11}{3}$",
+    "$4$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 0.9915,
+   "missing": "2",
+   "extra": "",
+   "solved": 5,
+   "answer": 5,
+   "subject": "기하",
+   "unit": "벡터",
+   "standards": [
+    "[12기하03-04]",
+    "[12기하03-02]"
+   ],
+   "concepts": [
+    "벡터를 이용한 직선의 방정식",
+    "방향벡터",
+    "벡터의 크기"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "26": {
+   "id": "edu-2026-07-g3-geom-q26",
+   "no": 26,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, A(8,0)·B(0,4b), 8√3=√(64+16b²)→b²=8, c=4, 32 → ④, 분류 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-07-g3-geom/q26.png",
+   "page": 10,
+   "box": [
+    0.5002,
+    0.1361,
+    0.8916,
+    0.2564
+   ],
+   "text": "26. 두 점 F(c,0), F′(−c,0)(c>0)을 초점으로 하는 타원 48 x2 + 4b2 y2 =1 위에 있는 제1사분면 위의 점 P(6,b)에서의 접선이 x축, y축과 만나는 점을 각각 A , B 라 하자. PF + PF′ = AB 일 때, b2× c의 값은? [3점] ①20 ②24 ③28 ④32 ⑤36",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 4,
+   "intent": "타원의 접선의 방정식 이해하기",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "두 점 F$(c, 0)$, F$'(-c, 0)$ $(c>0)$ 을 초점으로 하는 타원 $\\frac{x^2}{48}+\\frac{y^2}{4b^2}=1$ 위에 있는 제1사분면 위의 점 P$(6, b)$ 에서의 접선이 $x$ 축, $y$ 축과 만나는 점을 각각 A, B 라 하자. $\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF}'}=\\overline{\\mathrm{AB}}$ 일 때, $b^2\\times c$ 의 값은?",
+   "choices": [
+    "$20$",
+    "$24$",
+    "$28$",
+    "$32$",
+    "$36$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 4,
+   "answer": 4,
+   "subject": "기하",
+   "unit": "이차곡선",
+   "standards": [
+    "[12기하01-04]",
+    "[12기하01-02]"
+   ],
+   "concepts": [
+    "타원의 접선의 방정식",
+    "타원의 정의",
+    "타원의 초점"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "27": {
+   "id": "edu-2026-07-g3-geom-q27",
+   "no": 27,
+   "node": "done",
+   "level": {
+    "transcribe": 1
+   },
+   "reviews": 2,
+   "history": [
+    "orbit#1: FIX transcribe 그림 조각 위쪽이 잘려 꼭짓점 P와 레이블 'P'가 빠짐 (정답 √3 ③은 확인됨)",
+    "transcribe: sonnet-low → sonnet-medium (orbit FIX: 그림 조각 위쪽이 잘려 꼭짓점 P와 레이블 'P'가 빠짐 (정답 √3 ③은 확인됨))",
+    "orbit#2: PASS  원본과 전사 일치, 그림 조각에 글 없음·잘림 없음; P(2√3,2,3), 평면 PBC와 α의 cos=1/2, 2√3×1/2=√3 → ③ 정답표 일치, 3점, 삼수선·정사영 분류 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-07-g3-geom/q27.png",
+   "page": 11,
+   "box": [
+    0.0944,
+    0.1361,
+    0.5119,
+    0.416
+   ],
+   "text": "27. 공간에 점 A 에서 서로 수직으로 만나는 두 직선 l, m을 포함하는 평면 α가 있다. 평면 α 위에 있지 않은 점 P 에서 두 직선 l, m에 내린 수선의 발을 각각 B , C 라 할 때, AB =2√3, AC =2이다. PA =5일 때, 삼각형 ABC 의 평면 PBC 위로의 정사영의 넓이는? (단, 점 B 는 점 A 가 아니고, 점 C 는 점 A 가 아니다.) [3점] ① 3 √3 ② 2 √6 ③√3 ④2√2 ⑤ 3 4√6 P m l B α A C 2",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 3,
+   "intent": "삼수선의 정리 이해하기",
+   "figureHint": true,
+   "feedback": null,
+   "stem": "공간에 점 A 에서 서로 수직으로 만나는 두 직선 $l$, $m$을 포함하는 평면 $\\alpha$가 있다. 평면 $\\alpha$ 위에 있지 않은 점 P 에서 두 직선 $l$, $m$에 내린 수선의 발을 각각 B, C 라 할 때, $\\overline{\\text{AB}}=2\\sqrt{3}$, $\\overline{\\text{AC}}=2$이다. $\\overline{\\text{PA}}=5$일 때, 삼각형 ABC 의 평면 PBC 위로의 정사영의 넓이는? (단, 점 B 는 점 A 가 아니고, 점 C 는 점 A 가 아니다.)",
+   "choices": [
+    "$\\frac{\\sqrt{3}}{3}$",
+    "$\\frac{\\sqrt{6}}{2}$",
+    "$\\sqrt{3}$",
+    "$2\\sqrt{2}$",
+    "$\\frac{4\\sqrt{6}}{3}$"
+   ],
+   "figure_box": {
+    "x0": 0.04,
+    "y0": 0.6,
+    "x1": 0.92,
+    "y1": 0.995
+   },
+   "figureWidthMm": 55,
+   "figure": "images/edu-2026-07-g3-geom-q27-fig.png",
+   "match": 0.973,
+   "missing": "2ABCPlmα",
+   "extra": "",
+   "solved": 3,
+   "answer": 3,
+   "subject": "기하",
+   "unit": "공간도형과 공간좌표",
+   "standards": [
+    "[12기하02-02]",
+    "[12기하02-03]"
+   ],
+   "concepts": [
+    "삼수선 정리",
+    "정사영의 넓이"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "그림",
+    "대조 0.973",
+    "경계·교육과정",
+    "사다리 올라감"
+   ]
+  },
+  "28": {
+   "id": "edu-2026-07-g3-geom-q28",
+   "no": 28,
+   "node": "done",
+   "level": {
+    "transcribe": 1
+   },
+   "reviews": 2,
+   "history": [
+    "orbit#1: FIX transcribe 그림 조각 아래쪽이 잘려 꼭짓점 레이블 B, C가 반쯤 잘림 (정답 266/5 ⑤는 확인됨)",
+    "transcribe: sonnet-low → sonnet-medium (orbit FIX: 그림 조각 아래쪽이 잘려 꼭짓점 레이블 B, C가 반쯤 잘림 (정답 266/5 ⑤는 확인됨))",
+    "orbit#2: PASS  원본과 전사 일치, 그림은 직사각형만; Q(12/5,6/5), (가)에서 ∠PQA=90°로 P(8,4), R은 지름 원 위(중심 (3.2,3.1)), M+m=2×26.6=266/5 → ⑤ 일치, 4점, 벡터 분류 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-07-g3-geom/q28.png",
+   "page": 11,
+   "box": [
+    0.5002,
+    0.1293,
+    0.9076,
+    0.532
+   ],
+   "text": "28. 좌표평면에 AB =6, AD =8인 직사각형 ABCD 가 있다. 선분 CD 위의 한 점 P 와 직사각형 ABCD 내부의 한 점 Q 가 다음 조건을 만족시킨다. (가) → PA⋅→ PQ =→ PQ 2 (나) 10→ BQ =2→ BA +3→ AD (→ AR +→ QR )⋅(→ PR +→ QR )=0을 만족시키는 점 R 에 대하여 → BR⋅→ QP 의 최댓값을 M, 최솟값을 m이라 할 때, M+m의 값은? [4점] ① 5 226 ② 5 236 ③ 5 246 ④ 5 256 ⑤ 5 266 A D C B",
+   "type": "선택형",
+   "points": 4,
+   "key_answer": 5,
+   "intent": "벡터의 내적을 활용하여",
+   "figureHint": true,
+   "feedback": null,
+   "stem": "좌표평면에 $\\overline{\\text{AB}}=6$, $\\overline{\\text{AD}}=8$인 직사각형 ABCD 가 있다. 선분 CD 위의 한 점 P 와 직사각형 ABCD 내부의 한 점 Q 가 다음 조건을 만족시킨다.\n(가) $\\overrightarrow{\\text{PA}}\\cdot\\overrightarrow{\\text{PQ}}=\\left|\\overrightarrow{\\text{PQ}}\\right|^2$\n(나) $10\\overrightarrow{\\text{BQ}}=2\\overrightarrow{\\text{BA}}+3\\overrightarrow{\\text{AD}}$\n$\\left(\\overrightarrow{\\text{AR}}+\\overrightarrow{\\text{QR}}\\right)\\cdot\\left(\\overrightarrow{\\text{PR}}+\\overrightarrow{\\text{QR}}\\right)=0$을 만족시키는 점 R 에 대하여 $\\overrightarrow{\\text{BR}}\\cdot\\overrightarrow{\\text{QP}}$ 의 최댓값을 $M$, 최솟값을 $m$이라 할 때, $M+m$의 값은?",
+   "choices": [
+    "$\\frac{226}{5}$",
+    "$\\frac{236}{5}$",
+    "$\\frac{246}{5}$",
+    "$\\frac{256}{5}$",
+    "$\\frac{266}{5}$"
+   ],
+   "figure_box": {
+    "x0": 0.15,
+    "y0": 0.62,
+    "x1": 0.84,
+    "y1": 0.995
+   },
+   "figureWidthMm": 45,
+   "figure": "images/edu-2026-07-g3-geom-q28-fig.png",
+   "match": 0.9708,
+   "missing": "ABCD⋅⋅⋅",
+   "extra": "×××",
+   "solved": 5,
+   "answer": 5,
+   "subject": "기하",
+   "unit": "벡터",
+   "standards": [
+    "[12기하03-03]",
+    "[12기하03-01]",
+    "[12기하03-02]"
+   ],
+   "concepts": [
+    "벡터의 내적",
+    "벡터의 연산",
+    "내적의 최대·최소"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "그림",
+    "4점",
+    "대조 0.9708",
+    "경계·교육과정",
+    "사다리 올라감"
+   ]
+  },
+  "29": {
+   "id": "edu-2026-07-g3-geom-q29",
+   "no": 29,
+   "node": "done",
+   "level": {
+    "transcribe": 1
+   },
+   "reviews": 2,
+   "history": [
+    "orbit#1: FIX transcribe 그림 조각 아래쪽이 잘려 준선 레이블 'x=−p'가 빠지고 곡선 끝이 잘림",
+    "transcribe: sonnet-low → sonnet-medium (orbit FIX: 그림 조각 아래쪽이 잘려 준선 레이블 'x=−p'가 빠지고 곡선 끝이 잘림)",
+    "orbit#2: PASS  원본과 전사 일치, 그림 조각 온전; P(2p/3,2√6p/3), PF'=7p/3, 2a=p/3, 둘레 7p/3=14로 p=6, S=6√6, S²=216 일치, 4점, 포물선·쌍곡선 분류 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-07-g3-geom/q29.png",
+   "page": 12,
+   "box": [
+    0.0944,
+    0.1752,
+    0.5119,
+    0.5741
+   ],
+   "text": "29. 초점이 F(p,0)(p>0)이고 준선이 x=−p인 포물선이 있다. 점 F′(−p,0)에 대하여 cos(∠PFF′)=5 1을 만족시키는 이 포물선 위의 점 중 제1사분면에 있는 점을 P 라 하고, 선분 PF′ 의 중점을 R 이라 하자. 두 점 O , F′ 을 초점으로 하고 점 R 을 지나는 쌍곡선에 대하여 선분 PF′ 과 쌍곡선이 만나는 점 중 R 이 아닌 점을 Q 라 하자. 삼각형 QOR 의 둘레의 길이가 14일 때, 삼각형 PRO 의 넓이를 S라 하자. S2의 값을 구하시오. (단, O 는 원점이다.) [4점] y O F F′ P R Q x x=−p",
+   "type": "단답형",
+   "points": 4,
+   "key_answer": 216,
+   "intent": "포물선과 쌍곡선의 성질을",
+   "figureHint": true,
+   "feedback": null,
+   "stem": "초점이 $\\text{F}(p, 0)$ $(p>0)$이고 준선이 $x=-p$인 포물선이 있다. 점 $\\text{F}'(-p, 0)$에 대하여 $\\cos(\\angle \\text{PFF}')=\\frac{1}{5}$을 만족시키는 이 포물선 위의 점 중 제1사분면에 있는 점을 P 라 하고, 선분 $\\text{PF}'$의 중점을 R 이라 하자. 두 점 O, $\\text{F}'$을 초점으로 하고 점 R 을 지나는 쌍곡선에 대하여 선분 $\\text{PF}'$과 쌍곡선이 만나는 점 중 R 이 아닌 점을 Q 라 하자. 삼각형 QOR 의 둘레의 길이가 14일 때, 삼각형 PRO 의 넓이를 $S$라 하자. $S^2$의 값을 구하시오. (단, O 는 원점이다.)",
+   "choices": null,
+   "figure_box": {
+    "x0": 0.11,
+    "y0": 0.37,
+    "x1": 0.93,
+    "y1": 0.995
+   },
+   "figureWidthMm": 55,
+   "figure": "images/edu-2026-07-g3-geom-q29-fig.png",
+   "match": 0.9688,
+   "missing": "-=FFOPQRpxxy",
+   "extra": "",
+   "solved": 216,
+   "answer": 216,
+   "subject": "기하",
+   "unit": "이차곡선",
+   "standards": [
+    "[12기하01-01]",
+    "[12기하01-03]"
+   ],
+   "concepts": [
+    "포물선의 정의",
+    "쌍곡선의 정의"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "그림",
+    "4점",
+    "대조 0.9688",
+    "경계·교육과정",
+    "사다리 올라감"
+   ]
+  },
+  "30": {
+   "id": "edu-2026-07-g3-geom-q30",
+   "no": 30,
+   "node": "done",
+   "level": {
+    "transcribe": 1
+   },
+   "reviews": 2,
+   "history": [
+    "orbit#1: FIX transcribe 그림 조각에서 구 S의 아래쪽 호와 좌우 가장자리가 잘림",
+    "transcribe: sonnet-low → sonnet-medium (orbit FIX: 그림 조각에서 구 S의 아래쪽 호와 좌우 가장자리가 잘림)",
+    "orbit#2: PASS  원본과 전사 일치, 그림 조각 온전; BD⊥AD이므로 HD=h, 구 조건으로 HD=10, P(√5,2√5,10), 두 평면 법선 내적으로 cos²θ=1/51, p+q=52 일치, 4점, 정사영·삼수선 분류 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-07-g3-geom/q30.png",
+   "page": 12,
+   "box": [
+    0.5002,
+    0.1293,
+    0.9094,
+    0.8524
+   ],
+   "text": "30. 공간에 AB =10√5인 선분 AB 를 지름으로 하는 구 S가 있다. 구 S 위의 두 점 C , D 에 대하여 네 점 A , B , C , D 는 평면 α 위에 있고, AD = BC =10이다. 구 S 위의 점 P 가 다음 조건을 만족시킨다. (가) 점 P 의 평면 α 위로의 정사영은 선분 BD 위에 있다. (나) 평면 PAD 와 평면 α가 이루는 예각의 크기는 4 π이다. 평면 PAB 와 평면 PBC 가 이루는 예각의 크기를 θ라 할 때, cos2θ=p q이다. p+q의 값을 구하시오. (단, CD < AB 이고, p와 q는 서로소인 자연수이다.) [4점] P A D B C S",
+   "type": "단답형",
+   "points": 4,
+   "key_answer": 52,
+   "intent": "정사영의 성질을 활용하여",
+   "figureHint": true,
+   "feedback": null,
+   "stem": "공간에 $\\overline{\\text{AB}}=10\\sqrt{5}$인 선분 AB 를 지름으로 하는 구 $S$가 있다. 구 $S$ 위의 두 점 C, D 에 대하여 네 점 A, B, C, D 는 평면 $\\alpha$ 위에 있고, $\\overline{\\text{AD}}=\\overline{\\text{BC}}=10$이다. 구 $S$ 위의 점 P 가 다음 조건을 만족시킨다.\n(가) 점 P 의 평면 $\\alpha$ 위로의 정사영은 선분 BD 위에 있다.\n(나) 평면 PAD 와 평면 $\\alpha$가 이루는 예각의 크기는 $\\frac{\\pi}{4}$이다.\n평면 PAB 와 평면 PBC 가 이루는 예각의 크기를 $\\theta$라 할 때, $\\cos^2\\theta=\\frac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $\\overline{\\text{CD}}<\\overline{\\text{AB}}$이고, $p$와 $q$는 서로소인 자연수이다.)",
+   "choices": null,
+   "figure_box": {
+    "x0": 0.17,
+    "y0": 0.335,
+    "x1": 0.8,
+    "y1": 0.6
+   },
+   "figureWidthMm": 50,
+   "figure": "images/edu-2026-07-g3-geom-q30-fig.png",
+   "match": 0.9848,
+   "missing": "ABCDPS",
+   "extra": "",
+   "solved": 52,
+   "answer": 52,
+   "subject": "기하",
+   "unit": "공간도형과 공간좌표",
+   "standards": [
+    "[12기하02-03]",
+    "[12기하02-02]"
+   ],
+   "concepts": [
+    "정사영",
+    "이면각",
+    "삼수선 정리"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "그림",
+    "4점",
+    "경계·교육과정",
+    "사다리 올라감"
+   ]
+  }
+ },
+ "costs": [
+  {
+   "at": "2026-11-29T10:27+09:00",
+   "role": "transcribe",
+   "level": "sonnet-low",
+   "problems": 5,
+   "sec": 41,
+   "in": 2308,
+   "out": 1480,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T10:27+09:00",
+   "role": "transcribe",
+   "level": "sonnet-low",
+   "problems": 3,
+   "sec": 43,
+   "in": 2501,
+   "out": 1675,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T10:29+09:00",
+   "role": "solve",
+   "level": "haiku",
+   "problems": 8,
+   "sec": 83,
+   "in": 3334,
+   "out": 173,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T10:29+09:00",
+   "role": "classify",
+   "level": "opus-low",
+   "problems": 8,
+   "sec": 35,
+   "in": 6733,
+   "out": 1242,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T10:30+09:00",
+   "role": "orbit",
+   "level": "opus-low",
+   "problems": 8,
+   "sec": 59,
+   "in": 7607,
+   "out": 783,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T10:31+09:00",
+   "role": "transcribe",
+   "level": "sonnet-medium",
+   "problems": 4,
+   "sec": 51,
+   "in": 3199,
+   "out": 2398,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T10:32+09:00",
+   "role": "orbit",
+   "level": "opus-low",
+   "problems": 4,
+   "sec": 71,
+   "in": 5330,
+   "out": 653,
+   "unit": "chars"
+  }
+ ]
+}
