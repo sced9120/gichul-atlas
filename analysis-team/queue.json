@@ -1825,8 +1825,10 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/261003_확률과통계-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/261003_확률과통계.pdf"
+   "status": "doing",
+   "pdf": "inbox/261003_확률과통계.pdf",
+   "owner": "vm",
+   "claimed_at": "2026-11-29T09:25+09:00"
   },
   {
    "id": "kice-2027-11-common",
