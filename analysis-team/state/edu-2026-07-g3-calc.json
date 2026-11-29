@@ -1,0 +1,515 @@
+{
+ "exam": "edu-2026-07-g3-calc",
+ "started": "2026-11-29T10:22+09:00",
+ "problems": {
+  "23": {
+   "id": "edu-2026-07-g3-calc-q23",
+   "no": 23,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 발문·선택지·배점 일치, 극한값 6/2=3으로 정답 3 확인, 지수·삼각함수 극한 성취기준 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-07-g3-calc/q23.png",
+   "page": 9,
+   "box": [
+    0.0944,
+    0.23,
+    0.5119,
+    0.3021
+   ],
+   "text": "23. lim x→0 e2x−1 tan 6x의 값은? [2점] ①1 ②2 ③3 ④4 ⑤5",
+   "type": "선택형",
+   "points": 2,
+   "key_answer": 3,
+   "intent": "지수함수와 삼각함수의 극한",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "$\\lim_{x \\to 0} \\frac{\\tan 6x}{e^{2x}-1}$ 의 값은?",
+   "choices": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 3,
+   "answer": 3,
+   "subject": "미적분II",
+   "unit": "미분법",
+   "standards": [
+    "[12미적Ⅱ-02-01]",
+    "[12미적Ⅱ-02-03]"
+   ],
+   "concepts": [
+    "지수함수의 극한",
+    "삼각함수의 극한"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "24": {
+   "id": "edu-2026-07-g3-calc-q24",
+   "no": 24,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, x=1 대입 후 5f'(5)=π에서 f'(5)=π/5로 정답 2 확인, 합성함수·사인함수 미분 분류 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-07-g3-calc/q24.png",
+   "page": 9,
+   "box": [
+    0.5002,
+    0.1872,
+    0.8705,
+    0.3326
+   ],
+   "text": "24. 실수 전체의 집합에서 미분가능한 함수 f(x)가 모든 실수 x에 대하여 f(x3+2x+2)=3−sin πx 를 만족시킬 때, f′(5)의 값은? [3점] ① 10 π ②5 π ③ 10 3π ④ 5 2π ⑤2 π",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 2,
+   "intent": "합성함수의 미분법 이해하기",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "실수 전체의 집합에서 미분가능한 함수 $f(x)$가 모든 실수 $x$에 대하여\n$f(x^3+2x+2)=3-\\sin \\pi x$\n를 만족시킬 때, $f'(5)$의 값은?",
+   "choices": [
+    "$\\frac{\\pi}{10}$",
+    "$\\frac{\\pi}{5}$",
+    "$\\frac{3\\pi}{10}$",
+    "$\\frac{2\\pi}{5}$",
+    "$\\frac{\\pi}{2}$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 2,
+   "answer": 2,
+   "subject": "미적분II",
+   "unit": "미분법",
+   "standards": [
+    "[12미적Ⅱ-02-05]",
+    "[12미적Ⅱ-02-03]"
+   ],
+   "concepts": [
+    "합성함수의 미분법",
+    "사인함수의 미분"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "25": {
+   "id": "edu-2026-07-g3-calc-q25",
+   "no": 25,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치(자동 대조 차이 '2'는 지수 표기 차이), a_n~3n^2에서 극한 √3으로 정답 5 확인, 수열 극한 성질 분류 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-07-g3-calc/q25.png",
+   "page": 10,
+   "box": [
+    0.0944,
+    0.1362,
+    0.5119,
+    0.2579
+   ],
+   "text": "25. 모든 항이 양수인 수열 {an}에 대하여 lim n→∞ 2n2+4 an+n2 =2 일 때, lim n→∞ √ an+3n−√ an+n 1 의 값은? [3점] ① 9 √3 ②3 1 ③ 3 √3 ④1 ⑤√3 2",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 5,
+   "intent": "수열의 극한 이해하기",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "모든 항이 양수인 수열 $\\{a_n\\}$에 대하여 $\\lim_{n \\to \\infty} \\frac{a_n+n^2}{2n^2+4}=2$ 일 때, $\\lim_{n \\to \\infty} \\frac{1}{\\sqrt{a_n+3n}-\\sqrt{a_n+n}}$ 의 값은?",
+   "choices": [
+    "$\\frac{\\sqrt{3}}{9}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{\\sqrt{3}}{3}$",
+    "$1$",
+    "$\\sqrt{3}$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 0.9929,
+   "missing": "2",
+   "extra": "",
+   "solved": 5,
+   "answer": 5,
+   "subject": "미적분II",
+   "unit": "수열의 극한",
+   "standards": [
+    "[12미적Ⅱ-01-02]"
+   ],
+   "concepts": [
+    "수열의 극한의 성질",
+    "무리식의 극한"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "26": {
+   "id": "edu-2026-07-g3-calc-q26",
+   "no": 26,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, f(t)=ln((t+2)/t) 부분적분 결과 -1+3ln2로 정답 1 확인, 적분법 분류 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-07-g3-calc/q26.png",
+   "page": 10,
+   "box": [
+    0.5002,
+    0.1445,
+    0.9078,
+    0.2689
+   ],
+   "text": "26. 양수 t에 대하여 곡선 y=ex과 두 직선 y=t, y=t+2가 만나는 점을 각각 P , Q 라 할 때, 두 점 P , Q 의 x좌표의 차를 f(t)라 하자. ∫ 3 2 2 t2 f(t)dt의 값은? [3점] ①−1+3ln 2 ②−1+4ln 2 ③4ln 2 ④1+3ln 2 ⑤1+4ln 2",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 1,
+   "intent": "치환적분법 이해하기",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "양수 $t$에 대하여 곡선 $y=e^x$과 두 직선 $y=t$, $y=t+2$가 만나는 점을 각각 P, Q라 할 때, 두 점 P, Q의 $x$좌표의 차를 $f(t)$라 하자. $\\int_{\\frac{2}{3}}^{2} \\frac{f(t)}{t^2} dt$ 의 값은?",
+   "choices": [
+    "$-1+3\\ln 2$",
+    "$-1+4\\ln 2$",
+    "$4\\ln 2$",
+    "$1+3\\ln 2$",
+    "$1+4\\ln 2$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 1,
+   "answer": 1,
+   "subject": "미적분II",
+   "unit": "적분법",
+   "standards": [
+    "[12미적Ⅱ-03-02]",
+    "[12미적Ⅱ-03-03]",
+    "[12미적Ⅱ-03-01]"
+   ],
+   "concepts": [
+    "치환적분법",
+    "로그함수의 정적분",
+    "부분적분법"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "27": {
+   "id": "edu-2026-07-g3-calc-q27",
+   "no": 27,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치(자동 대조 차이 '2'는 분모 표기 차이), 접선 기울기 tan k=4/3, 3a+4b=5로 19/3 정답 4 확인, 매개변수 미분·접선·덧셈정리 분류 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-07-g3-calc/q27.png",
+   "page": 11,
+   "box": [
+    0.0944,
+    0.1364,
+    0.5119,
+    0.3747
+   ],
+   "text": "27. 매개변수 t(0<t<2 π)로 나타내어진 곡선 x=cost+tsin t, y=sin t−tcost 에 대하여 t=k일 때, 곡선 위의 점을 P(a,b)라 하자. 곡선 위의 점 P 에서의 접선과 직선 y=2 1x가 이루는 예각의 크기를 θ라 하면 tan θ=2 1이다. 3a+4b+tan k의 값은? (단, k는 0<k<2 π인 상수이다.) [3점] ① 3 10 ② 3 13 ③ 3 16 ④ 3 19 ⑤ 3 22 2",
+   "type": "선택형",
+   "points": 3,
+   "key_answer": 4,
+   "intent": "매개변수로 나타내어진 함수의",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "매개변수 $t\\left(0<t<\\frac{\\pi}{2}\\right)$로 나타내어진 곡선\n$x=\\cos t+t\\sin t$, $y=\\sin t-t\\cos t$\n에 대하여 $t=k$일 때, 곡선 위의 점을 P$(a, b)$라 하자.\n곡선 위의 점 P에서의 접선과 직선 $y=\\frac{1}{2}x$가 이루는 예각의 크기를 $\\theta$라 하면 $\\tan \\theta=\\frac{1}{2}$이다.\n$3a+4b+\\tan k$의 값은? (단, $k$는 $0<k<\\frac{\\pi}{2}$인 상수이다.)",
+   "choices": [
+    "$\\frac{10}{3}$",
+    "$\\frac{13}{3}$",
+    "$\\frac{16}{3}$",
+    "$\\frac{19}{3}$",
+    "$\\frac{22}{3}$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 0.9967,
+   "missing": "2",
+   "extra": "",
+   "solved": 4,
+   "answer": 4,
+   "subject": "미적분II",
+   "unit": "미분법",
+   "standards": [
+    "[12미적Ⅱ-02-06]",
+    "[12미적Ⅱ-02-08]",
+    "[12미적Ⅱ-02-02]"
+   ],
+   "concepts": [
+    "매개변수로 나타낸 함수의 미분",
+    "접선의 기울기",
+    "탄젠트 덧셈정리"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "경계·교육과정"
+   ]
+  },
+  "28": {
+   "id": "edu-2026-07-g3-calc-q28",
+   "no": 28,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, g(e^x)=f(x), k=1, 치환·부분적분으로 값 e 정답 1 확인, 적분법 분류 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-07-g3-calc/q28.png",
+   "page": 11,
+   "box": [
+    0.5002,
+    0.1351,
+    0.8822,
+    0.3428
+   ],
+   "text": "28. 함수 f(x)=x− ex+1 1 의 역함수 f−1(x)와 x>0에서 정의된 연속함수 g(x)가 모든 실수 x에 대하여 ∫ 1 ex f−1(g(t))dt=(x−1)ex+k (k는 상수) 를 만족시킨다. 함수 g(x)의 역함수 g−1(x)에 대하여 ∫ f(0) f(k) (f−1(x)+g−1(x))dx의 값은? [4점] ①e ②2 3e ③2e ④2 5e ⑤3e",
+   "type": "선택형",
+   "points": 4,
+   "key_answer": 1,
+   "intent": "부분적분법을 활용하여 문제",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "함수 $f(x)=x-\\frac{1}{e^{x}+1}$ 의 역함수 $f^{-1}(x)$ 와 $x>0$ 에서 정의된 연속함수 $g(x)$ 가 모든 실수 $x$ 에 대하여\n$\\int_{1}^{e^{x}} f^{-1}\\left(g(t)\\right)dt=(x-1)e^{x}+k$ ($k$는 상수)\n를 만족시킨다. 함수 $g(x)$ 의 역함수 $g^{-1}(x)$ 에 대하여 $\\int_{f(0)}^{f(k)} \\left(f^{-1}(x)+g^{-1}(x)\\right)dx$ 의 값은?",
+   "choices": [
+    "$e$",
+    "$\\frac{3}{2}e$",
+    "$2e$",
+    "$\\frac{5}{2}e$",
+    "$3e$"
+   ],
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 1,
+   "answer": 1,
+   "subject": "미적분II",
+   "unit": "적분법",
+   "standards": [
+    "[12미적Ⅱ-03-03]",
+    "[12미적Ⅱ-03-02]",
+    "[12미적Ⅱ-02-07]",
+    "[12미적Ⅱ-02-05]"
+   ],
+   "concepts": [
+    "부분적분법",
+    "치환적분법",
+    "역함수의 정적분",
+    "정적분으로 나타낸 함수의 미분"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "4점",
+    "경계·교육과정"
+   ]
+  },
+  "29": {
+   "id": "edu-2026-07-g3-calc-q29",
+   "no": 29,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, r=-1/3, a_1=80에서 Σb_2n=30 정답 확인, 등비급수·등비수열 수렴 분류 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-07-g3-calc/q29.png",
+   "page": 12,
+   "box": [
+    0.0944,
+    0.1805,
+    0.5119,
+    0.4607
+   ],
+   "text": "29. 등비수열 {an}에 대하여 급수 ∑ n=1 ∞ an이 수렴하고, 수열 {bn}을 모든 자연수 n에 대하여 bn= −an (an≤an+1) a2n (an>an+1) 이라 할 때, 두 수열 {an}, {bn}은 다음 조건을 만족시킨다. (가) 모든 자연수 n에 대하여 anbn<0이다. (나) (∑ n=1 ∞ an) 2 =2∑ n=1 ∞ an 2 ∑ n=1 ∞ (an+bn)=63일 때, ∑ n=1 ∞ b2n의 값을 구하시오. [4점]",
+   "type": "단답형",
+   "points": 4,
+   "key_answer": 30,
+   "intent": "등비급수를 활용하여 문제",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "등비수열 $\\{a_{n}\\}$ 에 대하여 급수 $\\sum_{n=1}^{\\infty} a_{n}$ 이 수렴하고, 수열 $\\{b_{n}\\}$ 을 모든 자연수 $n$ 에 대하여\n$b_{n}=\\begin{cases} -a_{n} & (a_{n}\\le a_{n+1}) \\\\ a_{2n} & (a_{n}>a_{n+1}) \\end{cases}$\n이라 할 때, 두 수열 $\\{a_{n}\\}$, $\\{b_{n}\\}$ 은 다음 조건을 만족시킨다.\n(가) 모든 자연수 $n$ 에 대하여 $a_{n}b_{n}<0$ 이다.\n(나) $\\left(\\sum_{n=1}^{\\infty} |a_{n}|\\right)^{2}=2\\sum_{n=1}^{\\infty} a_{n}^{2}$\n$\\sum_{n=1}^{\\infty} (a_{n}+b_{n})=63$ 일 때, $\\sum_{n=1}^{\\infty} b_{2n}$ 의 값을 구하시오.",
+   "choices": null,
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 30,
+   "answer": 30,
+   "subject": "미적분II",
+   "unit": "수열의 극한",
+   "standards": [
+    "[12미적Ⅱ-01-05]",
+    "[12미적Ⅱ-01-03]"
+   ],
+   "concepts": [
+    "등비급수의 합",
+    "등비수열의 수렴 조건"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "4점",
+    "경계·교육과정"
+   ]
+  },
+  "30": {
+   "id": "edu-2026-07-g3-calc-q30",
+   "no": 30,
+   "node": "done",
+   "level": {},
+   "reviews": 1,
+   "history": [
+    "orbit#1: PASS  원본과 일치, k=-2, a=64b, 교점 x좌표 0과 6에서 b^2=1/54, ab=32/27로 p+q=59 확인, 음함수 미분·그래프 개형·몫의 미분·방정식 분류 적합"
+   ],
+   "image": "analysis-team/work/edu-2026-07-g3-calc/q30.png",
+   "page": 12,
+   "box": [
+    0.5002,
+    0.1361,
+    0.9057,
+    0.8202
+   ],
+   "text": "30. a>0, b>0인 두 상수 a, b에 대하여 실수 전체의 집합에서 미분가능한 함수 f(x)가 다음 조건을 만족시킨다. (가) 모든 실수 x에 대하여 (f(x)) 3+f(x)= x2+12 a −bx− 3 16b 이다. (나) 함수 f(x)의 역함수가 존재하고, f′(k)=0인 실수 k가 존재한다. 곡선 y=f(x)와 직선 y=−bx가 만나는 서로 다른 모든 점의 x좌표의 합이 k+8일 때, a× b=p q이다. p+q의 값을 구하시오. (단, p와 q는 서로소인 자연수이다.) [4점]",
+   "type": "단답형",
+   "points": 4,
+   "key_answer": 59,
+   "intent": "함수의 그래프 추론하기",
+   "figureHint": false,
+   "feedback": null,
+   "stem": "$a>0$, $b>0$ 인 두 상수 $a$, $b$ 에 대하여 실수 전체의 집합에서 미분가능한 함수 $f(x)$ 가 다음 조건을 만족시킨다.\n(가) 모든 실수 $x$ 에 대하여\n$(f(x))^{3}+f(x)=\\frac{a}{x^{2}+12}-bx-\\frac{16}{3}b$\n이다.\n(나) 함수 $f(x)$ 의 역함수가 존재하고, $f'(k)=0$ 인 실수 $k$ 가 존재한다.\n곡선 $y=f(x)$ 와 직선 $y=-bx$ 가 만나는 서로 다른 모든 점의 $x$ 좌표의 합이 $k+8$ 일 때, $a\\times b=\\frac{q}{p}$ 이다. $p+q$ 의 값을 구하시오. (단, $p$ 와 $q$ 는 서로소인 자연수이다.)",
+   "choices": null,
+   "figure_box": null,
+   "figureWidthMm": null,
+   "figure": null,
+   "match": 1.0,
+   "missing": "",
+   "extra": "",
+   "solved": 59,
+   "answer": 59,
+   "subject": "미적분II",
+   "unit": "미분법",
+   "standards": [
+    "[12미적Ⅱ-02-09]",
+    "[12미적Ⅱ-02-07]",
+    "[12미적Ⅱ-02-04]",
+    "[12미적Ⅱ-02-10]"
+   ],
+   "concepts": [
+    "음함수의 미분",
+    "함수의 그래프의 개형",
+    "역함수의 존재 조건"
+   ],
+   "outOfCurriculum": false,
+   "alsoIn": [],
+   "reclassify": false,
+   "risk": [
+    "4점",
+    "경계·교육과정"
+   ]
+  }
+ },
+ "costs": [
+  {
+   "at": "2026-11-29T10:23+09:00",
+   "role": "transcribe",
+   "level": "sonnet-low",
+   "problems": 5,
+   "sec": 51,
+   "in": 2241,
+   "out": 1473,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T10:23+09:00",
+   "role": "transcribe",
+   "level": "sonnet-low",
+   "problems": 3,
+   "sec": 51,
+   "in": 2087,
+   "out": 1371,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T10:25+09:00",
+   "role": "solve",
+   "level": "haiku",
+   "problems": 8,
+   "sec": 105,
+   "in": 3142,
+   "out": 172,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T10:25+09:00",
+   "role": "classify",
+   "level": "opus-low",
+   "problems": 8,
+   "sec": 41,
+   "in": 8120,
+   "out": 1419,
+   "unit": "chars"
+  },
+  {
+   "at": "2026-11-29T10:26+09:00",
+   "role": "orbit",
+   "level": "opus-low",
+   "problems": 8,
+   "sec": 67,
+   "in": 7302,
+   "out": 973,
+   "unit": "chars"
+  }
+ ]
+}
