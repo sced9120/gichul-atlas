@@ -464,8 +464,8 @@
    "claimed_at": "2026-12-05T06:59+09:00"
   },
   {
-   "id": "edu-2024-04-g3-common",
-   "title": "2024년 고3 4월 전국연합학력평가 수학(공통)",
+   "id": "edu-2024-05-g3-common",
+   "title": "2024년 고3 5월 전국연합학력평가 수학(공통)",
    "subject": null,
    "range": [
     1,
@@ -474,7 +474,7 @@
    "count": 22,
    "org": "edu",
    "year": 2024,
-   "month": 4,
+   "month": 5,
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/240403_미적분-1.pdf",
@@ -484,8 +484,8 @@
    "claimed_at": "2026-12-05T08:25+09:00"
   },
   {
-   "id": "edu-2024-04-g3-calc",
-   "title": "2024년 고3 4월 전국연합학력평가 수학(미적분)",
+   "id": "edu-2024-05-g3-calc",
+   "title": "2024년 고3 5월 전국연합학력평가 수학(미적분)",
    "subject": "미적분",
    "range": [
     23,
@@ -494,7 +494,7 @@
    "count": 8,
    "org": "edu",
    "year": 2024,
-   "month": 4,
+   "month": 5,
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/240403_미적분-1.pdf",
@@ -504,8 +504,8 @@
    "claimed_at": "2026-12-05T08:25+09:00"
   },
   {
-   "id": "edu-2024-04-g3-geom",
-   "title": "2024년 고3 4월 전국연합학력평가 수학(기하)",
+   "id": "edu-2024-05-g3-geom",
+   "title": "2024년 고3 5월 전국연합학력평가 수학(기하)",
    "subject": "기하",
    "range": [
     23,
@@ -514,7 +514,7 @@
    "count": 8,
    "org": "edu",
    "year": 2024,
-   "month": 4,
+   "month": 5,
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/240403_기하-1.pdf",
@@ -524,8 +524,8 @@
    "claimed_at": "2026-12-05T08:25+09:00"
   },
   {
-   "id": "edu-2024-04-g3-stat",
-   "title": "2024년 고3 4월 전국연합학력평가 수학(확률과 통계)",
+   "id": "edu-2024-05-g3-stat",
+   "title": "2024년 고3 5월 전국연합학력평가 수학(확률과 통계)",
    "subject": "확률과 통계",
    "range": [
     23,
@@ -534,7 +534,7 @@
    "count": 8,
    "org": "edu",
    "year": 2024,
-   "month": 4,
+   "month": 5,
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/240403_확률과통계-1.pdf",
