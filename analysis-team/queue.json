@@ -400,10 +400,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/240303_미적분-1.pdf",
-   "status": "doing",
+   "status": "done",
    "pdf": "inbox/240303_미적분.pdf",
-   "owner": "cowork",
-   "claimed_at": "2026-12-05T06:59+09:00"
+   "finished_at": "2026-12-05T07:11+09:00"
   },
   {
    "id": "edu-2024-03-g3-calc",
@@ -420,10 +419,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/240303_미적분-1.pdf",
-   "status": "doing",
+   "status": "done",
    "pdf": "inbox/240303_미적분.pdf",
-   "owner": "cowork",
-   "claimed_at": "2026-12-05T06:59+09:00"
+   "finished_at": "2026-12-05T07:11+09:00"
   },
   {
    "id": "edu-2024-03-g3-geom",
@@ -1617,10 +1615,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/260603_확률과통계-1.pdf",
-   "status": "doing",
+   "status": "done",
    "pdf": "inbox/260603_확률과통계.pdf",
-   "owner": "cowork",
-   "claimed_at": "2026-12-05T07:05+09:00"
+   "finished_at": "2026-12-05T07:11+09:00"
   },
   {
    "id": "edu-2026-07-g3-common",

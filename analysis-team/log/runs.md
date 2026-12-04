@@ -60,3 +60,6 @@
 - 2026-12-05T07:05+09:00 · kice-2027-06-common 1–22 · 추가 22 · 확인 필요 0 (참고: q20 과정 상자 표시 방식) · 수준: 전사 sonnet-low, 정답·출처 haiku, 분류 opus-low, 오르빗 opus-low(1회) · cowork
 - 2026-12-05T07:05+09:00 · kice-2027-06-calc 23–30 · 추가 8 · 확인 필요 0 (참고: q30 보조 코드 [12미적Ⅰ-02-07] 불필요할 수도) · 수준: 전사 sonnet-low, 정답·출처 haiku, 분류 opus-low, 오르빗 opus-low(1회) · cowork
 - 2026-12-05T07:05+09:00 · kice-2027-06-geom 23–30 · 추가 8 · 확인 필요 0 (참고: 그림 폭 77–107mm, A3 원본 실측) · 수준: 전사 sonnet-low, 정답·출처 haiku, 분류 opus-low, 오르빗 opus-medium(1회, 어려운 작업) · cowork
+- 2026-12-05T07:11+09:00 · kice-2027-06-stat 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-low, 정답·출처 haiku, 분류 opus-low, 오르빗 opus-low(1회) · cowork
+- 2026-12-05T07:11+09:00 · edu-2024-03-g3-common 1–22 · 추가 22 · 확인 필요 0 · 수준: 전사 sonnet-low, 정답·출처 haiku, 분류 opus-low, 오르빗 opus-low(1회) · cowork
+- 2026-12-05T07:11+09:00 · edu-2024-03-g3-calc 23–30 · 추가 8 · 확인 필요 0 (참고: q27 일반항 구하기 코드 03-05 vs 03-04) · 수준: 전사 sonnet-low, 정답·출처 haiku, 분류 opus-low, 오르빗 opus-medium(1회, 어려운 작업) · cowork
