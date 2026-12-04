@@ -1560,10 +1560,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/260603_미적분-1.pdf",
-   "status": "doing",
+   "status": "done",
    "pdf": "inbox/260603_미적분.pdf",
-   "owner": "cowork",
-   "claimed_at": "2026-12-05T06:59+09:00"
+   "finished_at": "2026-12-05T07:05+09:00"
   },
   {
    "id": "kice-2027-06-calc",
@@ -1580,10 +1579,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/260603_미적분-1.pdf",
-   "status": "doing",
+   "status": "done",
    "pdf": "inbox/260603_미적분.pdf",
-   "owner": "cowork",
-   "claimed_at": "2026-12-05T06:59+09:00"
+   "finished_at": "2026-12-05T07:05+09:00"
   },
   {
    "id": "kice-2027-06-geom",
@@ -1600,10 +1598,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/260603_기하-1.pdf",
-   "status": "doing",
+   "status": "done",
    "pdf": "inbox/260603_기하.pdf",
-   "owner": "cowork",
-   "claimed_at": "2026-12-05T06:59+09:00"
+   "finished_at": "2026-12-05T07:05+09:00"
   },
   {
    "id": "kice-2027-06-stat",
@@ -1623,7 +1620,7 @@
    "status": "doing",
    "pdf": "inbox/260603_확률과통계.pdf",
    "owner": "cowork",
-   "claimed_at": "2026-12-05T06:59+09:00"
+   "claimed_at": "2026-12-05T07:05+09:00"
   },
   {
    "id": "edu-2026-07-g3-common",
