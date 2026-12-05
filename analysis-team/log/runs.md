@@ -71,3 +71,8 @@
 - 2026-12-05T19:00+09:00 · edu-2025-03-g2-q20 · 추가 1 · 변환기 ⊄ 지원 후 반영, needs_teacher 해소 · cloud
 - 2026-12-05T19:40+09:00 · kice-2025-06-geom 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-low, 정답·출처 haiku, 분류 opus-low, 오르빗 opus-medium · cloud
 - 2026-12-05T19:40+09:00 · kice-2025-06-stat 23–30 · 추가 7 · 확인 필요 1 (q27 원순열 코드 방침 → needs_teacher) · 수준: 전사 sonnet-low→sonnet-medium(q24), 분류 opus-low→opus-medium(q27), 오르빗 opus-low(2회) · cloud
+- 2026-12-05T21:00+09:00 · edu-2024-07-g3-common 1–22 · 추가 22 · 확인 필요 0 (참고: q9·q14 분류) · 수준: 전사 sonnet-low, 정답·출처 haiku, 분류 opus-low, 오르빗 opus-low(2회, 그림 폭) · cloud
+- 2026-12-05T21:00+09:00 · edu-2024-07-g3-calc 23–30 · 추가 8 · 확인 필요 0 · 수준: 분류 opus-low(q30 재분류), 오르빗 opus-medium→opus-low(2회) · cloud
+- 2026-12-05T21:00+09:00 · edu-2024-07-g3-geom 23–30 · 추가 8 · 확인 필요 0 (그림 폭 기준 A3 실측으로 맞춤) · 오르빗 opus-medium→opus-low(2회) · cloud
+- 2026-12-05T21:00+09:00 · edu-2024-07-g3-stat 23–30 · 추가 8 · 확인 필요 0 · 오르빗 opus-low(2회, 그림 폭) · cloud
+- 2026-12-05T21:00+09:00 · 실행 요약(변환기 개선 후 대기열) · 시험지 3개(2025-03-g2 q20, 2025-06 평가원 기하·확통, 2024-07 고3) · 추가 70 · 확인 필요 1 (kice-2025-06-stat q27 원순열 코드 방침) · 변환기 ⊄·⊅ 지원 추가 · cloud
