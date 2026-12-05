@@ -18,7 +18,7 @@
 - 지원되지 않는 LaTeX 명령이 있으니 `\emptyset`(○ `\varnothing` ×), `\left( \right)`, `\frac`, `\sqrt`, `\lim_{}`, `\int_{}^{}`, `\sum_{}^{}`, `\overline{}` 처럼 기본 명령을 쓴다.
 - 그림이 있으면: `python3 tools/crop_pdf.py <pdf> <쪽> <x0> <y0> <x1> <y1> data/math/images/<id>-fig.png --dpi 300`
   (좌표는 쪽 너비·높이에 대한 0~1 비율). 잘라 낸 그림을 직접 열어 글자가 섞이지 않았는지, 잘린 곳이 없는지 확인한다.
-  `figure: "images/<id>-fig.png"`, `figureWidthMm`: 원본에서 그림이 차지하는 폭(mm, 대개 30~60).
+  `figure: "images/<id>-fig.png"`, `figureWidthMm`: **A4 용지 기준** 그림 폭(mm). 원본 쪽이 A3(841×1190pt)이면 그림 잉크(여백 제외) 실측 mm ÷ √2 를 반올림, 원본이 A4(595×841pt)이면 잉크 실측 mm 그대로. (선생님 결정 2026-12-05)
 - `src`, `answer`, `subject`, `unit` 은 `null`, `standards`, `concepts` 는 `[]` 로 둔다(다른 역할이 채움).
 
 ## 보고

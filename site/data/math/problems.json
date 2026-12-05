@@ -369,7 +369,7 @@
    1052,
    670
   ],
-  "figureWidthMm": 55,
+  "figureWidthMm": 46,
   "choiceRuns": [
    [
     {
@@ -890,7 +890,7 @@
    1017,
    794
   ],
-  "figureWidthMm": 60,
+  "figureWidthMm": 50,
   "choiceRuns": [
    [
     {
@@ -1216,7 +1216,7 @@
    842,
    620
   ],
-  "figureWidthMm": 45,
+  "figureWidthMm": 47,
   "choiceRuns": [
    [
     {
@@ -1301,7 +1301,7 @@
    1157,
    571
   ],
-  "figureWidthMm": 70,
+  "figureWidthMm": 64,
   "choiceRuns": [
    [
     {
@@ -1696,7 +1696,7 @@
    1088,
    948
   ],
-  "figureWidthMm": 70,
+  "figureWidthMm": 61,
   "choiceRuns": [
    [
     {
@@ -1803,7 +1803,7 @@
    961,
    794
   ],
-  "figureWidthMm": 60,
+  "figureWidthMm": 56,
   "choiceRuns": [
    [
     {
@@ -1890,7 +1890,7 @@
    632,
    1737
   ],
-  "figureWidthMm": 53,
+  "figureWidthMm": 38,
   "choiceRuns": [
    [
     {
@@ -2047,7 +2047,7 @@
    1031,
    696
   ],
-  "figureWidthMm": 87,
+  "figureWidthMm": 61,
   "choiceRuns": [
    [
     {
@@ -2291,7 +2291,7 @@
    793,
    571
   ],
-  "figureWidthMm": 67,
+  "figureWidthMm": 46,
   "choiceRuns": [
    [
     {
@@ -2419,7 +2419,7 @@
    1104,
    658
   ],
-  "figureWidthMm": 93,
+  "figureWidthMm": 65,
   "choiceRuns": [
    [
     {
@@ -2601,7 +2601,7 @@
    825,
    621
   ],
-  "figureWidthMm": 70
+  "figureWidthMm": 46
  },
  {
   "id": "edu-2024-03-g1-q24",
@@ -2770,7 +2770,7 @@
    856,
    646
   ],
-  "figureWidthMm": 72
+  "figureWidthMm": 49
  },
  {
   "id": "edu-2024-03-g1-q26",
@@ -2896,7 +2896,7 @@
    635,
    620
   ],
-  "figureWidthMm": 54
+  "figureWidthMm": 36
  },
  {
   "id": "edu-2024-03-g1-q27",
@@ -3130,7 +3130,7 @@
    856,
    720
   ],
-  "figureWidthMm": 72
+  "figureWidthMm": 50
  },
  {
   "id": "edu-2024-03-g1-q29",
@@ -3269,7 +3269,7 @@
    1213,
    819
   ],
-  "figureWidthMm": 103
+  "figureWidthMm": 71
  },
  {
   "id": "edu-2024-03-g1-q30",
@@ -3442,7 +3442,7 @@
    1227,
    733
   ],
-  "figureWidthMm": 104
+  "figureWidthMm": 70
  },
  {
   "id": "edu-2024-06-g1-q1",
@@ -4861,7 +4861,7 @@
    1105,
    993
   ],
-  "figureWidthMm": 60,
+  "figureWidthMm": 61,
   "choiceRuns": [
    [
     {
@@ -5640,7 +5640,7 @@
    982,
    631
   ],
-  "figureWidthMm": 83,
+  "figureWidthMm": 57,
   "choiceRuns": [
    [
     {
@@ -6797,7 +6797,7 @@
    947,
    1081
   ],
-  "figureWidthMm": 80
+  "figureWidthMm": 49
  },
  {
   "id": "edu-2024-06-g1-q30",
@@ -8776,7 +8776,7 @@
    1228,
    1157
   ],
-  "figureWidthMm": 50,
+  "figureWidthMm": 66,
   "choiceRuns": [
    [
     {
@@ -8928,7 +8928,7 @@
    1157,
    1290
   ],
-  "figureWidthMm": 45,
+  "figureWidthMm": 64,
   "choiceRuns": [
    [
     {
@@ -9391,7 +9391,7 @@
    1192,
    804
   ],
-  "figureWidthMm": 50,
+  "figureWidthMm": 67,
   "choiceRuns": [
    [
     {
@@ -10249,7 +10249,7 @@
    1192,
    779
   ],
-  "figureWidthMm": 50
+  "figureWidthMm": 67
  },
  {
   "id": "edu-2024-09-g1-q27",
@@ -10378,7 +10378,7 @@
    1174,
    1092
   ],
-  "figureWidthMm": 50
+  "figureWidthMm": 67
  },
  {
   "id": "edu-2024-09-g1-q28",
@@ -13743,7 +13743,7 @@
    1053,
    710
   ],
-  "figureWidthMm": 60,
+  "figureWidthMm": 56,
   "choiceRuns": [
    [
     {
@@ -14040,7 +14040,7 @@
    1036,
    820
   ],
-  "figureWidthMm": 50,
+  "figureWidthMm": 56,
   "choiceRuns": [
    [
     {
@@ -15007,7 +15007,7 @@
    1001,
    1043
   ],
-  "figureWidthMm": 55
+  "figureWidthMm": 57
  },
  {
   "id": "edu-2024-10-g1-q30",
@@ -20085,7 +20085,7 @@
    930,
    522
   ],
-  "figureWidthMm": 60,
+  "figureWidthMm": 49,
   "choiceRuns": [
    [
     {
@@ -20401,7 +20401,7 @@
    562,
    829
   ],
-  "figureWidthMm": 40,
+  "figureWidthMm": 27,
   "choiceRuns": [
    [
     {
@@ -20957,7 +20957,7 @@
    1241,
    968
   ],
-  "figureWidthMm": 60,
+  "figureWidthMm": 68,
   "choiceRuns": [
    [
     {
@@ -29908,7 +29908,7 @@
    824,
    1027
   ],
-  "figureWidthMm": 62,
+  "figureWidthMm": 45,
   "choiceRuns": [
    [
     {
@@ -30896,7 +30896,7 @@
    1122,
    725
   ],
-  "figureWidthMm": 88
+  "figureWidthMm": 61
  },
  {
   "id": "edu-2025-10-g1-q30",
@@ -35313,7 +35313,7 @@
    877,
    496
   ],
-  "figureWidthMm": 60,
+  "figureWidthMm": 48,
   "choiceRuns": [
    [
     {
@@ -36541,7 +36541,7 @@
    1052,
    820
   ],
-  "figureWidthMm": 60,
+  "figureWidthMm": 50,
   "choiceRuns": [
    [
     {
@@ -37769,7 +37769,7 @@
    737,
    844
   ],
-  "figureWidthMm": 42
+  "figureWidthMm": 40
  },
  {
   "id": "edu-2026-06-g1-q28",
@@ -42036,7 +42036,7 @@
    965,
    1339
   ],
-  "figureWidthMm": 82,
+  "figureWidthMm": 54,
   "choiceRuns": [
    [
     {
@@ -42424,7 +42424,7 @@
    1035,
    1091
   ],
-  "figureWidthMm": 88,
+  "figureWidthMm": 55,
   "choiceRuns": [
    [
     {
@@ -42628,7 +42628,7 @@
    1245,
    561
   ],
-  "figureWidthMm": 105,
+  "figureWidthMm": 70,
   "choiceRuns": [
    [
     {
@@ -47174,7 +47174,7 @@
    1317,
    780
   ],
-  "figureWidthMm": 105,
+  "figureWidthMm": 73,
   "choiceRuns": [
    [
     {
@@ -49015,7 +49015,7 @@
    702,
    620
   ],
-  "figureWidthMm": 45,
+  "figureWidthMm": 34,
   "choiceRuns": [
    [
     {
@@ -50124,7 +50124,7 @@
    1018,
    760
   ],
-  "figureWidthMm": 60,
+  "figureWidthMm": 56,
   "choiceRuns": [
    [
     {
@@ -50647,7 +50647,7 @@
    1035,
    199
   ],
-  "figureWidthMm": 50,
+  "figureWidthMm": 58,
   "choiceRuns": [
    [
     {
@@ -51098,7 +51098,7 @@
    1017,
    918
   ],
-  "figureWidthMm": 55,
+  "figureWidthMm": 56,
   "choiceRuns": [
    [
     {
@@ -52226,7 +52226,7 @@
    1052,
    993
   ],
-  "figureWidthMm": 50,
+  "figureWidthMm": 55,
   "choiceRuns": [
    [
     {
@@ -52383,7 +52383,7 @@
    1298,
    1166
   ],
-  "figureWidthMm": 55,
+  "figureWidthMm": 73,
   "choiceRuns": [
    [
     {
@@ -52710,7 +52710,7 @@
    1298,
    968
   ],
-  "figureWidthMm": 55,
+  "figureWidthMm": 73,
   "choiceRuns": [
    [
     {
@@ -52835,7 +52835,7 @@
    1193,
    695
   ],
-  "figureWidthMm": 55,
+  "figureWidthMm": 64,
   "choiceRuns": [
    [
     {
@@ -53649,7 +53649,7 @@
    1104,
    1067
   ],
-  "figureWidthMm": 50
+  "figureWidthMm": 61
  },
  {
   "id": "edu-2024-06-g2-q30",
@@ -54699,7 +54699,7 @@
    1157,
    953
   ],
-  "figureWidthMm": 89,
+  "figureWidthMm": 63,
   "choiceRuns": [
    [
     {
@@ -55977,7 +55977,7 @@
    1157,
    884
   ],
-  "figureWidthMm": 98,
+  "figureWidthMm": 67,
   "choiceRuns": [
    [
     {
@@ -57786,7 +57786,7 @@
    1065,
    1059
   ],
-  "figureWidthMm": 83,
+  "figureWidthMm": 59,
   "choiceRuns": [
    [
     {
@@ -58596,7 +58596,7 @@
    1059,
    1036
   ],
-  "figureWidthMm": 86
+  "figureWidthMm": 61
  },
  {
   "id": "edu-2024-09-g2-q28",
@@ -59322,7 +59322,7 @@
    984,
    944
   ],
-  "figureWidthMm": 80,
+  "figureWidthMm": 55,
   "choiceRuns": [
    [
     {
@@ -61085,7 +61085,7 @@
    1141,
    954
   ],
-  "figureWidthMm": 97,
+  "figureWidthMm": 64,
   "choiceRuns": [
    [
     {
@@ -61241,7 +61241,7 @@
    1071,
    731
   ],
-  "figureWidthMm": 91,
+  "figureWidthMm": 60,
   "choiceRuns": [
    [
     {
@@ -62121,7 +62121,7 @@
    1264,
    760
   ],
-  "figureWidthMm": 107
+  "figureWidthMm": 71
  },
  {
   "id": "edu-2024-10-g2-q28",
@@ -63071,7 +63071,7 @@
    1158,
    983
   ],
-  "figureWidthMm": 98,
+  "figureWidthMm": 66,
   "choiceRuns": [
    [
     {
@@ -63554,7 +63554,7 @@
    1070,
    561
   ],
-  "figureWidthMm": 90,
+  "figureWidthMm": 61,
   "choiceRuns": [
    [
     {
@@ -64315,7 +64315,7 @@
    944,
    908
   ],
-  "figureWidthMm": 80
+  "figureWidthMm": 54
  },
  {
   "id": "edu-2025-06-g2-q30",
@@ -69034,7 +69034,7 @@
    999,
    680
   ],
-  "figureWidthMm": 85,
+  "figureWidthMm": 57,
   "choiceRuns": [
    [
     {
@@ -69355,7 +69355,7 @@
    754,
    774
   ],
-  "figureWidthMm": 64,
+  "figureWidthMm": 44,
   "choiceRuns": [
    [
     {
@@ -69649,7 +69649,7 @@
    926,
    1117
   ],
-  "figureWidthMm": 78,
+  "figureWidthMm": 54,
   "choiceRuns": [
    [
     {
@@ -73635,7 +73635,7 @@
    1053,
    963
   ],
-  "figureWidthMm": 80,
+  "figureWidthMm": 56,
   "choiceRuns": [
    [
     {
@@ -74416,7 +74416,7 @@
    1115,
    1018
   ],
-  "figureWidthMm": 90,
+  "figureWidthMm": 64,
   "choiceRuns": [
    [
     {
@@ -75424,7 +75424,7 @@
    1000,
    1037
   ],
-  "figureWidthMm": 82,
+  "figureWidthMm": 57,
   "choiceRuns": [
    [
     {
@@ -76953,7 +76953,7 @@
    598,
    465
   ],
-  "figureWidthMm": 50,
+  "figureWidthMm": 34,
   "choiceRuns": [
    [
     {
@@ -78577,7 +78577,7 @@
    1017,
    778
   ],
-  "figureWidthMm": 55,
+  "figureWidthMm": 57,
   "choiceRuns": [
    [
     {
@@ -79811,7 +79811,7 @@
    669,
    506
   ],
-  "figureWidthMm": 40
+  "figureWidthMm": 38
  },
  {
   "id": "edu-2026-03-g2-q28",
@@ -81715,7 +81715,7 @@
    872,
    1031
   ],
-  "figureWidthMm": 50,
+  "figureWidthMm": 49,
   "choiceRuns": [
    [
     {
@@ -82339,7 +82339,7 @@
    1048,
    892
   ],
-  "figureWidthMm": 60,
+  "figureWidthMm": 59,
   "choiceRuns": [
    [
     {
@@ -82896,7 +82896,7 @@
    1112,
    750
   ],
-  "figureWidthMm": 55,
+  "figureWidthMm": 65,
   "choiceRuns": [
    [
     {
@@ -83249,7 +83249,7 @@
    1191,
    1265
   ],
-  "figureWidthMm": 60,
+  "figureWidthMm": 68,
   "choiceRuns": [
    [
     {
@@ -84041,7 +84041,7 @@
    1049,
    813
   ],
-  "figureWidthMm": 55
+  "figureWidthMm": 62
  },
  {
   "id": "edu-2026-06-g2-q29",
@@ -84259,7 +84259,7 @@
    989,
    822
   ],
-  "figureWidthMm": 55
+  "figureWidthMm": 56
  },
  {
   "id": "edu-2026-06-g2-q30",
@@ -84887,7 +84887,7 @@
    1192,
    899
   ],
-  "figureWidthMm": 75,
+  "figureWidthMm": 69,
   "choiceRuns": [
    [
     {
@@ -85560,7 +85560,7 @@
    1105,
    1076
   ],
-  "figureWidthMm": 50,
+  "figureWidthMm": 61,
   "choiceRuns": [
    [
     {
@@ -85791,7 +85791,7 @@
    1061,
    486
   ],
-  "figureWidthMm": 45,
+  "figureWidthMm": 62,
   "choiceRuns": [
    [
     {
@@ -86238,7 +86238,7 @@
    1041,
    581
   ],
-  "figureWidthMm": 58,
+  "figureWidthMm": 61,
   "choiceRuns": [
    [
     {
@@ -86925,7 +86925,7 @@
    1097,
    977
   ],
-  "figureWidthMm": 55,
+  "figureWidthMm": 63,
   "choiceRuns": [
    [
     {
@@ -88424,7 +88424,7 @@
    714,
    1011
   ],
-  "figureWidthMm": 50,
+  "figureWidthMm": 40,
   "choiceRuns": [
    [
     {
@@ -90044,7 +90044,7 @@
    618,
    1020
   ],
-  "figureWidthMm": 45,
+  "figureWidthMm": 35,
   "choiceRuns": [
    [
     {
@@ -91410,7 +91410,7 @@
    883,
    985
   ],
-  "figureWidthMm": 50
+  "figureWidthMm": 48
  },
  {
   "id": "edu-2026-10-g2-q28",
@@ -92194,7 +92194,7 @@
    982,
    879
   ],
-  "figureWidthMm": 55
+  "figureWidthMm": 57
  },
  {
   "id": "kice-2027-11-common-q1",
@@ -92506,7 +92506,7 @@
    879,
    536
   ],
-  "figureWidthMm": 60,
+  "figureWidthMm": 51,
   "choiceRuns": [
    [
     {
@@ -93859,7 +93859,7 @@
    836,
    765
   ],
-  "figureWidthMm": 50,
+  "figureWidthMm": 48,
   "choiceRuns": [
    [
     {
@@ -95475,7 +95475,7 @@
    1253,
    895
   ],
-  "figureWidthMm": 60,
+  "figureWidthMm": 71,
   "choiceRuns": [
    [
     {
@@ -96637,7 +96637,7 @@
    831,
    868
   ],
-  "figureWidthMm": 55,
+  "figureWidthMm": 47,
   "choiceRuns": [
    [
     {
@@ -97203,7 +97203,7 @@
    1238,
    822
   ],
-  "figureWidthMm": 60
+  "figureWidthMm": 73
  },
  {
   "id": "kice-2027-11-stat-q23",
@@ -97873,7 +97873,7 @@
    1239,
    167
   ],
-  "figureWidthMm": 60,
+  "figureWidthMm": 73,
   "choiceRuns": [
    [
     {
@@ -98316,7 +98316,7 @@
    490,
    499
   ],
-  "figureWidthMm": 40
+  "figureWidthMm": 27
  },
  {
   "id": "edu-2026-10-g3-common-q1",
@@ -100113,7 +100113,7 @@
    757,
    751
   ],
-  "figureWidthMm": 50,
+  "figureWidthMm": 43,
   "choiceRuns": [
    [
     {
@@ -101434,7 +101434,7 @@
    1241,
    586
   ],
-  "figureWidthMm": 60,
+  "figureWidthMm": 72,
   "choiceRuns": [
    [
     {
@@ -102867,7 +102867,7 @@
    771,
    543
   ],
-  "figureWidthMm": 55,
+  "figureWidthMm": 43,
   "choiceRuns": [
    [
     {
@@ -103466,7 +103466,7 @@
    1162,
    730
   ],
-  "figureWidthMm": 60
+  "figureWidthMm": 66
  },
  {
   "id": "edu-2026-10-g3-geom-q30",
@@ -104260,7 +104260,7 @@
    1023,
    282
   ],
-  "figureWidthMm": 60,
+  "figureWidthMm": 53,
   "choiceRuns": [
    [
     {
@@ -106091,7 +106091,7 @@
    865,
    808
   ],
-  "figureWidthMm": 55,
+  "figureWidthMm": 47,
   "choiceRuns": [
    [
     {
@@ -107187,7 +107187,7 @@
    1200,
    632
   ],
-  "figureWidthMm": 60
+  "figureWidthMm": 71
  },
  {
   "id": "kice-2027-09-common-q21",
@@ -107842,7 +107842,7 @@
    1066,
    1009
   ],
-  "figureWidthMm": 50,
+  "figureWidthMm": 62,
   "choiceRuns": [
    [
     {
@@ -108352,7 +108352,7 @@
    1210,
    765
   ],
-  "figureWidthMm": 60,
+  "figureWidthMm": 70,
   "choiceRuns": [
    [
     {
@@ -109163,7 +109163,7 @@
    864,
    805
   ],
-  "figureWidthMm": 55,
+  "figureWidthMm": 49,
   "choiceRuns": [
    [
     {
@@ -109513,7 +109513,7 @@
    750,
    753
   ],
-  "figureWidthMm": 50,
+  "figureWidthMm": 43,
   "choiceRuns": [
    [
     {
@@ -110558,7 +110558,7 @@
    1023,
    351
   ],
-  "figureWidthMm": 60,
+  "figureWidthMm": 58,
   "choiceRuns": [
    [
     {
@@ -110757,7 +110757,7 @@
    462,
    525
   ],
-  "figureWidthMm": 35
+  "figureWidthMm": 25
  },
  {
   "id": "edu-2026-07-g3-common-q1",
@@ -117789,7 +117789,7 @@
    966,
    829
   ],
-  "figureWidthMm": 82,
+  "figureWidthMm": 54,
   "choiceRuns": [
    [
     {
@@ -119893,7 +119893,7 @@
    847,
    924
   ],
-  "figureWidthMm": 68
+  "figureWidthMm": 47
  },
  {
   "id": "kice-2027-06-common-q21",
@@ -121082,7 +121082,7 @@
    949,
    944
   ],
-  "figureWidthMm": 72,
+  "figureWidthMm": 51,
   "choiceRuns": [
    [
     {
@@ -122006,7 +122006,7 @@
    1263,
    571
   ],
-  "figureWidthMm": 107,
+  "figureWidthMm": 70,
   "choiceRuns": [
    [
     {
@@ -122243,7 +122243,7 @@
    1229,
    805
   ],
-  "figureWidthMm": 104,
+  "figureWidthMm": 69,
   "choiceRuns": [
    [
     {
@@ -122551,7 +122551,7 @@
    913,
    944
   ],
-  "figureWidthMm": 77
+  "figureWidthMm": 51
  },
  {
   "id": "kice-2027-06-geom-q30",
@@ -122771,7 +122771,7 @@
    1019,
    522
   ],
-  "figureWidthMm": 86
+  "figureWidthMm": 55
  },
  {
   "id": "kice-2027-06-stat-q23",
@@ -123383,7 +123383,7 @@
    1211,
    324
   ],
-  "figureWidthMm": 100,
+  "figureWidthMm": 69,
   "choiceRuns": [
    [
     {
@@ -125104,7 +125104,7 @@
    702,
    685
   ],
-  "figureWidthMm": 59,
+  "figureWidthMm": 37,
   "choiceRuns": [
    [
     {
@@ -125815,7 +125815,7 @@
    912,
    854
   ],
-  "figureWidthMm": 77
+  "figureWidthMm": 52
  },
  {
   "id": "edu-2024-03-g3-common-q20",
@@ -127215,7 +127215,7 @@
    912,
    978
   ],
-  "figureWidthMm": 77
+  "figureWidthMm": 51
  },
  {
   "id": "edu-2024-03-g3-calc-q30",
@@ -134571,7 +134571,7 @@
    1018,
    686
   ],
-  "figureWidthMm": 80,
+  "figureWidthMm": 56,
   "choiceRuns": [
    [
     {
@@ -135573,7 +135573,7 @@
    983,
    939
   ],
-  "figureWidthMm": 83,
+  "figureWidthMm": 56,
   "choiceRuns": [
    [
     {
@@ -135769,7 +135769,7 @@
    1053,
    954
   ],
-  "figureWidthMm": 89,
+  "figureWidthMm": 60,
   "choiceRuns": [
    [
     {
@@ -137344,7 +137344,7 @@
    949,
    958
   ],
-  "figureWidthMm": 80,
+  "figureWidthMm": 54,
   "choiceRuns": [
    [
     {
@@ -138745,7 +138745,7 @@
    983,
    785
   ],
-  "figureWidthMm": 83,
+  "figureWidthMm": 56,
   "choiceRuns": [
    [
     {
@@ -139104,7 +139104,7 @@
    983,
    857
   ],
-  "figureWidthMm": 83
+  "figureWidthMm": 56
  },
  {
   "id": "edu-2024-03-g3-stat-q23",
@@ -139339,7 +139339,7 @@
    982,
    566
   ],
-  "figureWidthMm": 80,
+  "figureWidthMm": 55,
   "choiceRuns": [
    [
     {
@@ -139407,7 +139407,7 @@
    1280,
    443
   ],
-  "figureWidthMm": 100,
+  "figureWidthMm": 72,
   "choiceRuns": [
    [
     {
@@ -140584,7 +140584,7 @@
    657,
    963
   ],
-  "figureWidthMm": 55,
+  "figureWidthMm": 36,
   "choiceRuns": [
    [
     {
@@ -141560,6 +141560,129 @@
   "choiceLayout": "grid3"
  },
  {
+  "id": "kice-2025-06-stat-q27",
+  "area": "math",
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "원순열",
+   "여사건 세기"
+  ],
+  "outOfCurriculum": true,
+  "src": {
+   "org": "kice",
+   "year": 2025,
+   "month": 6,
+   "grade": "고3",
+   "no": 27,
+   "subject": "확률과 통계"
+  },
+  "source": "2025학년도 6월 모의평가 확률과 통계 27번",
+  "stemRuns": [
+   {
+    "eq": "1",
+    "w": 470,
+    "h": 990,
+    "bl": 86,
+    "tex": "1"
+   },
+   {
+    "t": "부터 "
+   },
+   {
+    "eq": "6",
+    "w": 470,
+    "h": 990,
+    "bl": 86,
+    "tex": "6"
+   },
+   {
+    "t": "까지의 자연수가 하나씩 적혀 있는 "
+   },
+   {
+    "eq": "6",
+    "w": 470,
+    "h": 990,
+    "bl": 86,
+    "tex": "6"
+   },
+   {
+    "t": "개의 의자가 있다. 이 "
+   },
+   {
+    "eq": "6",
+    "w": 470,
+    "h": 990,
+    "bl": 86,
+    "tex": "6"
+   },
+   {
+    "t": "개의 의자를 일정한 간격을 두고 원형으로 배열할 때, 서로 이웃한 "
+   },
+   {
+    "eq": "2",
+    "w": 470,
+    "h": 990,
+    "bl": 86,
+    "tex": "2"
+   },
+   {
+    "t": "개의 의자에 적혀 있는 수의 합이 "
+   },
+   {
+    "eq": "11",
+    "w": 940,
+    "h": 990,
+    "bl": 86,
+    "tex": "11"
+   },
+   {
+    "t": "이 되지 않도록 배열하는 경우의 수는? (단, 회전하여 일치하는 것은 같은 것으로 본다.)"
+   }
+  ],
+  "figure": "images/kice-2025-06-stat-q27-fig.png",
+  "figureSize": [
+   825,
+   706
+  ],
+  "figureWidthMm": 47,
+  "choiceRuns": [
+   [
+    {
+     "t": "72"
+    }
+   ],
+   [
+    {
+     "t": "78"
+    }
+   ],
+   [
+    {
+     "t": "84"
+    }
+   ],
+   [
+    {
+     "t": "90"
+    }
+   ],
+   [
+    {
+     "t": "96"
+    }
+   ]
+  ],
+  "choiceLayout": "grid3"
+ },
+ {
   "id": "kice-2025-06-stat-q28",
   "area": "math",
   "subject": "확률과 통계",
@@ -141657,7 +141780,7 @@
    878,
    202
   ],
-  "figureWidthMm": 74,
+  "figureWidthMm": 50,
   "choiceRuns": [
    [
     {
@@ -142321,7 +142444,7 @@
    947,
    1003
   ],
-  "figureWidthMm": 76,
+  "figureWidthMm": 54,
   "choiceRuns": [
    [
     {
@@ -143592,7 +143715,7 @@
    1052,
    978
   ],
-  "figureWidthMm": 84,
+  "figureWidthMm": 59,
   "choiceRuns": [
    [
     {
@@ -144195,7 +144318,7 @@
    1052,
    1017
   ],
-  "figureWidthMm": 85
+  "figureWidthMm": 59
  },
  {
   "id": "edu-2024-07-g3-common-q20",
@@ -145081,7 +145204,7 @@
    947,
    943
   ],
-  "figureWidthMm": 69,
+  "figureWidthMm": 49,
   "choiceRuns": [
    [
     {
@@ -145238,7 +145361,7 @@
    807,
    794
   ],
-  "figureWidthMm": 60,
+  "figureWidthMm": 43,
   "choiceRuns": [
    [
     {
@@ -146365,7 +146488,7 @@
    912,
    795
   ],
-  "figureWidthMm": 67,
+  "figureWidthMm": 47,
   "choiceRuns": [
    [
     {
@@ -146602,7 +146725,7 @@
    877,
    794
   ],
-  "figureWidthMm": 65,
+  "figureWidthMm": 46,
   "choiceRuns": [
    [
     {
@@ -146909,7 +147032,7 @@
    1158,
    745
   ],
-  "figureWidthMm": 95,
+  "figureWidthMm": 67,
   "choiceRuns": [
    [
     {
@@ -147373,7 +147496,7 @@
    1227,
    1043
   ],
-  "figureWidthMm": 100
+  "figureWidthMm": 71
  },
  {
   "id": "edu-2024-07-g3-stat-q23",
@@ -147954,7 +148077,7 @@
    1252,
    715
   ],
-  "figureWidthMm": 102,
+  "figureWidthMm": 72,
   "choiceRuns": [
    [
     {
@@ -148272,7 +148395,7 @@
    579,
    512
   ],
-  "figureWidthMm": 41,
+  "figureWidthMm": 29,
   "choiceRuns": [
    [
     {

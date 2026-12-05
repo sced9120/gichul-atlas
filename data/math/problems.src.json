@@ -131,7 +131,7 @@
    "$15$"
   ],
   "figure": "images/edu-2024-03-g1-q4-fig.png",
-  "figureWidthMm": 55,
+  "figureWidthMm": 46,
   "outOfCurriculum": false
  },
  {
@@ -303,7 +303,7 @@
    "$55^{\\circ}$"
   ],
   "figure": "images/edu-2024-03-g1-q9-fig.png",
-  "figureWidthMm": 60,
+  "figureWidthMm": 50,
   "outOfCurriculum": false
  },
  {
@@ -410,7 +410,7 @@
    "$5x^2-3x+14$"
   ],
   "figure": "images/edu-2024-03-g1-q12-fig.png",
-  "figureWidthMm": 45,
+  "figureWidthMm": 47,
   "outOfCurriculum": false
  },
  {
@@ -445,7 +445,7 @@
    "$\\frac{191}{3}$"
   ],
   "figure": "images/edu-2024-03-g1-q13-fig.png",
-  "figureWidthMm": 70,
+  "figureWidthMm": 64,
   "outOfCurriculum": false
  },
  {
@@ -548,7 +548,7 @@
    "24"
   ],
   "figure": "images/edu-2024-03-g1-q16-fig.png",
-  "figureWidthMm": 70,
+  "figureWidthMm": 61,
   "outOfCurriculum": false
  },
  {
@@ -585,7 +585,7 @@
    "36"
   ],
   "figure": "images/edu-2024-03-g1-q17-fig.png",
-  "figureWidthMm": 60,
+  "figureWidthMm": 56,
   "outOfCurriculum": false
  },
  {
@@ -622,7 +622,7 @@
    "$10+8\\pi+10\\sqrt{2}$"
   ],
   "figure": "images/edu-2024-03-g1-q18-fig.png",
-  "figureWidthMm": 53,
+  "figureWidthMm": 38,
   "outOfCurriculum": false
  },
  {
@@ -658,7 +658,7 @@
    "$3+4\\sqrt{2}$"
   ],
   "figure": "images/edu-2024-03-g1-q19-fig.png",
-  "figureWidthMm": 87,
+  "figureWidthMm": 61,
   "outOfCurriculum": false
  },
  {
@@ -695,7 +695,7 @@
    "15"
   ],
   "figure": "images/edu-2024-03-g1-q20-fig.png",
-  "figureWidthMm": 67,
+  "figureWidthMm": 46,
   "outOfCurriculum": false
  },
  {
@@ -733,7 +733,7 @@
    "$\\frac{5\\sqrt{10}}{3}$"
   ],
   "figure": "images/edu-2024-03-g1-q21-fig.png",
-  "figureWidthMm": 93,
+  "figureWidthMm": 65,
   "outOfCurriculum": false
  },
  {
@@ -789,7 +789,7 @@
   ],
   "stem": "$\\angle B=90^\\circ$인 직각삼각형 ABC에서 $\\overline{BC}$$=9$, $\\sin A=\\frac{3}{5}$일 때, 선분 AC의 길이를 구하시오.",
   "figure": "images/edu-2024-03-g1-q23-fig.png",
-  "figureWidthMm": 70,
+  "figureWidthMm": 46,
   "outOfCurriculum": false
  },
  {
@@ -846,7 +846,7 @@
   ],
   "stem": "그림과 같이 $\\overline{AB}$$=$$\\overline{AC}$, $\\angle A<90^\\circ$인 이등변삼각형 ABC의 외심을 O라 하자. 점 O에서 선분 AB에 내린 수선의 발을 D라 하고, 직선 AO와 선분 BC의 교점을 E라 하자. $\\overline{AO}$$=3$$\\overline{OE}$이고 삼각형 ADO의 넓이가 6일 때, 삼각형 ABC의 넓이를 구하시오.",
   "figure": "images/edu-2024-03-g1-q25-fig.png",
-  "figureWidthMm": 72,
+  "figureWidthMm": 49,
   "outOfCurriculum": false
  },
  {
@@ -875,7 +875,7 @@
   ],
   "stem": "그림과 같이 한 변의 길이가 $4\\sqrt{2}$인 정사각형 ABCD의 선분 AD 위에 $\\overline{DE}$$=\\frac{\\sqrt{2}}{2}$인 점 E가 있다. 정사각형 내부의 한 점 F에 대하여 $\\angle CFE=90^\\circ$이고 $\\overline{EF}$$:$$\\overline{FC}$$=4:7$이다. 정사각형 ABCD에서 사각형 EFCD를 잘라 내어 만든 도형(그림에서 색칠된 부분)의 둘레의 길이는 $a$이다. $a^2$의 값을 구하시오.",
   "figure": "images/edu-2024-03-g1-q26-fig.png",
-  "figureWidthMm": 54,
+  "figureWidthMm": 36,
   "outOfCurriculum": false
  },
  {
@@ -934,7 +934,7 @@
   ],
   "stem": "그림과 같이 $\\overline{AB}$$=\\sqrt{41}$, $\\overline{BC}$$=4$, $\\angle C>90^\\circ$인 삼각형 ABC의 무게중심을 G라 하자. 직선 AG와 선분 BC가 만나는 점을 D라 할 때, 삼각형 ADC의 넓이가 4이다.\n$\\overline{DG}$$\\times\\tan(\\angle CDA)=\\frac{q}{p}$일 때, $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
   "figure": "images/edu-2024-03-g1-q28-fig.png",
-  "figureWidthMm": 72,
+  "figureWidthMm": 50,
   "outOfCurriculum": false
  },
  {
@@ -964,7 +964,7 @@
   ],
   "stem": "그림과 같이 양수 $a$에 대하여 꼭짓점이 A$(-3,\\,-a)$이고 점 B$(1,\\,0)$을 지나는 이차함수 $y=f(x)$의 그래프와 꼭짓점이 C$(3,\\,3a)$인 이차함수 $y=g(x)$의 그래프가 있다. 점 A에서 $x$축에 내린 수선의 발을 D라 할 때, 사각형 ABCD의 넓이는 16이다. 이차함수 $y=g(x)$의 그래프가 $y$축과 만나는 점이 선분 CD 위에 있을 때, $f(-1)\\times g(-3)$의 값을 구하시오.",
   "figure": "images/edu-2024-03-g1-q29-fig.png",
-  "figureWidthMm": 103,
+  "figureWidthMm": 71,
   "outOfCurriculum": false
  },
  {
@@ -996,7 +996,7 @@
   ],
   "stem": "그림과 같이 $\\overline{AB}$$=5\\sqrt{5}$, $\\overline{BC}$$=12$, $\\angle CBA<90^\\circ$이고 넓이가 120인 평행사변형 ABCD가 있다. 선분 AD 위에 $\\overline{AE}$$=3$$\\overline{ED}$인 점 E를 잡고, 선분 CB의 연장선 위에 $\\overline{BF}$$=$$\\overline{ED}$인 점 F를 잡는다. 점 E를 지나고 직선 AB와 평행한 직선이 선분 DF와 만나는 점을 G라 할 때, $\\sin(\\angle AGF)=\\frac{q}{p}\\sqrt{85}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
   "figure": "images/edu-2024-03-g1-q30-fig.png",
-  "figureWidthMm": 104,
+  "figureWidthMm": 70,
   "outOfCurriculum": false
  },
  {
@@ -1462,7 +1462,7 @@
   ],
   "stem": "그림과 같이 이차함수 $y=-x^2+4x+5$의 그래프와 직선 $y=2x+a$가 한 점 A에서만 만난다. 이차함수 $y=-x^2+4x+5$의 그래프가 $x$축과 만나는 두 점 B, C에 대하여 삼각형 ABC의 넓이는? (단, $a$는 상수이다.)",
   "figure": "images/edu-2024-06-g1-q14-fig.png",
-  "figureWidthMm": 60,
+  "figureWidthMm": 61,
   "choices": [
    "21",
    "22",
@@ -1643,7 +1643,7 @@
    "$235$"
   ],
   "figure": "images/edu-2024-06-g1-q19-fig.png",
-  "figureWidthMm": 83,
+  "figureWidthMm": 57,
   "outOfCurriculum": false
  },
  {
@@ -1928,7 +1928,7 @@
   ],
   "stem": "그림과 같이 반지름의 길이가 $1$이고 중심각의 크기가 $90^\\circ$인 부채꼴 OAB가 있다. 호 AB 위의 점 C에 대하여 선분 BC를 지름으로 하는 원을 그렸다. 선분 BC의 중점을 지나고 직선 OB에 평행한 직선이 원과 만나는 점 중 점 B에 가까운 점을 P라 하자. $\\overline{BC}=x$일 때, 삼각형 OAP의 넓이를 $S(x)$라 하자. $S(x)$의 최댓값이 $\\frac{q}{p}$일 때, $p+q$의 값을 구하시오.\n(단, $0<x<\\sqrt{2}$이고, $p$와 $q$는 서로소인 자연수이다.)",
   "figure": "images/edu-2024-06-g1-q29-fig.png",
-  "figureWidthMm": 80,
+  "figureWidthMm": 49,
   "outOfCurriculum": false
  },
  {
@@ -2492,7 +2492,7 @@
    "$\\frac{4}{9}$"
   ],
   "figure": "images/edu-2024-09-g1-q16-fig.png",
-  "figureWidthMm": 50,
+  "figureWidthMm": 66,
   "outOfCurriculum": false
  },
  {
@@ -2527,7 +2527,7 @@
    "$\\frac{21}{4}$"
   ],
   "figure": "images/edu-2024-09-g1-q17-fig.png",
-  "figureWidthMm": 45,
+  "figureWidthMm": 64,
   "outOfCurriculum": false
  },
  {
@@ -2631,7 +2631,7 @@
    "$\\frac{25}{2}$"
   ],
   "figure": "images/edu-2024-09-g1-q20-fig.png",
-  "figureWidthMm": 50,
+  "figureWidthMm": 67,
   "outOfCurriculum": false
  },
  {
@@ -2799,7 +2799,7 @@
   ],
   "stem": "그림과 같이 좌표평면 위에 직선 $l_1: x-2y-2=0$과 평행하고 $y$절편이 양수인 직선 $l_2$가 있다. 직선 $l_1$이 $x$축, $y$축과 만나는 점을 각각 A, B라 하고 직선 $l_2$가 $x$축, $y$축과 만나는 점을 각각 C, D라 할 때, 사각형 ADCB의 넓이가 $25$이다. 두 직선 $l_1$과 $l_2$ 사이의 거리를 $d$라 할 때, $d^2$의 값을 구하시오.",
   "figure": "images/edu-2024-09-g1-q26-fig.png",
-  "figureWidthMm": 50,
+  "figureWidthMm": 67,
   "outOfCurriculum": false
  },
  {
@@ -2829,7 +2829,7 @@
   ],
   "stem": "그림과 같이 좌표평면 위의 점 A$(a,\\,2)$ $(a>2)$를 직선 $y=x$에 대하여 대칭이동한 점을 B, 점 B를 $x$축에 대하여 대칭이동한 점을 C라 하자.\n두 삼각형 ABC, AOC의 외접원의 반지름의 길이를 각각 $r_1$, $r_2$라 할 때, $r_1\\times r_2=18\\sqrt{2}$이다. 상수 $a$에 대하여 $a^2$의 값을 구하시오. (단, O는 원점이다.)",
   "figure": "images/edu-2024-09-g1-q27-fig.png",
-  "figureWidthMm": 50,
+  "figureWidthMm": 67,
   "outOfCurriculum": false
  },
  {
@@ -3592,7 +3592,7 @@
    "$\\frac{19}{2}$"
   ],
   "figure": "images/edu-2024-10-g1-q20-fig.png",
-  "figureWidthMm": 60,
+  "figureWidthMm": 56,
   "outOfCurriculum": false
  },
  {
@@ -3629,7 +3629,7 @@
    "ㄱ, ㄴ, ㄷ"
   ],
   "figure": "images/edu-2024-10-g1-q21-fig.png",
-  "figureWidthMm": 50,
+  "figureWidthMm": 56,
   "outOfCurriculum": false
  },
  {
@@ -3847,7 +3847,7 @@
   ],
   "stem": "그림과 같이 중심이 $\\mathrm{O}_1$인 원 $C_1$ 위에 두 점 A, B를 $\\angle \\mathrm{BO}_1\\mathrm{A}=90^\\circ$가 되도록 잡는다. 선분 $\\mathrm{O}_1$A 위의 점 C에 대하여 선분 AC를 지름으로 하는 원을 $C_2$, 선분 $\\mathrm{O}_1$B 위의 점 D에 대하여 선분 BD를 지름으로 하는 원을 $C_3$이라 하고, 두 원 $C_2$, $C_3$의 중심을 각각 $\\mathrm{O}_2$, $\\mathrm{O}_3$이라 하자.\n사각형 $\\mathrm{AO}_2\\mathrm{O}_3\\mathrm{B}$의 넓이가 $34$이고 $\\overline{\\mathrm{O}_1\\mathrm{C}}+\\overline{\\mathrm{O}_1\\mathrm{D}}=6\\sqrt{2}$일 때, 세 원 $C_1$, $C_2$, $C_3$의 넓이의 합이 $p\\pi$이다. $p$의 값을 구하시오. (단, 점 C는 점 A도 아니고 점 $\\mathrm{O}_1$도 아니며, 점 D는 점 B도 아니고 점 $\\mathrm{O}_1$도 아니다.)",
   "figure": "images/edu-2024-10-g1-q29-fig.png",
-  "figureWidthMm": 55,
+  "figureWidthMm": 57,
   "outOfCurriculum": false
  },
  {
@@ -5258,7 +5258,7 @@
   ],
   "stem": "다음은 사차다항식 $P(x)=x^4+ax^3+bx^2+cx+d$ 를 조립제법을 이용하여 $x-2$ 로 나눈 몫과 나머지를 구하고, 그 몫을 다시 $x-2$ 로 나눈 몫과 나머지를 구하는 과정의 일부이다. $P(3)$ 의 값은? (단, $a$, $b$, $c$, $d$ 는 상수이다.)",
   "figure": "images/edu-2025-06-g1-q12-fig.png",
-  "figureWidthMm": 60,
+  "figureWidthMm": 49,
   "choices": [
    "$13$",
    "$16$",
@@ -5328,7 +5328,7 @@
   ],
   "stem": "그림과 같이 모든 모서리의 길이의 합이 $16\\sqrt{2}$, 부피가 $4\\sqrt{2}$, $\\overline{AG}=2\\sqrt{3}$ 인 직육면체 ABCD-EFGH 가 있다. 사각형 ABCD 의 넓이를 $S_1$, 사각형 BFGC 의 넓이를 $S_2$, 사각형 ABFE 의 넓이를 $S_3$ 이라 할 때, $S_1^2+S_2^2+S_3^2$ 의 값은?",
   "figure": "images/edu-2025-06-g1-q14-fig.png",
-  "figureWidthMm": 40,
+  "figureWidthMm": 27,
   "choices": [
    "$28$",
    "$30$",
@@ -5405,7 +5405,7 @@
    "$\\frac{35}{2}$"
   ],
   "figure": "images/edu-2025-06-g1-q16-fig.png",
-  "figureWidthMm": 60,
+  "figureWidthMm": 68,
   "outOfCurriculum": false
  },
  {
@@ -7445,7 +7445,7 @@
    "\\frac{13}{15}"
   ],
   "figure": "images/edu-2025-10-g1-q21-fig.png",
-  "figureWidthMm": 62,
+  "figureWidthMm": 45,
   "outOfCurriculum": false
  },
  {
@@ -7642,7 +7642,7 @@
   ],
   "stem": "그림과 같이 정사각형 $\\mathrm{ABCD}$를 밑면으로 하는 직육면체 $\\mathrm{ABCD-EFGH}$가 있다. 선분 $\\mathrm{AD}$ 위의 점 $\\mathrm{P}$와 선분 $\\mathrm{BC}$ 위의 점 $\\mathrm{Q}$를 $\\overline{\\mathrm{AP}}=\\overline{\\mathrm{BQ}}=\\overline{\\mathrm{BF}}$가 되도록 잡고, 점 $\\mathrm{P}$에서 선분 $\\mathrm{EH}$에 내린 수선의 발을 $\\mathrm{R}$, 점 $\\mathrm{Q}$에서 선분 $\\mathrm{FG}$에 내린 수선의 발을 $\\mathrm{S}$라 하자. 직육면체 $\\mathrm{ABCD-EFGH}$의 부피를 $V_1$, 직육면체 $\\mathrm{ABQP-EFSR}$의 부피를 $V_2$라 하자.\n$(\\overline{\\mathrm{AB}}+\\overline{\\mathrm{BF}})\\times\\overline{\\mathrm{SD}}^2=\\frac{35}{4}$, $V_1+V_2=\\frac{15}{4}$\n일 때, $(\\overline{\\mathrm{AB}}+\\overline{\\mathrm{BF}})^3=\\frac{q}{p}$이다. $p+q$의 값을 구하시오.\n(단, $\\overline{\\mathrm{AB}}>\\overline{\\mathrm{BF}}$이고, $p$와 $q$는 서로소인 자연수이다.)",
   "figure": "images/edu-2025-10-g1-q29-fig.png",
-  "figureWidthMm": 88,
+  "figureWidthMm": 61,
   "outOfCurriculum": false
  },
  {
@@ -8656,7 +8656,7 @@
    "$20\\sqrt{6}$"
   ],
   "figure": "images/edu-2026-06-g1-q12-fig.png",
-  "figureWidthMm": 60,
+  "figureWidthMm": 48,
   "outOfCurriculum": false
  },
  {
@@ -8867,7 +8867,7 @@
    "$\\frac{5\\sqrt{3}}{6}$"
   ],
   "figure": "images/edu-2026-06-g1-q18-fig.png",
-  "figureWidthMm": 60,
+  "figureWidthMm": 50,
   "outOfCurriculum": false
  },
  {
@@ -9131,7 +9131,7 @@
   ],
   "stem": "그림과 같이 직선 $y=k$가 이차함수 $f(x)=x^2-2x+2$의 그래프와 서로 다른 두 점 A, B에서 만나고, 직선 $y=k$가 이차함수 $g(x)=-x^2+8x-6$의 그래프와 서로 다른 두 점 C, D에서 만난다. $\\overline{AB}=2\\,\\overline{CD}$를 만족시키는 실수 $k$에 대하여 $10k$의 값을 구하시오. (단, $1<k<10$)",
   "figure": "images/edu-2026-06-g1-q27-fig.png",
-  "figureWidthMm": 42,
+  "figureWidthMm": 40,
   "outOfCurriculum": false
  },
  {
@@ -10296,7 +10296,7 @@
   ],
   "stem": "$2\\leq m\\leq 6$인 실수 $m$에 대하여 이차함수 $f(x)=x^2+x-4$의 그래프와 직선 $y=mx+4$가 만나는 두 점을 각각 A, B라 하자. 두 점 C$(0,\\,-4)$, D$(0,\\,4)$에 대하여 삼각형 OAC의 넓이를 $S_1$, 삼각형 OBD의 넓이를 $S_2$라 할 때, $\\left(S_1+S_2\\right)^2$의 최솟값은? (단, O는 원점이고, 점 A의 $x$좌표는 점 B의 $x$좌표보다 작다.)",
   "figure": "images/edu-2026-09-g1-q18-fig.png",
-  "figureWidthMm": 82,
+  "figureWidthMm": 54,
   "choices": [
    "130",
    "132",
@@ -10334,7 +10334,7 @@
   ],
   "stem": "최고차항의 계수가 양수인 이차함수 $y=f(x)$의 그래프가 $x$축과 만나는 두 점을 각각 A$(4,\\,0)$, B$(a,\\,0)$ $(a>4)$라 하고, $y$축과 만나는 점을 C라 하자. 함수 $y=f(x)$의 그래프와 직선 $y=-x$가 한 점 P에서만 만난다. 다음은 삼각형 OPB의 넓이를 $S_1$, 삼각형 OPC의 넓이를 $S_2$라 할 때, $S_1=S_2$가 되도록 하는 $a$의 값을 구하는 과정이다. (단, O는 원점이다.)\n이차함수 $f(x)$의 최고차항의 계수를 $k$ $(k>0)$이라 하면\n$f(x)=k(x-4)(x-a)$\n$S_1=S_2$이므로 직선 BC의 기울기는 [(가)]이다.\n함수 $y=f(x)$의 그래프와 직선 BC가 두 점 B, C에서 만나므로 방정식 $k(x-4)(x-a)=$ [(가)] $\\times(x-a)$의 두 근은 $0$, $a$이다.\n$k=$ [(나)]\n함수 $y=f(x)$의 그래프와 직선 $y=-x$가 한 점 P에서만 만나므로 $x$에 대한 이차방정식\n[(나)] $\\times(x-4)(x-a)=-x$는 중근을 갖는다.\n따라서 $a=$ [(다)]이다.\n위의 (가), (나), (다)에 알맞은 수를 각각 $p$, $q$, $r$이라 할 때, $\\frac{p+r}{q}$의 값은?",
   "figure": "images/edu-2026-09-g1-q19-fig.png",
-  "figureWidthMm": 88,
+  "figureWidthMm": 55,
   "choices": [
    "60",
    "64",
@@ -10371,7 +10371,7 @@
   ],
   "stem": "$1$부터 $7$까지의 자연수가 하나씩 적혀 있는 $7$개의 빈 상자와 A, B, C, D, E의 문자가 하나씩 적혀 있는 $5$개의 공이 있다. 그림과 같이 상자에 적힌 수가 작은 수부터 크기순으로 왼쪽에서 오른쪽으로 일렬로 배열되도록 $7$개의 빈 상자가 놓여 있다. 각 상자에 들어 있는 공의 개수가 $2$ 이하가 되도록 공을 상자에 남김없이 나누어 넣을 때, 다음 조건을 만족시키는 경우의 수는? (단, 공을 넣는 순서는 고려하지 않는다.)\n(가) $1\\leq n\\leq 5$인 모든 자연수 $n$에 대하여 숫자 $n$, $n+1$, $n+2$가 적힌 세 상자 중 적어도 $1$개의 상자에는 $2$개의 공이 들어 있다.\n(나) $2$개의 공이 들어 있는 두 상자 사이에 놓인 모든 상자에는 공이 들어 있지 않다.",
   "figure": "images/edu-2026-09-g1-q20-fig.png",
-  "figureWidthMm": 105,
+  "figureWidthMm": 70,
   "choices": [
    "240",
    "270",
@@ -11297,7 +11297,7 @@
    "$15$"
   ],
   "figure": "images/edu-2026-10-g1-q19-fig.png",
-  "figureWidthMm": 105,
+  "figureWidthMm": 73,
   "outOfCurriculum": false
  },
  {
@@ -11749,7 +11749,7 @@
    "5"
   ],
   "figure": "images/edu-2024-03-g2-q4-fig.png",
-  "figureWidthMm": 45,
+  "figureWidthMm": 34,
   "outOfCurriculum": false
  },
  {
@@ -12093,7 +12093,7 @@
    "27"
   ],
   "figure": "images/edu-2024-03-g2-q14-fig.png",
-  "figureWidthMm": 60,
+  "figureWidthMm": 56,
   "outOfCurriculum": false
  },
  {
@@ -12237,7 +12237,7 @@
    "96"
   ],
   "figure": "images/edu-2024-03-g2-q18-fig.png",
-  "figureWidthMm": 50,
+  "figureWidthMm": 58,
   "outOfCurriculum": false
  },
  {
@@ -12346,7 +12346,7 @@
    "$\\frac{7}{2}\\sqrt{5}$"
   ],
   "figure": "images/edu-2024-03-g2-q21-fig.png",
-  "figureWidthMm": 55,
+  "figureWidthMm": 56,
   "outOfCurriculum": false
  },
  {
@@ -12629,7 +12629,7 @@
    "$12$"
   ],
   "figure": "images/edu-2024-06-g2-q16-fig.png",
-  "figureWidthMm": 50,
+  "figureWidthMm": 55,
   "outOfCurriculum": false
  },
  {
@@ -12666,7 +12666,7 @@
    "$\\frac{9}{2}+\\log_3 5$"
   ],
   "figure": "images/edu-2024-06-g2-q17-fig.png",
-  "figureWidthMm": 55,
+  "figureWidthMm": 73,
   "outOfCurriculum": false
  },
  {
@@ -12737,7 +12737,7 @@
    "$2^{\\frac{2}{3}}$"
   ],
   "figure": "images/edu-2024-06-g2-q19-fig.png",
-  "figureWidthMm": 55,
+  "figureWidthMm": 73,
   "outOfCurriculum": false
  },
  {
@@ -12772,7 +12772,7 @@
    "$\\frac{\\sqrt{22}}{10}$"
   ],
   "figure": "images/edu-2024-06-g2-q20-fig.png",
-  "figureWidthMm": 55,
+  "figureWidthMm": 64,
   "outOfCurriculum": false
  },
  {
@@ -13024,7 +13024,7 @@
   ],
   "stem": "그림과 같이 $\\overline{AC}>2\\sqrt{7}$인 삼각형 ABC에 대하여 선분 AC 위의 점 D가 $\\overline{CD}=2\\sqrt{7}$, $\\cos(\\angle BDA)=\\frac{\\sqrt{7}}{4}$을 만족시킨다. 삼각형 ABC와 삼각형 ABD의 외접원의 반지름의 길이를 각각 $R_1$, $R_2$라 하자. $R_1:R_2=4:3$일 때, $\\overline{BC}+\\overline{BD}$의 값을 구하시오.",
   "figure": "images/edu-2024-06-g2-q29-fig.png",
-  "figureWidthMm": 50,
+  "figureWidthMm": 61,
   "outOfCurriculum": false
  },
  {
@@ -13351,7 +13351,7 @@
    "$\\frac{5}{4}$"
   ],
   "figure": "images/edu-2024-06-g2-q9-fig.png",
-  "figureWidthMm": 89,
+  "figureWidthMm": 63,
   "outOfCurriculum": false
  },
  {
@@ -13721,7 +13721,7 @@
   ],
   "stem": "함수 $y=f(x)$의 그래프가 그림과 같다.\n$\\lim_{x\\to -1}f(x)+\\lim_{x\\to 1-}f(x)$의 값은?",
   "figure": "images/edu-2024-09-g2-q5-fig.png",
-  "figureWidthMm": 98,
+  "figureWidthMm": 67,
   "choices": [
    "$-2$",
    "$-1$",
@@ -14231,7 +14231,7 @@
   ],
   "stem": "상수 $k (k>3)$에 대하여 직선 $y=-x+2k$가 두 함수\n$f(x)=\\log_2(x-k),\\,\\, g(x)=2^{x+1}+k+1$\n의 그래프와 만나는 점을 각각 A, B라 하자. $\\overline{\\mathrm{AB}}=7\\sqrt{2}$일 때, $k$의 값은?",
   "figure": "images/edu-2024-09-g2-q20-fig.png",
-  "figureWidthMm": 83,
+  "figureWidthMm": 59,
   "choices": [
    "$\\log_2 21$",
    "$\\log_2 22$",
@@ -14436,7 +14436,7 @@
   ],
   "stem": "그림과 같이 둘레의 길이가 $20$이고 $\\cos(\\angle\\mathrm{ABC})=\\frac{1}{4}$인 평행사변형 ABCD가 있다. 삼각형 ABC의 외접원의 넓이가 $\\frac{32}{3}\\pi$일 때, 삼각형 ABD의 외접원의 넓이는 $\\frac{q}{p}\\pi$이다. $p+q$의 값을 구하시오.\n(단, $\\overline{\\mathrm{AB}}<\\overline{\\mathrm{AD}}$이고, $p$와 $q$는 서로소인 자연수이다.)",
   "figure": "images/edu-2024-09-g2-q27-fig.png",
-  "figureWidthMm": 86,
+  "figureWidthMm": 61,
   "outOfCurriculum": false
  },
  {
@@ -14646,7 +14646,7 @@
   ],
   "stem": "함수 $y=f(x)$의 그래프가 그림과 같다.\n$\\lim_{x\\to -1-}f(x)+\\lim_{x\\to 0+}f(x)$의 값은?",
   "figure": "images/edu-2024-10-g2-q4-fig.png",
-  "figureWidthMm": 80,
+  "figureWidthMm": 55,
   "choices": [
    "1",
    "2",
@@ -15127,7 +15127,7 @@
    "$8\\sqrt{6}$"
   ],
   "figure": "images/edu-2024-10-g2-q18-fig.png",
-  "figureWidthMm": 97,
+  "figureWidthMm": 64,
   "outOfCurriculum": false
  },
  {
@@ -15163,7 +15163,7 @@
    "$2\\pi$"
   ],
   "figure": "images/edu-2024-10-g2-q19-fig.png",
-  "figureWidthMm": 91,
+  "figureWidthMm": 60,
   "outOfCurriculum": false
  },
  {
@@ -15392,7 +15392,7 @@
   ],
   "stem": "실수 $t$ $(t>1)$에 대하여 곡선 $y=\\frac{2t}{x}$와 직선 $y=-\\frac{1}{t}x+3$이 만나는 두 점을 A, B라 하자. $\\lim_{t\\to 1+}\\frac{\\overline{OB}-\\overline{OA}}{t-1}=k$라 할 때, $30\\times k^{2}$의 값을 구하시오. (단, O는 원점이고, 점 B의 $x$좌표는 점 A의 $x$좌표보다 크다.)",
   "figure": "images/edu-2024-10-g2-q27-fig.png",
-  "figureWidthMm": 107,
+  "figureWidthMm": 71,
   "outOfCurriculum": false
  },
  {
@@ -15579,7 +15579,7 @@
    "$\\frac{55}{8}$"
   ],
   "figure": "images/edu-2025-06-g2-q18-fig.png",
-  "figureWidthMm": 98,
+  "figureWidthMm": 66,
   "outOfCurriculum": false
  },
  {
@@ -15686,7 +15686,7 @@
    "$\\frac{2}{11}\\sqrt{33}$"
   ],
   "figure": "images/edu-2025-06-g2-q21-fig.png",
-  "figureWidthMm": 90,
+  "figureWidthMm": 61,
   "outOfCurriculum": false
  },
  {
@@ -15908,7 +15908,7 @@
   ],
   "stem": "그림과 같이 $\\overline{AB}=4$, $\\overline{AC}=5$, $\\cos(\\angle BAC)=\\frac{1}{8}$인 삼각형 ABC가 있다. 선분 BC를 $1:2$로 내분하는 점을 D, 직선 AD가 삼각형 ABC의 외접원과 만나는 점 중 A가 아닌 점을 E라 하자. 점 D에서 선분 CE에 내린 수선의 발을 F라 할 때, 선분 FC의 길이는 $\\frac{q}{p}\\sqrt{11}$이다. $p+q$의 값을 구하시오. (단, $p$, $q$는 서로소인 자연수이다.)",
   "figure": "images/edu-2025-06-g2-q29-fig.png",
-  "figureWidthMm": 80,
+  "figureWidthMm": 54,
   "outOfCurriculum": false
  },
  {
@@ -17202,7 +17202,7 @@
    "$5$"
   ],
   "figure": "images/edu-2025-06-g2-q9-fig.png",
-  "figureWidthMm": 85,
+  "figureWidthMm": 57,
   "outOfCurriculum": false
  },
  {
@@ -17307,7 +17307,7 @@
    "$\\frac{11}{2}\\sqrt{3}$"
   ],
   "figure": "images/edu-2025-06-g2-q12-fig.png",
-  "figureWidthMm": 64,
+  "figureWidthMm": 44,
   "outOfCurriculum": false
  },
  {
@@ -17378,7 +17378,7 @@
    "$\\frac{5}{48}\\sqrt{6}$"
   ],
   "figure": "images/edu-2025-06-g2-q14-fig.png",
-  "figureWidthMm": 78,
+  "figureWidthMm": 54,
   "outOfCurriculum": false
  },
  {
@@ -18501,7 +18501,7 @@
    "5"
   ],
   "figure": "images/edu-2025-10-g2-q4-fig.png",
-  "figureWidthMm": 80,
+  "figureWidthMm": 56,
   "outOfCurriculum": false
  },
  {
@@ -18770,7 +18770,7 @@
    "$\\frac{5}{2}$"
   ],
   "figure": "images/edu-2025-10-g2-q12-fig.png",
-  "figureWidthMm": 90,
+  "figureWidthMm": 64,
   "outOfCurriculum": false
  },
  {
@@ -19003,7 +19003,7 @@
    "$\\log_{2}\\frac{27}{7}$"
   ],
   "figure": "images/edu-2025-10-g2-q19-fig.png",
-  "figureWidthMm": 82,
+  "figureWidthMm": 57,
   "outOfCurriculum": false
  },
  {
@@ -19443,7 +19443,7 @@
    "5"
   ],
   "figure": "images/edu-2026-03-g2-q4-fig.png",
-  "figureWidthMm": 50
+  "figureWidthMm": 34
  },
  {
   "id": "edu-2026-03-g2-q5",
@@ -19893,7 +19893,7 @@
    "$3-\\frac{3\\sqrt{3}}{2}$"
   ],
   "figure": "images/edu-2026-03-g2-q17-fig.png",
-  "figureWidthMm": 55
+  "figureWidthMm": 57
  },
  {
   "id": "edu-2026-03-g2-q18",
@@ -20194,7 +20194,7 @@
   "stem": "그림과 같이 좌석 번호가 적힌 8개의 의자가 배열되어 있다. 네 학생 A, B, C, D가 다음 규칙에 따라 8개의 의자 중에서 서로 다른 4개의 의자에 앉는 경우의 수를 구하시오.\n(가) A가 앉는 의자의 좌석 번호는 홀수이다.\n(나) B가 앉는 의자의 좌석 번호는 $32$ 이하이다.\n(다) C와 D가 앉는 두 의자의 좌석 번호는 각각 $31$ 이상이다.",
   "outOfCurriculum": false,
   "figure": "images/edu-2026-03-g2-q27-fig.png",
-  "figureWidthMm": 40
+  "figureWidthMm": 38
  },
  {
   "id": "edu-2026-03-g2-q28",
@@ -20649,7 +20649,7 @@
    "$13$"
   ],
   "figure": "images/edu-2026-06-g2-q11-fig.png",
-  "figureWidthMm": 50
+  "figureWidthMm": 49
  },
  {
   "id": "edu-2026-06-g2-q12",
@@ -20819,7 +20819,7 @@
    "$\\frac{17}{2}$"
   ],
   "figure": "images/edu-2026-06-g2-q16-fig.png",
-  "figureWidthMm": 60
+  "figureWidthMm": 59
  },
  {
   "id": "edu-2026-06-g2-q17",
@@ -20890,7 +20890,7 @@
    "$\\frac{24\\sqrt{2}}{19}$"
   ],
   "figure": "images/edu-2026-06-g2-q18-fig.png",
-  "figureWidthMm": 55
+  "figureWidthMm": 65
  },
  {
   "id": "edu-2026-06-g2-q19",
@@ -20960,7 +20960,7 @@
    "$\\frac{51}{13}\\pi$"
   ],
   "figure": "images/edu-2026-06-g2-q20-fig.png",
-  "figureWidthMm": 60
+  "figureWidthMm": 68
  },
  {
   "id": "edu-2026-06-g2-q21",
@@ -21185,7 +21185,7 @@
   "stem": "그림과 같이 $\\overline{AB}=2\\sqrt{5}$, $\\overline{AC}=\\overline{BC}=5$인 삼각형 ABC에 대하여 선분 BC를 지름으로 하는 반원이 선분 AC와 만나는 점 중 C가 아닌 점을 D라 하자. 호 CD 위에 점 E를 삼각형 DCE의 넓이가 $\\frac{3}{5}$이 되도록 잡는다. 선분 CE의 길이를 $k$라 할 때, $60k^{2}$의 값을 구하시오. (단, $\\overline{CE}<\\overline{DE}$)",
   "outOfCurriculum": false,
   "figure": "images/edu-2026-06-g2-q28-fig.png",
-  "figureWidthMm": 55
+  "figureWidthMm": 62
  },
  {
   "id": "edu-2026-06-g2-q29",
@@ -21214,7 +21214,7 @@
   "stem": "그림과 같이 $a>2$, $b>0$인 두 실수 $a$, $b$에 대하여 곡선 $y=a^{x}+b$와 $y$축이 만나는 점을 지나고 $x$축에 평행한 직선을 $l$이라 하자. 직선 $l$ 위의 점 A를 지나고 기울기가 $-1$인 직선이 두 곡선 $y=\\log_{a}x+b$, $y=a^{x}+b$와 만나는 점을 각각 B, C라 하고, $y$축과 만나는 점을 D라 하자. $\\overline{AB}:\\overline{BC}:\\overline{CD}=1:3:3$이고 삼각형 OBC의 넓이가 $\\frac{9}{2}$일 때, $20(a^{3}+b)$의 값을 구하시오. (단, O는 원점이고, 점 A의 $x$좌표는 $a$보다 크다.)",
   "outOfCurriculum": false,
   "figure": "images/edu-2026-06-g2-q29-fig.png",
-  "figureWidthMm": 55
+  "figureWidthMm": 56
  },
  {
   "id": "edu-2026-06-g2-q30",
@@ -21410,7 +21410,7 @@
    "5"
   ],
   "figure": "images/edu-2026-09-g2-q5-fig.png",
-  "figureWidthMm": 75
+  "figureWidthMm": 69
  },
  {
   "id": "edu-2026-09-g2-q6",
@@ -21616,7 +21616,7 @@
    "$\\frac{13}{16}$"
   ],
   "figure": "images/edu-2026-09-g2-q11-fig.png",
-  "figureWidthMm": 50
+  "figureWidthMm": 61
  },
  {
   "id": "edu-2026-09-g2-q12",
@@ -21684,7 +21684,7 @@
    "$\\frac{5\\sqrt{3}}{18}$"
   ],
   "figure": "images/edu-2026-09-g2-q13-fig.png",
-  "figureWidthMm": 45
+  "figureWidthMm": 62
  },
  {
   "id": "edu-2026-09-g2-q14",
@@ -21789,7 +21789,7 @@
    "$\\frac{3}{2}$"
   ],
   "figure": "images/edu-2026-09-g2-q16-fig.png",
-  "figureWidthMm": 58
+  "figureWidthMm": 61
  },
  {
   "id": "edu-2026-09-g2-q17",
@@ -21928,7 +21928,7 @@
    "$6\\sqrt{15}$"
   ],
   "figure": "images/edu-2026-09-g2-q20-fig.png",
-  "figureWidthMm": 55
+  "figureWidthMm": 63
  },
  {
   "id": "edu-2026-09-g2-q21",
@@ -22337,7 +22337,7 @@
    "$3$"
   ],
   "figure": "images/edu-2026-10-g2-q4-fig.png",
-  "figureWidthMm": 50
+  "figureWidthMm": 40
  },
  {
   "id": "edu-2026-10-g2-q5",
@@ -22744,7 +22744,7 @@
    "$5$"
   ],
   "figure": "images/edu-2026-10-g2-q16-fig.png",
-  "figureWidthMm": 45
+  "figureWidthMm": 35
  },
  {
   "id": "edu-2026-10-g2-q17",
@@ -23077,7 +23077,7 @@
   "stem": "곡선 $y=x^2$ 위의 점 $\\mathrm{P}(t, t^2)$ $(t>0)$에서 두 직선 $y=0$, $y=-\\frac{1}{2}$에 내린 수선의 발을 각각 $\\mathrm{Q}$, $\\mathrm{R}$이라 하자. $72\\times\\lim_{t\\to\\infty}\\overline{\\mathrm{PQ}}(\\overline{\\mathrm{PR}}-\\overline{\\mathrm{OP}})$의 값을 구하시오. (단, $\\mathrm{O}$는 원점이다.)",
   "outOfCurriculum": false,
   "figure": "images/edu-2026-10-g2-q27-fig.png",
-  "figureWidthMm": 50
+  "figureWidthMm": 48
  },
  {
   "id": "edu-2026-10-g2-q28",
@@ -23162,7 +23162,7 @@
   "stem": "그림과 같이 기울기가 양수인 직선이 곡선 $y=4^{x-k}$과 서로 다른 두 점 $\\mathrm{A}$, $\\mathrm{B}$에서 만나고 곡선 $y=\\log_4 x+k$와 서로 다른 두 점 $\\mathrm{C}$, $\\mathrm{D}$에서 만날 때, 네 점 $\\mathrm{A}$, $\\mathrm{B}$, $\\mathrm{C}$, $\\mathrm{D}$가 다음 조건을 만족시킨다.\n(가) 두 점 $\\mathrm{A}$, $\\mathrm{B}$의 $x$좌표를 각각 $p$, $q$라 하고 두 점 $\\mathrm{C}$, $\\mathrm{D}$의 $y$좌표를 각각 $r$, $s$라 하면, 네 수 $p$, $q$, $r$, $s$가 이 순서대로 공차가 양수인 등차수열을 이룬다.\n(나) $\\overline{\\mathrm{AB}}:\\overline{\\mathrm{CD}}=1:2$\n$\\overline{\\mathrm{OA}}^2=\\frac{n}{m}$일 때, $m+n$의 값을 구하시오. (단, $\\mathrm{O}$는 원점이고, $k$는 상수이며, $m$과 $n$은 서로소인 자연수이다.)",
   "outOfCurriculum": false,
   "figure": "images/edu-2026-10-g2-q30-fig.png",
-  "figureWidthMm": 55
+  "figureWidthMm": 57
  },
  {
   "id": "kice-2027-11-common-q1",
@@ -23299,7 +23299,7 @@
    "5"
   ],
   "figure": "images/kice-2027-11-common-q4-fig.png",
-  "figureWidthMm": 60
+  "figureWidthMm": 51
  },
  {
   "id": "kice-2027-11-common-q5",
@@ -23638,7 +23638,7 @@
    "$\\frac{15}{4}$"
   ],
   "figure": "images/kice-2027-11-common-q14-fig.png",
-  "figureWidthMm": 50
+  "figureWidthMm": 48
  },
  {
   "id": "kice-2027-11-common-q15",
@@ -24014,7 +24014,7 @@
    "$\\frac{\\sqrt{3}(3e^{2}+1)}{4}$"
   ],
   "figure": "images/kice-2027-11-calc-q26-fig.png",
-  "figureWidthMm": 60
+  "figureWidthMm": 71
  },
  {
   "id": "kice-2027-11-calc-q27",
@@ -24320,7 +24320,7 @@
    "$16\\sqrt{3}$"
   ],
   "figure": "images/kice-2027-11-geom-q27-fig.png",
-  "figureWidthMm": 55
+  "figureWidthMm": 47
  },
  {
   "id": "kice-2027-11-geom-q28",
@@ -24418,7 +24418,7 @@
   "stem": "좌표공간에 중심이 O이고 반지름의 길이가 $3\\sqrt{5}$인 구 $S_1$이 있다. $\\overline{OH}=2\\sqrt{5}$인 점 H를 지나고 직선 OH에 수직인 평면 $\\alpha$가 구 $S_1$과 만나서 생기는 원을 $C_1$이라 하자. 원 $C_1$ 위에 서로 다른 세 점 A, B, C를 $\\overline{AB}=10$, $\\overline{BC}=2\\sqrt{10}$이 되도록 잡는다.\n점 C를 지나고 평면 $\\alpha$에 수직인 직선이 구 $S_1$과 만나는 점 중 C가 아닌 점을 D라 하자. 중심이 D이고 평면 OAB에 접하는 구를 $S_2$라 하고, 두 구 $S_1$과 $S_2$가 만나서 생기는 원을 $C_2$라 하자. 원 $C_2$의 평면 $\\alpha$ 위로의 정사영의 넓이가 $\\frac{q}{p}\\pi$일 때, $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
   "outOfCurriculum": false,
   "figure": "images/kice-2027-11-geom-q30-fig.png",
-  "figureWidthMm": 60
+  "figureWidthMm": 73
  },
  {
   "id": "kice-2027-11-stat-q23",
@@ -24626,7 +24626,7 @@
    "880"
   ],
   "figure": "images/kice-2027-11-stat-q28-fig.png",
-  "figureWidthMm": 60
+  "figureWidthMm": 73
  },
  {
   "id": "kice-2027-11-stat-q29",
@@ -24687,7 +24687,7 @@
   "stem": "1부터 6까지의 자연수가 하나씩 적힌 6장의 카드가 들어 있는 주머니가 있다. 이 주머니에서 임의로 3장의 카드를 동시에 꺼내어 카드에 적힌 수를 확인하고 다시 넣는 시행을 한다. 이 시행에서 꺼낸 3장의 카드에 적힌 세 수의 합이 3의 배수인 사건을 $A$, 꺼낸 3장의 카드에 적힌 세 수 중 가장 큰 수가 5 이상인 사건을 $B$라 하자.\n이 시행을 3번 반복할 때, 사건 $A$가 일어난 횟수를 $a$, 사건 $B$가 일어난 횟수를 $b$라 하자. $a+b=4$일 때, 3번의 시행 모두에서 6이 적힌 카드가 나올 확률은 $\\frac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
   "outOfCurriculum": false,
   "figure": "images/kice-2027-11-stat-q30-fig.png",
-  "figureWidthMm": 40
+  "figureWidthMm": 27
  },
  {
   "id": "edu-2026-10-g3-common-q1",
@@ -25165,7 +25165,7 @@
    "$\\sqrt{6}$"
   ],
   "figure": "images/edu-2026-10-g3-common-q14-fig.png",
-  "figureWidthMm": 50
+  "figureWidthMm": 43
  },
  {
   "id": "edu-2026-10-g3-common-q15",
@@ -25530,7 +25530,7 @@
    "$\\frac{(e-1)\\pi}{4}$"
   ],
   "figure": "images/edu-2026-10-g3-calc-q26-fig.png",
-  "figureWidthMm": 60
+  "figureWidthMm": 72
  },
  {
   "id": "edu-2026-10-g3-calc-q27",
@@ -25837,7 +25837,7 @@
    "$\\sqrt{30}$"
   ],
   "figure": "images/edu-2026-10-g3-geom-q27-fig.png",
-  "figureWidthMm": 55
+  "figureWidthMm": 43
  },
  {
   "id": "edu-2026-10-g3-geom-q28",
@@ -25903,7 +25903,7 @@
   "stem": "그림과 같이 $\\overline{AB}=6$, $\\overline{AD}=6$, $\\overline{AE}=3$인 직육면체 $ABCD-EFGH$가 있다. 선분 $AB$를 $2:1$로 내분하는 점을 $P$, 선분 $AD$를 $1:2$로 내분하는 점을 $Q$라 하자. 선분 $EH$ 위의 점 $R$과 선분 $FG$ 위의 점 $S$에 대하여 두 직선 $RS$, $EF$는 서로 평행하다. 삼각형 $QRS$의 넓이가 $3\\sqrt{10}$이고 $\\overline{ER}<2$일 때, 삼각형 $ARP$의 평면 $QRS$ 위로의 정사영의 넓이를 $S$라 하자. $25S^2$의 값을 구하시오.",
   "outOfCurriculum": false,
   "figure": "images/edu-2026-10-g3-geom-q29-fig.png",
-  "figureWidthMm": 60
+  "figureWidthMm": 66
  },
  {
   "id": "edu-2026-10-g3-geom-q30",
@@ -26143,7 +26143,7 @@
    "900"
   ],
   "figure": "images/edu-2026-10-g3-stat-q28-fig.png",
-  "figureWidthMm": 60
+  "figureWidthMm": 53
  },
  {
   "id": "edu-2026-10-g3-stat-q29",
@@ -26613,7 +26613,7 @@
    "$\\frac{9\\sqrt{10}}{5}$"
   ],
   "figure": "images/kice-2027-09-common-q12-fig.png",
-  "figureWidthMm": 55
+  "figureWidthMm": 47
  },
  {
   "id": "kice-2027-09-common-q13",
@@ -26857,7 +26857,7 @@
   "stem": "$0\\le x\\le 2\\pi$ 에서 정의된 두 함수\n$f(x)=\\sin x$, $g(x)=-k\\cos x$ $(k>1)$\n이 있다. 두 곡선 $y=f(x)$ 와 $y=g(x)$ 가 제1사분면에서 만나는 점을 A, 제4사분면에서 만나는 점을 B라 하자. 점 A를 지나고 $x$축에 평행한 직선이 곡선 $y=g(x)$ 와 만나는 점 중 A가 아닌 점을 C라 하고, 점 B를 지나고 $x$축에 평행한 직선이 곡선 $y=g(x)$ 와 만나는 점 중 B가 아닌 점을 D라 하자. 다음은\n(삼각형 CDB의 넓이) : (삼각형 AOD의 넓이) $=14:5$\n일 때, 상수 $k$ 의 값을 구하는 과정의 일부이다. (단, O는 원점이다.)\n두 곡선 $y=f(x)$ 와 $y=g(x)$ 는 그림과 같다.\n점 A의 $x$좌표를 $a$라 하면\n두 점 B, D의 좌표는 다음과 같다.\nB( [(가)] , $-\\sin a$), D( [(나)] , $-\\sin a$)\n삼각형 CDB의 넓이는\n$\\frac{1}{2}\\times\\overline{DB}\\times 2\\sin a$\n이고,\n(삼각형 AOD의 넓이) $=\\frac{5}{14}\\times$ (삼각형 CDB의 넓이)\n이므로 $a=$ [(다)] 이다. 따라서\n$k=-\\tan($ [(다)] $)$\n이다.\n위의 (가), (나)에 알맞은 식을 각각 $p(a)$, $q(a)$ 라 하고, (다)에 알맞은 수를 $\\alpha$ 라 하자. $3\\times\\frac{p(\\alpha)}{q(\\alpha)}$ 의 값을 구하시오.",
   "outOfCurriculum": false,
   "figure": "images/kice-2027-09-common-q20-fig.png",
-  "figureWidthMm": 60
+  "figureWidthMm": 71
  },
  {
   "id": "kice-2027-09-common-q21",
@@ -27058,7 +27058,7 @@
    "$2\\ln\\frac{3}{2}-\\frac{1}{8}$"
   ],
   "figure": "images/kice-2027-09-calc-q26-fig.png",
-  "figureWidthMm": 50
+  "figureWidthMm": 62
  },
  {
   "id": "kice-2027-09-calc-q27",
@@ -27132,7 +27132,7 @@
    "$\\frac{9}{13}$"
   ],
   "figure": "images/kice-2027-09-calc-q28-fig.png",
-  "figureWidthMm": 60
+  "figureWidthMm": 70
  },
  {
   "id": "kice-2027-09-calc-q29",
@@ -27335,7 +27335,7 @@
    "$3\\sqrt{17}$"
   ],
   "figure": "images/kice-2027-09-geom-q26-fig.png",
-  "figureWidthMm": 55
+  "figureWidthMm": 49
  },
  {
   "id": "kice-2027-09-geom-q27",
@@ -27409,7 +27409,7 @@
    "$\\frac{3\\sqrt{2}}{2}$"
   ],
   "figure": "images/kice-2027-09-geom-q28-fig.png",
-  "figureWidthMm": 50
+  "figureWidthMm": 43
  },
  {
   "id": "kice-2027-09-geom-q29",
@@ -27680,7 +27680,7 @@
    "$\\frac{69}{371}$"
   ],
   "figure": "images/kice-2027-09-stat-q28-fig.png",
-  "figureWidthMm": 60
+  "figureWidthMm": 58
  },
  {
   "id": "kice-2027-09-stat-q29",
@@ -27737,7 +27737,7 @@
   "stem": "숫자 0, 1, 2가 각각 하나씩 적혀 있는 세 개의 공이 들어 있는 주머니가 있다. 이 주머니에서 임의로 한 개의 공을 꺼내어 공에 적혀 있는 수를 확인한 후 다시 넣는 시행을 한다. 이 시행을 5번 반복하여 확인한 5개의 수의 평균을 $\\overline{X}$라 할 때, $\\sum_{k=1}^{10} \\left( k^2 \\times \\mathrm{P}\\left( \\overline{X} = \\frac{k}{5} \\right) \\right) = a$이다. $6 \\times a$의 값을 구하시오.",
   "outOfCurriculum": false,
   "figure": "images/kice-2027-09-stat-q30-fig.png",
-  "figureWidthMm": 35
+  "figureWidthMm": 25
  },
  {
   "id": "edu-2026-07-g3-common-q1",
@@ -29403,7 +29403,7 @@
    "$2$"
   ],
   "figure": "images/kice-2027-06-common-q4-fig.png",
-  "figureWidthMm": 82
+  "figureWidthMm": 54
  },
  {
   "id": "kice-2027-06-common-q5",
@@ -29916,7 +29916,7 @@
   ],
   "stem": "그림과 같이 1보다 큰 실수 $b$ 에 대하여 두 함수 $f(x)=b^{x}$ 과 $g(x)=-\\log_b x$ 의 그래프가 제1사분면에서 만나는 점 P 의 좌표를 $(\\alpha,\\beta)$ 라 하자.\n다음은 $\\alpha\\beta^{3}=1$ 일 때, 직선 OP 의 기울기 $m$ 에 대하여 $g(m)$ 의 값을 구하는 과정이다. (단, O 는 원점이다.)\n제1사분면에 있는 점 $\\mathrm{P}(\\alpha,\\beta)$ 는 두 곡선\n$y=f(x),  y=g(x)$\n위의 점이므로, 두 양수 $\\alpha, \\beta$ 가\n$\\beta=b^{\\alpha},  \\beta=-\\log_b\\alpha$\n를 만족시킨다.\n$\\alpha\\beta^{3}=1$ 이고 $\\alpha=\\log_b\\beta, \\beta=-\\log_b\\alpha$ 이므로\n$3\\alpha-\\beta=3\\log_b\\beta+\\log_b\\alpha=\\log_b\\left(\\alpha\\beta^{3}\\right)=0$\n이다. 그러므로 $m=\\frac{\\beta}{\\alpha}=$ (가) 이다.\n$\\beta^{4}=m\\alpha\\beta^{3}=m$ 이므로 $\\beta=$ (나) 이다.\n$b=\\alpha^{-\\frac{1}{\\beta}}$ 이고 $\\alpha=\\frac{\\beta}{m}$ 이므로\n$g(m)=-\\log_b m=\\frac{\\beta}{\\log_m\\alpha}=\\frac{\\beta}{-1+\\log_m\\beta}=$ (다)\n이다.\n위의 (가), (나), (다)에 알맞은 수를 각각 $p, q, r$ 이라 할 때, $(p\\times q\\times r)^{2}$ 의 값을 구하시오.",
   "figure": "images/kice-2027-06-common-q20-fig.png",
-  "figureWidthMm": 68,
+  "figureWidthMm": 47,
   "outOfCurriculum": false
  },
  {
@@ -30196,7 +30196,7 @@
    "$9$"
   ],
   "figure": "images/kice-2027-06-calc-q28-fig.png",
-  "figureWidthMm": 72,
+  "figureWidthMm": 51,
   "outOfCurriculum": false
  },
  {
@@ -30436,7 +30436,7 @@
    "$\\frac{3}{7}$"
   ],
   "figure": "images/kice-2027-06-geom-q27-fig.png",
-  "figureWidthMm": 107,
+  "figureWidthMm": 70,
   "outOfCurriculum": false
  },
  {
@@ -30473,7 +30473,7 @@
    "$\\frac{17}{2}$"
   ],
   "figure": "images/kice-2027-06-geom-q28-fig.png",
-  "figureWidthMm": 104,
+  "figureWidthMm": 69,
   "outOfCurriculum": false
  },
  {
@@ -30504,7 +30504,7 @@
   ],
   "stem": "두 초점이 $\\mathrm{F}(3, 0)$, $\\mathrm{F'}(-3, 0)$인 쌍곡선 $C_1$이 있다. 쌍곡선 $C_1$의 두 꼭짓점 중 $x$좌표가 음수인 점을 $\\mathrm{A}(-a, 0)$ $(a>0)$이라 하고, 초점이 $\\mathrm{F}$이고 꼭짓점이 $\\mathrm{A}$인 포물선을 $C_2$, 이 포물선의 준선을 $l$이라 하자. 쌍곡선 $C_1$과 포물선 $C_2$가 만나는 점 중 제1사분면 위의 점의 $y$좌표와 쌍곡선 $C_1$과 직선 $l$이 만나는 점 중 제2사분면 위의 점의 $y$좌표가 같을 때, $a^2$의 값이 $\\frac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
   "figure": "images/kice-2027-06-geom-q29-fig.png",
-  "figureWidthMm": 77,
+  "figureWidthMm": 51,
   "outOfCurriculum": false
  },
  {
@@ -30535,7 +30535,7 @@
   ],
   "stem": "좌표평면에서 $\\overline{\\mathrm{AB}}=\\overline{\\mathrm{AC}}=2$, $\\angle \\mathrm{CAB}>\\frac{\\pi}{2}$인 이등변삼각형의 세 꼭짓점 $\\mathrm{A}$, $\\mathrm{B}$, $\\mathrm{C}$와 선분 $\\mathrm{AB}$의 수직이등분선 위의 점 $\\mathrm{D}$가\n$\\overrightarrow{\\mathrm{BA}}\\cdot\\overrightarrow{\\mathrm{BC}}=\\overrightarrow{\\mathrm{CB}}\\cdot\\overrightarrow{\\mathrm{CD}}$, $2\\overrightarrow{\\mathrm{AC}}\\cdot\\overrightarrow{\\mathrm{AD}}=\\overrightarrow{\\mathrm{DA}}\\cdot\\overrightarrow{\\mathrm{DB}}$\n를 만족시킨다. 선분 $\\mathrm{AB}$를 지름으로 하는 원 위를 움직이는 점 $\\mathrm{X}$에 대하여 $\\overrightarrow{\\mathrm{DX}}\\cdot\\overrightarrow{\\mathrm{BC}}$의 최댓값을 $M$, 최솟값을 $m$이라 하자. $|M\\times m|=\\frac{q}{p}$일 때, $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
   "figure": "images/kice-2027-06-geom-q30-fig.png",
-  "figureWidthMm": 86,
+  "figureWidthMm": 55,
   "outOfCurriculum": false
  },
  {
@@ -30745,7 +30745,7 @@
    "$\\frac{7}{54}$"
   ],
   "figure": "images/kice-2027-06-stat-q28-fig.png",
-  "figureWidthMm": 100,
+  "figureWidthMm": 69,
   "outOfCurriculum": false
  },
  {
@@ -31243,7 +31243,7 @@
   ],
   "stem": "그림과 같이\n$2\\overline{AB}=\\overline{BC}$, $\\cos(\\angle ABC)=-\\frac{5}{8}$\n인 삼각형 ABC 의 외접원을 $O$ 라 하자. 원 $O$ 위의 점 P 에 대하여 삼각형 PAC 의 넓이가 최대가 되도록 하는 점 P 를 Q 라 할 때, $\\overline{QA}=6\\sqrt{10}$ 이다. 선분 AC 위의 점 D 에 대하여 $\\angle CDB=\\frac{2}{3}\\pi$ 일 때, 삼각형 CDB 의 외접원의 반지름의 길이는?",
   "figure": "images/edu-2024-03-g3-common-q13-fig.png",
-  "figureWidthMm": 59,
+  "figureWidthMm": 37,
   "choices": [
    "$3\\sqrt{3}$",
    "$4\\sqrt{3}$",
@@ -31430,7 +31430,7 @@
   ],
   "stem": "실수 $a$에 대하여 함수 $f(x)=x^3-\\frac{5}{2}x^2+ax+2$이다.\n곡선 $y=f(x)$ 위의 두 점 $\\mathrm{A}(0, 2)$, $\\mathrm{B}(2, f(2))$에서의 접선을 각각 $l$, $m$이라 하자. 두 직선 $l$, $m$이 만나는 점이 $x$축 위에 있을 때, $60\\times|f(2)|$의 값을 구하시오.",
   "figure": "images/edu-2024-03-g3-common-q19-fig.png",
-  "figureWidthMm": 77,
+  "figureWidthMm": 52,
   "outOfCurriculum": false
  },
  {
@@ -31759,7 +31759,7 @@
   ],
   "stem": "자연수 $n$에 대하여 함수 $f(x)$를\n$f(x)=\\frac{4}{n^3}x^3+1$\n이라 하자. 원점에서 곡선 $y=f(x)$에 그은 접선을 $l_n$, 접선 $l_n$의 접점을 $\\mathrm{P}_n$이라 하자. $x$축과 직선 $l_n$에 동시에 접하고 점 $\\mathrm{P}_n$을 지나는 원 중 중심의 $x$좌표가 양수인 것을 $C_n$이라 하자. 원 $C_n$의 반지름의 길이를 $r_n$이라 할 때, $40 \\times \\lim_{n \\to \\infty} n^2(4r_n-3)$의 값을 구하시오.",
   "figure": "images/edu-2024-03-g3-calc-q29-fig.png",
-  "figureWidthMm": 77,
+  "figureWidthMm": 51,
   "outOfCurriculum": false
  },
  {
@@ -33454,7 +33454,7 @@
    "$5$"
   ],
   "figure": "images/kice-2025-06-common-q4-fig.png",
-  "figureWidthMm": 80,
+  "figureWidthMm": 56,
   "outOfCurriculum": false
  },
  {
@@ -33736,7 +33736,7 @@
    "$\\frac{9}{2}\\log_2 3-\\frac{9}{4}$"
   ],
   "figure": "images/kice-2025-06-common-q12-fig.png",
-  "figureWidthMm": 83,
+  "figureWidthMm": 56,
   "outOfCurriculum": false
  },
  {
@@ -33772,7 +33772,7 @@
    "$-\\frac{7}{6}$"
   ],
   "figure": "images/kice-2025-06-common-q13-fig.png",
-  "figureWidthMm": 89,
+  "figureWidthMm": 60,
   "outOfCurriculum": false
  },
  {
@@ -34181,7 +34181,7 @@
    "$\\frac{5}{2}\\left(\\sqrt{5}+1\\right)$"
   ],
   "figure": "images/kice-2025-06-calc-q26-fig.png",
-  "figureWidthMm": 80,
+  "figureWidthMm": 54,
   "outOfCurriculum": false
  },
  {
@@ -34495,7 +34495,7 @@
    "$16-\\sqrt{34}$"
   ],
   "figure": "images/edu-2024-03-g3-geom-q28-fig.png",
-  "figureWidthMm": 83,
+  "figureWidthMm": 56,
   "outOfCurriculum": false
  },
  {
@@ -34552,7 +34552,7 @@
   ],
   "stem": "그림과 같이 두 점 $\\mathrm{F}(c, 0)$, $\\mathrm{F'}(-c, 0)$ $(c>0)$을 초점으로 하고 주축의 길이가 $6$인 쌍곡선이 있다. 이 쌍곡선이 선분 FF$'$을 지름으로 하는 원과 제1사분면에서 만나는 점을 P라 하자. 선분 F$'$P가 쌍곡선과 만나는 점 중 점 P가 아닌 점을 Q라 하고, 선분 FQ가 쌍곡선과 만나는 점 중 점 Q가 아닌 점을 R이라 하자. 점 Q가 선분 F$'$P를 $1:2$로 내분할 때, 삼각형 QF$'$R의 넓이를 $S$라 하자. $20S$의 값을 구하시오.",
   "figure": "images/edu-2024-03-g3-geom-q30-fig.png",
-  "figureWidthMm": 83,
+  "figureWidthMm": 56,
   "outOfCurriculum": false
  },
  {
@@ -34688,7 +34688,7 @@
    "108"
   ],
   "figure": "images/edu-2024-03-g3-stat-q26-fig.png",
-  "figureWidthMm": 80
+  "figureWidthMm": 55
  },
  {
   "id": "edu-2024-03-g3-stat-q27",
@@ -34725,7 +34725,7 @@
    "240"
   ],
   "figure": "images/edu-2024-03-g3-stat-q27-fig.png",
-  "figureWidthMm": 100
+  "figureWidthMm": 72
  },
  {
   "id": "edu-2024-03-g3-stat-q28",
@@ -35019,7 +35019,7 @@
    "$\\frac{11}{6}\\sqrt{3}$"
   ],
   "figure": "images/kice-2025-06-geom-q27-fig.png",
-  "figureWidthMm": 55,
+  "figureWidthMm": 36,
   "outOfCurriculum": false
  },
  {
@@ -35258,6 +35258,42 @@
   "outOfCurriculum": false
  },
  {
+  "id": "kice-2025-06-stat-q27",
+  "src": {
+   "org": "kice",
+   "year": 2025,
+   "month": 6,
+   "grade": "고3",
+   "no": 27,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "area": "math",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "concepts": [
+   "원순열",
+   "여사건 세기"
+  ],
+  "stem": "$1$부터 $6$까지의 자연수가 하나씩 적혀 있는 $6$개의 의자가 있다. 이 $6$개의 의자를 일정한 간격을 두고 원형으로 배열할 때, 서로 이웃한 $2$개의 의자에 적혀 있는 수의 합이 $11$이 되지 않도록 배열하는 경우의 수는? (단, 회전하여 일치하는 것은 같은 것으로 본다.)",
+  "choices": [
+   "72",
+   "78",
+   "84",
+   "90",
+   "96"
+  ],
+  "figure": "images/kice-2025-06-stat-q27-fig.png",
+  "figureWidthMm": 47,
+  "outOfCurriculum": true
+ },
+ {
   "id": "kice-2025-06-stat-q28",
   "src": {
    "org": "kice",
@@ -35292,7 +35328,7 @@
    "$\\frac{19}{32}$"
   ],
   "figure": "images/kice-2025-06-stat-q28-fig.png",
-  "figureWidthMm": 74,
+  "figureWidthMm": 50,
   "outOfCurriculum": false
  },
  {
@@ -35487,7 +35523,7 @@
    "$5$"
   ],
   "figure": "images/edu-2024-07-g3-common-q4-fig.png",
-  "figureWidthMm": 76,
+  "figureWidthMm": 54,
   "outOfCurriculum": false
  },
  {
@@ -35800,7 +35836,7 @@
    "28"
   ],
   "figure": "images/edu-2024-07-g3-common-q13-fig.png",
-  "figureWidthMm": 84,
+  "figureWidthMm": 59,
   "outOfCurriculum": false
  },
  {
@@ -35977,7 +36013,7 @@
   ],
   "stem": "양수 $a$에 대하여 $0 \\leq x \\leq 3$에서 정의된 두 함수\n$f(x)=a\\sin \\pi x$, $g(x)=a\\cos \\pi x$\n가 있다. 두 곡선 $y=f(x)$와 $y=g(x)$가 만나는 서로 다른 세 점을 꼭짓점으로 하는 삼각형의 넓이가 2일 때, $a^2$의 값을 구하시오.",
   "figure": "images/edu-2024-07-g3-common-q19-fig.png",
-  "figureWidthMm": 85,
+  "figureWidthMm": 59,
   "outOfCurriculum": false
  },
  {
@@ -36204,7 +36240,7 @@
    "$\\dfrac{5}{3}$"
   ],
   "figure": "images/edu-2024-07-g3-calc-q26-fig.png",
-  "figureWidthMm": 69,
+  "figureWidthMm": 49,
   "outOfCurriculum": false
  },
  {
@@ -36241,7 +36277,7 @@
    "$-2+20\\ln 2$"
   ],
   "figure": "images/edu-2024-07-g3-calc-q27-fig.png",
-  "figureWidthMm": 60,
+  "figureWidthMm": 43,
   "outOfCurriculum": false
  },
  {
@@ -36484,7 +36520,7 @@
    "$27$"
   ],
   "figure": "images/edu-2024-07-g3-geom-q26-fig.png",
-  "figureWidthMm": 67,
+  "figureWidthMm": 47,
   "outOfCurriculum": false
  },
  {
@@ -36521,7 +36557,7 @@
    "$3\\sqrt{5}$"
   ],
   "figure": "images/edu-2024-07-g3-geom-q27-fig.png",
-  "figureWidthMm": 65,
+  "figureWidthMm": 46,
   "outOfCurriculum": false
  },
  {
@@ -36558,7 +36594,7 @@
    "$\\frac{26}{5}$"
   ],
   "figure": "images/edu-2024-07-g3-geom-q28-fig.png",
-  "figureWidthMm": 95,
+  "figureWidthMm": 67,
   "outOfCurriculum": false
  },
  {
@@ -36620,7 +36656,7 @@
   "stem": "공간에 점 $\\mathrm{P}$ 를 포함하는 평면 $\\alpha$ 가 있다. 평면 $\\alpha$ 위에 있지 않은 서로 다른 두 점 $\\mathrm{A}$, $\\mathrm{B}$ 의 평면 $\\alpha$ 위로의 정사영을 각각 $\\mathrm{A}'$, $\\mathrm{B}'$ 이라 할 때,\n$\\overline{\\mathrm{AA}'}=9$, $\\overline{\\mathrm{A}'\\mathrm{P}}=\\overline{\\mathrm{A}'\\mathrm{B}'}=5$, $\\overline{\\mathrm{PB}'}=8$\n이다. 선분 $\\mathrm{PB}'$ 의 중점 $\\mathrm{M}$ 에 대하여 $\\angle\\mathrm{MAB}=\\frac{\\pi}{2}$ 일 때, 직선 $\\mathrm{BM}$ 과 평면 $\\mathrm{APB}'$ 이 이루는 예각의 크기를 $\\theta$ 라 하자. $\\cos^2\\theta=\\frac{q}{p}$ 일 때, $p+q$ 의 값을 구하시오. (단, $p$ 와 $q$ 는 서로소인 자연수이다.)",
   "answer": 111,
   "figure": "images/edu-2024-07-g3-geom-q30-fig.png",
-  "figureWidthMm": 100,
+  "figureWidthMm": 71,
   "outOfCurriculum": false
  },
  {
@@ -36764,7 +36800,7 @@
    "$\\frac{1}{2}$"
   ],
   "figure": "images/edu-2024-07-g3-stat-q26-fig.png",
-  "figureWidthMm": 102,
+  "figureWidthMm": 72,
   "outOfCurriculum": false
  },
  {
@@ -36836,7 +36872,7 @@
    "$\\frac{9}{26}$"
   ],
   "figure": "images/edu-2024-07-g3-stat-q28-fig.png",
-  "figureWidthMm": 41,
+  "figureWidthMm": 29,
   "outOfCurriculum": false
  },
  {
