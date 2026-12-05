@@ -40,6 +40,24 @@ def text_width(s: str) -> int:
     return sum(500 if ch == " " else 550 if ord(ch) < 0x1100 else 1000 for ch in s)
 
 
+# 변환 라이브러리가 모르는 부정 기호(⊄ ⊅ …)는 자리표시자로 통과시킨 뒤 한글 수식 스크립트에서 글자로 되돌린다.
+NEG_SYMBOLS = [
+    (re.compile(r"\\not\s*\\subset(?:eq)?(?![a-zA-Z])|\\nsubset(?:eq)?(?![a-zA-Z])|⊄"), "NEGSUBSET", "⊄"),
+    (re.compile(r"\\not\s*\\supset(?:eq)?(?![a-zA-Z])|\\nsupset(?:eq)?(?![a-zA-Z])|⊅"), "NEGSUPSET", "⊅"),
+]
+
+
+def latex_to_script(tex: str) -> str:
+    marks = []
+    for pat, name, ch in NEG_SYMBOLS:
+        tex = pat.sub(lambda m, n=name: r"\mathrm{%s}" % n, tex)
+        marks.append((name, ch))
+    script = latex_to_eqedit(tex)
+    for name, ch in marks:
+        script = script.replace('{rm "%s" it}' % name, ch)
+    return script
+
+
 def to_runs(src: str) -> list[dict]:
     """'다음 중 <u>틀린</u> 점 $(3,4)$를' → 글자·밑줄·수식 조각 목록"""
     runs = []
@@ -49,7 +67,7 @@ def to_runs(src: str) -> list[dict]:
         for m in MATH.finditer(part):
             if m.start() > pos:
                 runs.append({"t": part[pos:m.start()], **({"u": True} if under else {})})
-            script = latex_to_eqedit(m.group(1))
+            script = latex_to_script(m.group(1))
             size = measure_equation(script, base_unit=BASE_UNIT)
             runs.append({"eq": script, "w": size.width, "h": size.height, "bl": size.base_line, "tex": m.group(1)})  # tex: 화면 미리보기용 원본 LaTeX
             pos = m.end()
