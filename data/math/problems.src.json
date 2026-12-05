@@ -34843,5 +34843,512 @@
   ],
   "stem": "함수 $y=\\frac{\\sqrt{x}}{10}$ 의 그래프와 함수 $y=\\tan x$ 의 그래프가 만나는 모든 점의 $x$좌표를 작은 수부터 크기순으로 나열할 때, $n$번째 수를 $a_n$이라 하자.\n$\\frac{1}{\\pi^2}\\times\\lim_{n\\to\\infty} a_n^3 \\tan^2\\left(a_{n+1}-a_n\\right)$\n의 값을 구하시오.",
   "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2025-06-geom-q23",
+  "src": {
+   "org": "kice",
+   "year": 2025,
+   "month": 6,
+   "grade": "고3",
+   "no": 23,
+   "subject": "기하"
+  },
+  "rate": null,
+  "area": "math",
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-01]"
+  ],
+  "concepts": [
+   "벡터의 덧셈과 뺄셈",
+   "벡터의 실수배"
+  ],
+  "type": "선택형",
+  "points": 2,
+  "stem": "두 벡터 $\\vec{a}$ 와 $\\vec{b}$ 에 대하여\n$\\vec{a}+3\\left(\\vec{a}-\\vec{b}\\right)=k\\vec{a}-3\\vec{b}$\n이다. 실수 $k$ 의 값은? (단, $\\vec{a}\\neq\\vec{0}$, $\\vec{b}\\neq\\vec{0}$)",
+  "answer": 4,
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2025-06-geom-q24",
+  "src": {
+   "org": "kice",
+   "year": 2025,
+   "month": 6,
+   "grade": "고3",
+   "no": 24,
+   "subject": "기하"
+  },
+  "rate": null,
+  "area": "math",
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-04]",
+   "[12기하01-02]"
+  ],
+  "concepts": [
+   "타원의 방정식",
+   "타원의 접선의 방정식"
+  ],
+  "type": "선택형",
+  "points": 3,
+  "stem": "타원 $\\frac{x^2}{18}+\\frac{y^2}{b^2}=1$ 위의 점 $\\left(3, \\sqrt{5}\\right)$ 에서의 접선의 $y$ 절편은? (단, $b$ 는 양수이다.)",
+  "answer": 2,
+  "choices": [
+   "$\\frac{3}{2}\\sqrt{5}$",
+   "$2\\sqrt{5}$",
+   "$\\frac{5}{2}\\sqrt{5}$",
+   "$3\\sqrt{5}$",
+   "$\\frac{7}{2}\\sqrt{5}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2025-06-geom-q25",
+  "src": {
+   "org": "kice",
+   "year": 2025,
+   "month": 6,
+   "grade": "고3",
+   "no": 25,
+   "subject": "기하"
+  },
+  "rate": null,
+  "area": "math",
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-02]",
+   "[12기하03-01]"
+  ],
+  "concepts": [
+   "위치벡터",
+   "벡터의 크기",
+   "원 위의 점과 점 사이 거리의 최솟값"
+  ],
+  "type": "선택형",
+  "points": 3,
+  "stem": "좌표평면에서 두 벡터 $\\vec{a}=(-3, 3)$, $\\vec{b}=(1, -1)$ 에 대하여 벡터 $\\vec{p}$ 가\n$\\left|\\vec{p}-\\vec{a}\\right|=\\left|\\vec{b}\\right|$\n를 만족시킬 때, $\\left|\\vec{p}-\\vec{b}\\right|$ 의 최솟값은?",
+  "answer": 4,
+  "choices": [
+   "$\\frac{3}{2}\\sqrt{2}$",
+   "$2\\sqrt{2}$",
+   "$\\frac{5}{2}\\sqrt{2}$",
+   "$3\\sqrt{2}$",
+   "$\\frac{7}{2}\\sqrt{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2025-06-geom-q26",
+  "src": {
+   "org": "kice",
+   "year": 2025,
+   "month": 6,
+   "grade": "고3",
+   "no": 26,
+   "subject": "기하"
+  },
+  "rate": null,
+  "area": "math",
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-03]"
+  ],
+  "concepts": [
+   "쌍곡선의 점근선",
+   "쌍곡선의 초점",
+   "초점을 지나는 현의 길이"
+  ],
+  "type": "선택형",
+  "points": 3,
+  "stem": "쌍곡선 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$ 의 한 초점 $\\mathrm{F}(c, 0)$ $(c>0)$ 을 지나고 $y$ 축에 평행한 직선이 쌍곡선과 만나는 두 점을 각각 $\\mathrm{P}$, $\\mathrm{Q}$ 라 하자. 쌍곡선의 한 점근선의 방정식이 $y=x$ 이고 $\\overline{\\mathrm{PQ}}=8$ 일 때, $a^2+b^2+c^2$ 의 값은? (단, $a$ 와 $b$ 는 양수이다.)",
+  "answer": 3,
+  "choices": [
+   "$56$",
+   "$60$",
+   "$64$",
+   "$68$",
+   "$72$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2025-06-geom-q27",
+  "src": {
+   "org": "kice",
+   "year": 2025,
+   "month": 6,
+   "grade": "고3",
+   "no": 27,
+   "subject": "기하"
+  },
+  "rate": null,
+  "area": "math",
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-01]",
+   "[12기하01-02]"
+  ],
+  "concepts": [
+   "포물선의 정의",
+   "타원의 초점",
+   "타원의 꼭짓점"
+  ],
+  "type": "선택형",
+  "points": 3,
+  "stem": "그림과 같이 직사각형 $\\mathrm{ABCD}$ 의 네 변의 중점 $\\mathrm{P}$, $\\mathrm{Q}$, $\\mathrm{R}$, $\\mathrm{S}$ 를 꼭짓점으로 하는 타원의 두 초점을 $\\mathrm{F}$, $\\mathrm{F}'$ 이라 하자. 점 $\\mathrm{F}$ 를 초점, 직선 $\\mathrm{AB}$ 를 준선으로 하는 포물선이 세 점 $\\mathrm{F}'$, $\\mathrm{Q}$, $\\mathrm{S}$ 를 지난다. 직사각형 $\\mathrm{ABCD}$ 의 넓이가 $32\\sqrt{2}$ 일 때, 선분 $\\mathrm{FF}'$ 의 길이는?",
+  "answer": 2,
+  "choices": [
+   "$\\frac{7}{6}\\sqrt{3}$",
+   "$\\frac{4}{3}\\sqrt{3}$",
+   "$\\frac{3}{2}\\sqrt{3}$",
+   "$\\frac{5}{3}\\sqrt{3}$",
+   "$\\frac{11}{6}\\sqrt{3}$"
+  ],
+  "figure": "images/kice-2025-06-geom-q27-fig.png",
+  "figureWidthMm": 55,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2025-06-geom-q28",
+  "src": {
+   "org": "kice",
+   "year": 2025,
+   "month": 6,
+   "grade": "고3",
+   "no": 28,
+   "subject": "기하"
+  },
+  "rate": null,
+  "area": "math",
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-03]",
+   "[12기하03-02]"
+  ],
+  "concepts": [
+   "벡터의 내적",
+   "위치벡터",
+   "원 위의 점 사이 거리의 최솟값"
+  ],
+  "type": "선택형",
+  "points": 4,
+  "stem": "좌표평면에서 두 점 $\\mathrm{A}(1, 0)$, $\\mathrm{B}(1, 1)$ 에 대하여 두 점 $\\mathrm{P}$, $\\mathrm{Q}$ 가\n$\\left|\\overrightarrow{\\mathrm{OP}}\\right|=1$, $\\left|\\overrightarrow{\\mathrm{BQ}}\\right|=3$, $\\overrightarrow{\\mathrm{AP}}\\cdot\\left(\\overrightarrow{\\mathrm{QA}}+\\overrightarrow{\\mathrm{QP}}\\right)=0$\n을 만족시킨다. $\\left|\\overrightarrow{\\mathrm{PQ}}\\right|$ 의 값이 최소가 되도록 하는 두 점 $\\mathrm{P}$, $\\mathrm{Q}$ 에 대하여 $\\overrightarrow{\\mathrm{AP}}\\cdot\\overrightarrow{\\mathrm{BQ}}$ 의 값은? (단, $\\mathrm{O}$ 는 원점이고, $\\left|\\overrightarrow{\\mathrm{AP}}\\right|>0$ 이다.)",
+  "answer": 3,
+  "choices": [
+   "$\\frac{6}{5}$",
+   "$\\frac{9}{5}$",
+   "$\\frac{12}{5}$",
+   "$3$",
+   "$\\frac{18}{5}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2025-06-geom-q29",
+  "src": {
+   "org": "kice",
+   "year": 2025,
+   "month": 6,
+   "grade": "고3",
+   "no": 29,
+   "subject": "기하"
+  },
+  "rate": null,
+  "area": "math",
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-03]",
+   "[12기하01-02]"
+  ],
+  "concepts": [
+   "쌍곡선의 정의",
+   "타원의 정의",
+   "이차곡선의 초점"
+  ],
+  "type": "단답형",
+  "points": 4,
+  "stem": "좌표평면에 곡선 $\\left|y^2-1\\right|=\\frac{x^2}{a^2}$ 과 네 점 $\\mathrm{A}(0, c+1)$, $\\mathrm{B}(0, -c-1)$, $\\mathrm{C}(c, 0)$, $\\mathrm{D}(-c, 0)$ 이 있다. 곡선 위의 점 중 $y$ 좌표의 절댓값이 $1$ 보다 작거나 같은 모든 점 $\\mathrm{P}$ 에 대하여 $\\overline{\\mathrm{PC}}+\\overline{\\mathrm{PD}}=\\sqrt{5}$ 이다. 곡선 위의 점 $\\mathrm{Q}$ 가 제$1$사분면에 있고 $\\overline{\\mathrm{AQ}}=10$ 일 때, 삼각형 $\\mathrm{ABQ}$ 의 둘레의 길이를 구하시오. (단, $a$ 와 $c$ 는 양수이다.)",
+  "answer": 25,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2025-06-geom-q30",
+  "src": {
+   "org": "kice",
+   "year": 2025,
+   "month": 6,
+   "grade": "고3",
+   "no": 30,
+   "subject": "기하"
+  },
+  "rate": null,
+  "area": "math",
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-02]",
+   "[12기하01-03]",
+   "[12기하03-01]"
+  ],
+  "concepts": [
+   "쌍곡선의 정의",
+   "선분의 내분점의 위치벡터",
+   "원 위의 점과 점 사이 거리의 최댓값"
+  ],
+  "type": "단답형",
+  "points": 4,
+  "stem": "두 초점이 $\\mathrm{F}(5, 0)$, $\\mathrm{F}'(-5, 0)$ 이고, 주축의 길이가 $6$ 인 쌍곡선이 있다. 쌍곡선 위의 $\\overline{\\mathrm{PF}}<\\overline{\\mathrm{PF}'}$ 인 점 $\\mathrm{P}$ 에 대하여 점 $\\mathrm{Q}$ 가\n$\\left(\\left|\\overrightarrow{\\mathrm{FP}}\\right|+1\\right)\\overrightarrow{\\mathrm{F}'\\mathrm{Q}}=5\\overrightarrow{\\mathrm{QP}}$\n를 만족시킨다. 점 $\\mathrm{A}(-9, -3)$ 에 대하여 $\\left|\\overrightarrow{\\mathrm{AQ}}\\right|$ 의 최댓값을 구하시오.",
+  "answer": 10,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2025-06-stat-q23",
+  "src": {
+   "org": "kice",
+   "year": 2025,
+   "month": 6,
+   "grade": "고3",
+   "no": 23,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "area": "math",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "concepts": [
+   "같은 것이 있는 순열"
+  ],
+  "stem": "네 개의 숫자 $1, 1, 2, 3$을 모두 일렬로 나열하는 경우의 수는?",
+  "choices": [
+   "8",
+   "10",
+   "12",
+   "14",
+   "16"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2025-06-stat-q24",
+  "src": {
+   "org": "kice",
+   "year": 2025,
+   "month": 6,
+   "grade": "고3",
+   "no": 24,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "area": "math",
+  "standards": [
+   "[12확통02-02]",
+   "[12확통02-03]"
+  ],
+  "concepts": [
+   "배반사건",
+   "확률의 덧셈정리",
+   "여사건의 확률"
+  ],
+  "stem": "두 사건 $A, B$는 서로 배반사건이고\n$\\mathrm{P}(A^{C})=\\frac{5}{6},\\, \\mathrm{P}(A\\cup B)=\\frac{3}{4}$\n일 때, $\\mathrm{P}(B^{C})$의 값은?",
+  "choices": [
+   "$\\frac{3}{8}$",
+   "$\\frac{5}{12}$",
+   "$\\frac{11}{24}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{13}{24}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2025-06-stat-q25",
+  "src": {
+   "org": "kice",
+   "year": 2025,
+   "month": 6,
+   "grade": "고3",
+   "no": 25,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "area": "math",
+  "standards": [
+   "[12확통01-03]"
+  ],
+  "concepts": [
+   "이항정리",
+   "전개식의 계수"
+  ],
+  "stem": "다항식 $(x^{2}-2)^{5}$의 전개식에서 $x^{6}$의 계수는?",
+  "choices": [
+   "$-50$",
+   "$-20$",
+   "$10$",
+   "$40$",
+   "$70$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2025-06-stat-q26",
+  "src": {
+   "org": "kice",
+   "year": 2025,
+   "month": 6,
+   "grade": "고3",
+   "no": 26,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "area": "math",
+  "standards": [
+   "[12확통02-02]",
+   "[12확통01-01]",
+   "[12확통02-01]"
+  ],
+  "concepts": [
+   "중복순열",
+   "확률의 덧셈정리",
+   "수학적 확률"
+  ],
+  "stem": "문자 $a, b, c, d$ 중에서 중복을 허락하여 $4$개를 택해 일렬로 나열하여 만들 수 있는 모든 문자열 중에서 임의로 하나를 선택할 때, 문자 $a$가 한 개만 포함되거나 문자 $b$가 한 개만 포함된 문자열이 선택될 확률은?",
+  "choices": [
+   "$\\frac{5}{8}$",
+   "$\\frac{41}{64}$",
+   "$\\frac{21}{32}$",
+   "$\\frac{43}{64}$",
+   "$\\frac{11}{16}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2025-06-stat-q28",
+  "src": {
+   "org": "kice",
+   "year": 2025,
+   "month": 6,
+   "grade": "고3",
+   "no": 28,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "area": "math",
+  "standards": [
+   "[12확통02-04]",
+   "[12확통02-06]"
+  ],
+  "concepts": [
+   "조건부확률",
+   "확률의 곱셈정리",
+   "경우 나누기"
+  ],
+  "stem": "탁자 위에 놓인 $4$개의 동전에 대하여 다음 시행을 한다.\n\n$4$개의 동전 중 임의로 한 개의 동전을 택하여 한 번 뒤집는다.\n\n처음에 $3$개의 동전은 앞면이 보이도록, $1$개의 동전은 뒷면이 보이도록 놓여 있다. 위의 시행을 $5$번 반복한 후 $4$개의 동전이 모두 같은 면이 보이도록 놓여 있을 때, 모두 앞면이 보이도록 놓여 있을 확률은?",
+  "choices": [
+   "$\\frac{17}{32}$",
+   "$\\frac{35}{64}$",
+   "$\\frac{9}{16}$",
+   "$\\frac{37}{64}$",
+   "$\\frac{19}{32}$"
+  ],
+  "figure": "images/kice-2025-06-stat-q28-fig.png",
+  "figureWidthMm": 74,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2025-06-stat-q29",
+  "src": {
+   "org": "kice",
+   "year": 2025,
+   "month": 6,
+   "grade": "고3",
+   "no": 29,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 6,
+  "area": "math",
+  "standards": [
+   "[12확통02-01]",
+   "[10공수1-03-03]"
+  ],
+  "concepts": [
+   "수학적 확률",
+   "조합"
+  ],
+  "stem": "$40$개의 공이 들어 있는 주머니가 있다. 각각의 공은 흰 공 또는 검은 공 중 하나이다.\n이 주머니에서 임의로 $2$개의 공을 동시에 꺼낼 때, 흰 공 $2$개를 꺼낼 확률을 $p$, 흰 공 $1$개와 검은 공 $1$개를 꺼낼 확률을 $q$, 검은 공 $2$개를 꺼낼 확률을 $r$이라 하자. $p=q$일 때, $60r$의 값을 구하시오. (단, $p>0$)",
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2025-06-stat-q30",
+  "src": {
+   "org": "kice",
+   "year": 2025,
+   "month": 6,
+   "grade": "고3",
+   "no": 30,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 108,
+  "area": "math",
+  "standards": [
+   "[12확통01-02]"
+  ],
+  "concepts": [
+   "중복조합",
+   "함수의 개수",
+   "경우 나누기"
+  ],
+  "stem": "집합 $X=\\{-2, -1, 0, 1, 2\\}$에 대하여 다음 조건을 만족시키는 함수 $f:X\\to X$의 개수를 구하시오.\n\n(가) $X$의 모든 원소 $x$에 대하여 $x+f(x)\\in X$이다.\n(나) $x=-2, -1, 0, 1$일 때 $f(x)\\ge f(x+1)$이다.",
+  "outOfCurriculum": false
  }
 ]
