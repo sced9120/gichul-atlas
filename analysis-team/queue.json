@@ -722,10 +722,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/240903_미적분-1.pdf",
-   "status": "doing",
+   "status": "done",
    "pdf": "inbox/240903_미적분.pdf",
-   "owner": "cloud",
-   "claimed_at": "2026-12-06T13:44+09:00"
+   "finished_at": "2026-12-06T13:57+09:00"
   },
   {
    "id": "kice-2025-09-geom",
@@ -742,10 +741,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/240903_기하-1.pdf",
-   "status": "doing",
+   "status": "done",
    "pdf": "inbox/240903_기하.pdf",
-   "owner": "cloud",
-   "claimed_at": "2026-12-06T13:44+09:00"
+   "finished_at": "2026-12-06T13:57+09:00"
   },
   {
    "id": "kice-2025-09-stat",
@@ -762,10 +760,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/240903_확률과통계-1.pdf",
-   "status": "doing",
+   "status": "done",
    "pdf": "inbox/240903_확률과통계.pdf",
-   "owner": "cloud",
-   "claimed_at": "2026-12-06T13:44+09:00"
+   "finished_at": "2026-12-06T13:57+09:00"
   },
   {
    "id": "edu-2024-10-g3-common",
@@ -782,10 +779,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/241003_미적분-1.pdf",
-   "status": "doing",
+   "status": "done",
    "pdf": "inbox/241003_미적분.pdf",
-   "owner": "cloud",
-   "claimed_at": "2026-12-06T13:44+09:00"
+   "finished_at": "2026-12-06T13:57+09:00"
   },
   {
    "id": "edu-2024-10-g3-calc",
@@ -802,10 +798,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/241003_미적분-1.pdf",
-   "status": "doing",
+   "status": "done",
    "pdf": "inbox/241003_미적분.pdf",
-   "owner": "cloud",
-   "claimed_at": "2026-12-06T13:44+09:00"
+   "finished_at": "2026-12-06T13:57+09:00"
   },
   {
    "id": "edu-2024-10-g3-geom",
@@ -822,10 +817,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/241003_기하-1.pdf",
-   "status": "doing",
+   "status": "done",
    "pdf": "inbox/241003_기하.pdf",
-   "owner": "cloud",
-   "claimed_at": "2026-12-06T13:44+09:00"
+   "finished_at": "2026-12-06T13:57+09:00"
   },
   {
    "id": "edu-2024-10-g3-stat",
@@ -842,10 +836,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/241003_확률과통계-1.pdf",
-   "status": "doing",
+   "status": "done",
    "pdf": "inbox/241003_확률과통계.pdf",
-   "owner": "cloud",
-   "claimed_at": "2026-12-06T13:44+09:00"
+   "finished_at": "2026-12-06T13:57+09:00"
   },
   {
    "id": "kice-2025-11-common",
