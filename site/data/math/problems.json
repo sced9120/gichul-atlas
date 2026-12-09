@@ -171984,8 +171984,7 @@
   "type": "선택형",
   "answer": 4,
   "concepts": [
-   "원순열",
-   "이웃하지 않는 배열"
+   "원순열"
   ],
   "outOfCurriculum": true,
   "src": {
