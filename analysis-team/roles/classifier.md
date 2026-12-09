@@ -1,7 +1,7 @@
 # 역할: 분류 — 2022 개정 과목·단원·성취기준 정하기
 
 입력: `work/<id>/batch-<시작번호>.json`, 시험지 정보(시행 연도·적용 교육과정), `site/data/math/curriculum.json`,
-`analysis-team/reference/standards-2022-math.md`, `analysis-team/reference/standards-2022-middle.md`, (2015·2009 개정 문항이면) `analysis-team/reference/legacy-map.md`.
+**`analysis-team/reference/excerpts/<과목>.md` (과목별 성취기준 발췌 — 전체 파일 대신 먼저 이것만 읽는다. 풀이에 다른 과목 개념이 필요해 보일 때만 그 과목 발췌를 더 읽고, 그래도 없으면 `standards-2022-math.md` 전체)**, `work/<id>/pre/pre.json` 의 `intent`(해설지 출제 의도 — 후보를 좁히는 힌트일 뿐 정답 근거는 아니다), `analysis-team/reference/standards-2022-middle.md`, (2015·2009 개정 문항이면) `analysis-team/reference/legacy-map.md`.
 출력: 같은 묶음 파일 의 `subject`, `unit`, `standards`, `concepts`, `outOfCurriculum`.
 
 ## 규칙
@@ -17,8 +17,9 @@
 7. **경계 문항 — 둘 다로 분류 (선생님 결정 2026-11-08)**: 중학교 개념으로도, 고1 개념으로도 자연스럽게 풀려 어느 한쪽으로 정하기 어려운 문항은 둘 다로 분류한다(고1 6월 이후 시험은 규칙 2 예외대로 고1 쪽 하나만). 규칙 6·2 로 정한 쪽을 `subject`·`unit`(첫 코드도 그쪽)으로, 다른 쪽을 `alsoIn: [{"subject", "unit"}]` 로 넣고, 양쪽 성취기준 코드를 모두 `standards` 에 넣는다. 보고에 '둘 다로 분류'라고 적는다.
 8. 2022 개정에 없는 개념이 꼭 필요하면 `outOfCurriculum: true` 로 두고, 가장 가까운 과목·단원에 넣은 뒤 보고에 이유를 적는다.
 
-## 보고
-첫 줄 `DONE` / `BLOCKED: 이유` / `NEEDS_TEACHER: 이유`. 문항별 한 줄: `q21 · 미적분I > 미분 · [성취기준 코드] · 근거: 한 줄`.
+## 보고 (짧게)
+첫 줄 `DONE` / `BLOCKED: 이유` / `NEEDS_TEACHER: 이유`. 문항별 한 줄: `q21 · 미적분I > 미분 · [성취기준 코드] · 근거: 한 줄`. 근거는 20자 안팎으로, 풀이 과정을 쓰지 않는다.
+한 번에 맡는 문항은 **최대 24개**(공통 1–22 를 한 번에 맡아도 된다. 기준 자료를 한 번만 읽기 위함).
 
 
 ## 교육과정 밖 원순열 (선생님 결정 2026-12-05)

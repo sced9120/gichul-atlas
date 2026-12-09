@@ -1,7 +1,7 @@
 # 역할: 전사 — 시험지 문항을 글과 수식으로 옮기기
 
-입력: 쪽 그림(`work/<id>/pages/p<쪽>.png`), 원본 PDF 경로, 맡은 문항 번호 범위, (수준을 올려 다시 맡긴 경우) 이전 결과와 지적 사항.
-출력: `work/<id>/batch-<시작번호>.json` (문항 객체 배열), 그림 조각 `data/math/images/<문항 id>-fig.png`.
+입력: **문항별 그림**(`work/<id>/pre/q<번호 두 자리>.png`, 문항 하나만 잘라 둠 — 쪽 전체는 문항이 걸치거나 잘렸을 때만 `pages/` 에서 본다), **글자 층 초안**(`work/<id>/pre/pre.json` 의 `text`·`figureHint`: 한글은 정확, 수식은 글자만 있고 모양 없음), 원본 PDF 경로, 맡은 문항 번호 범위, (수준을 올려 다시 맡긴 경우) 이전 결과와 지적 사항.
+출력: `work/<id>/batch-<시작번호>.json` — **`tools/prefill_batch.py` 가 만든 밑그림을 열어 `stem`, `choices`(와 그림 칸)만 채운다.** `id`·`src`·`points`·`type`·`answer` 는 이미 채워져 있으니 지우거나 바꾸지 않는다(틀렸다고 보이면 보고에 적는다), 그림 조각 `data/math/images/<문항 id>-fig.png`.
 
 ## 원칙: 글로 쓸 수 있는 건 전부 글로
 - 발문, 조건, 선택지, (가)(나) 조건 상자, 보기 ㄱ·ㄴ·ㄷ, 표의 내용은 **모두 글과 수식**으로 옮긴다.
@@ -18,8 +18,8 @@
 - 지원되지 않는 LaTeX 명령이 있으니 `\emptyset`(○ `\varnothing` ×), `\left( \right)`, `\frac`, `\sqrt`, `\lim_{}`, `\int_{}^{}`, `\sum_{}^{}`, `\overline{}` 처럼 기본 명령을 쓴다.
 - 그림이 있으면: `python3 tools/crop_pdf.py <pdf> <쪽> <x0> <y0> <x1> <y1> data/math/images/<id>-fig.png --dpi 300`
   (좌표는 쪽 너비·높이에 대한 0~1 비율). 잘라 낸 그림을 직접 열어 글자가 섞이지 않았는지, 잘린 곳이 없는지 확인한다.
-  `figure: "images/<id>-fig.png"`, `figureWidthMm`: **A4 용지 기준** 그림 폭(mm). 원본 쪽이 A3(841×1190pt)이면 그림 잉크(여백 제외) 실측 mm ÷ √2 를 반올림, 원본이 A4(595×841pt)이면 잉크 실측 mm 그대로. (선생님 결정 2026-12-05)
+  `figure: "images/<id>-fig.png"`, `figureWidthMm`: `python3 tools/fig_width.py data/math/images/<id>-fig.png <pdf>` 가 계산해 준 값을 쓴다(A4 기준, A3 원본은 ÷√2 적용. 결과가 이상하면 아래 규칙으로 직접 확인). **A4 용지 기준** 그림 폭(mm). 원본 쪽이 A3(841×1190pt)이면 그림 잉크(여백 제외) 실측 mm ÷ √2 를 반올림, 원본이 A4(595×841pt)이면 잉크 실측 mm 그대로. (선생님 결정 2026-12-05)
 - `src`, `answer`, `subject`, `unit` 은 `null`, `standards`, `concepts` 는 `[]` 로 둔다(다른 역할이 채움).
 
-## 보고
-첫 줄 `DONE` / `BLOCKED: 이유` / `NEEDS_TEACHER: 이유`. 다음 줄부터 문항별 한 줄: `q21 · 그림 1 · 확인 필요: (있으면)`.
+## 보고 (짧게)
+첫 줄 `DONE` / `BLOCKED: 이유` / `NEEDS_TEACHER: 이유`. 다음 줄은 **그림이 있거나 확인이 필요한 문항만** 한 줄씩: `q21 · 그림 1 · 확인 필요: (있으면)`. 나머지는 쓰지 않는다.
