@@ -91,3 +91,6 @@
 - 2026-12-06T21:00+09:00 · kice-2025-11-geom 23–30 · 추가 8 · 확인 필요 0 (q28 분류 FIX 후 PASS) · cloud
 - 2026-12-06T21:00+09:00 · kice-2025-11-stat 23–30 · 추가 8 · 확인 필요 0 (참고: q29 표 표시 방식) · cloud
 - 2026-12-06T21:00+09:00 · 실행 요약(이어서) · 시험지 5개(batch 7) · 추가 68 · 확인 필요 0
+- 2026-12-10T03:55+09:00 · edu-2025-03-g3-common 1–22 · 추가 22 · 확인 필요 0 (분류 q14 미분 확인, 정답표 단답형 16–22는 직접 풀이로만 대조) · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-low · cloud
+- 2026-12-10T03:55+09:00 · edu-2025-03-g3-calc 23–30 · 추가 8 · 확인 필요 0 (q29 발문 끝 식 q/p·√3 원본 대조 PASS) · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
+- 2026-12-10T03:55+09:00 · edu-2025-03-g3-geom 23–30 · 추가 8 · 확인 필요 0 (q29·q30 전사 확인 필요 → PASS) · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud

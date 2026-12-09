@@ -1,0 +1,7 @@
+# edu-2025-03-g3-calc
+
+## 오르빗 보고 (전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium)
+q23–q30 전부 PASS 8. 정답표 대조·직접 풀이 일치.
+
+### 반영
+- 8문항 problems.src.json 에 추가. 확인 필요 0. 시험지 완료.
