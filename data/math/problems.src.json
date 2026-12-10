@@ -45298,7 +45298,7 @@
    "등비수열의 극한",
    "수열의 극한의 성질"
   ],
-  "stem": "$\\displaystyle\\lim_{n\\to\\infty}\\frac{4\\times3^{n+1}}{2^n+3^n}$ 의 값은?",
+  "stem": "$\\lim_{n\\to\\infty}\\frac{4\\times3^{n+1}}{2^n+3^n}$ 의 값은?",
   "choices": [
    "12",
    "13",
@@ -45370,7 +45370,7 @@
    "급수의 수렴과 일반항의 극한",
    "급수의 합(부분분수)"
   ],
-  "stem": "양수 $a$ 에 대하여 급수 $\\displaystyle\\sum_{n=1}^{\\infty}\\left(\\frac{a-3n}{n}+\\frac{an+6}{n+a}\\right)$ 이 실수 $S$ 에 수렴할 때, $a+S$ 의 값은?",
+  "stem": "양수 $a$ 에 대하여 급수 $\\sum_{n=1}^{\\infty}\\left(\\frac{a-3n}{n}+\\frac{an+6}{n+a}\\right)$ 이 실수 $S$ 에 수렴할 때, $a+S$ 의 값은?",
   "choices": [
    "7",
    "$\\frac{15}{2}$",
@@ -45516,7 +45516,7 @@
    "등비급수의 합",
    "삼각함수의 주기성"
   ],
-  "stem": "두 정수 $\\alpha$, $\\beta$ ($\\alpha>\\beta$) 에 대하여 다음 조건을 만족시키는 수열 $\\{a_n\\}$ 이 있다.\n모든 자연수 $n$ 에 대하여 $a_n=\\alpha\\times\\sin\\frac{n}{2}\\pi+\\beta\\times\\cos\\frac{n}{2}\\pi$ 이고, $a_1\\times a_2\\times a_3\\times a_4=4$ 이다.\n수열 $\\{a_n\\}$ 과 $b_1>0$ 인 등비수열 $\\{b_n\\}$ 에 대하여\n$\\displaystyle\\sum_{n=1}^{\\infty}\\left(a_{4n-2}b_n\\right)=\\sum_{n=1}^{\\infty}\\left(a_{4n-3}b_{2n}\\right)=6$\n일 때, $b_1\\times b_3=\\frac{q}{p}$ 이다. $p+q$ 의 값을 구하시오.\n(단, $p$ 와 $q$ 는 서로소인 자연수이다.)",
+  "stem": "두 정수 $\\alpha$, $\\beta$ ($\\alpha>\\beta$) 에 대하여 다음 조건을 만족시키는 수열 $\\{a_n\\}$ 이 있다.\n모든 자연수 $n$ 에 대하여 $a_n=\\alpha\\times\\sin\\frac{n}{2}\\pi+\\beta\\times\\cos\\frac{n}{2}\\pi$ 이고, $a_1\\times a_2\\times a_3\\times a_4=4$ 이다.\n수열 $\\{a_n\\}$ 과 $b_1>0$ 인 등비수열 $\\{b_n\\}$ 에 대하여\n$\\sum_{n=1}^{\\infty}\\left(a_{4n-2}b_n\\right)=\\sum_{n=1}^{\\infty}\\left(a_{4n-3}b_{2n}\\right)=6$\n일 때, $b_1\\times b_3=\\frac{q}{p}$ 이다. $p+q$ 의 값을 구하시오.\n(단, $p$ 와 $q$ 는 서로소인 자연수이다.)",
   "choices": [],
   "outOfCurriculum": false
  },
