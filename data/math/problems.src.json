@@ -45827,5 +45827,277 @@
   "figure": "images/kice-2026-06-geom-q30-fig.png",
   "figureWidthMm": 34,
   "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-06-stat-q23",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 6,
+   "grade": "고3",
+   "no": 23,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "같은 것이 있는 순열"
+  ],
+  "stem": "6개의 문자 $a, a, a, a, b, c$를 모두 일렬로 나열하는 경우의 수는?",
+  "choices": [
+   "$18$",
+   "$24$",
+   "$30$",
+   "$36$",
+   "$42$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-06-stat-q24",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 6,
+   "grade": "고3",
+   "no": 24,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-02]",
+   "[12확통02-03]",
+   "[12확통02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "배반사건",
+   "확률의 덧셈정리",
+   "여사건의 확률"
+  ],
+  "stem": "두 사건 $A$와 $B$는 서로 배반사건이고\n$\\mathrm{P}(A \\cup B)=1, \\mathrm{P}(A^{C})=2\\mathrm{P}(A)$\n일 때, $\\mathrm{P}(B)$의 값은?",
+  "choices": [
+   "$\\frac{1}{6}$",
+   "$\\frac{1}{3}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{2}{3}$",
+   "$\\frac{5}{6}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-06-stat-q25",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 6,
+   "grade": "고3",
+   "no": 25,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "이항정리",
+   "전개식의 계수"
+  ],
+  "stem": "다항식 $(2x-1)^{5}(x+1)$의 전개식에서 $x^{3}$의 계수는?",
+  "choices": [
+   "$30$",
+   "$35$",
+   "$40$",
+   "$45$",
+   "$50$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-06-stat-q26",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 6,
+   "grade": "고3",
+   "no": 26,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-03]",
+   "[12확통02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "여사건의 확률",
+   "수학적 확률",
+   "순열"
+  ],
+  "stem": "숫자 $1, 2, 3, 4, 5, 6, 7$이 하나씩 적혀 있는 7장의 카드가 있다. 이 7장의 카드를 모두 한 번씩 사용하여 일렬로 임의로 나열할 때, 양 끝에 놓인 카드에 적힌 두 수의 곱이 짝수가 되도록 카드가 놓일 확률은?",
+  "choices": [
+   "$\\frac{3}{7}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{4}{7}$",
+   "$\\frac{9}{14}$",
+   "$\\frac{5}{7}$"
+  ],
+  "figure": "images/kice-2026-06-stat-q26-fig.png",
+  "figureWidthMm": 57,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-06-stat-q27",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 6,
+   "grade": "고3",
+   "no": 27,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "원순열",
+   "조합"
+  ],
+  "stem": "5명이 둘러앉을 수 있는 원 모양의 탁자와 남학생 5명, 여학생 3명이 있다. 이 8명의 학생 중에서 4명 이상의 남학생을 포함하여 5명의 학생을 선택하고 이 5명의 학생 모두를 일정한 간격으로 탁자에 둘러앉게 하는 경우의 수는? (단, 회전하여 일치하는 것은 같은 것으로 본다.)",
+  "choices": [
+   "$384$",
+   "$408$",
+   "$432$",
+   "$456$",
+   "$480$"
+  ],
+  "outOfCurriculum": true
+ },
+ {
+  "id": "kice-2026-06-stat-q28",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 6,
+   "grade": "고3",
+   "no": 28,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-04]",
+   "[12확통02-05]",
+   "[12확통02-06]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "조건부확률",
+   "독립시행의 확률"
+  ],
+  "stem": "공 15개와 비어 있는 세 상자 A, B, C가 있다. 한 개의 주사위를 사용하여 다음 규칙에 따라 세 상자 A, B, C에 공을 넣는 시행을 한다.\n\n주사위를 한 번 던져\n나온 눈의 수가 3의 배수이면\n세 상자 A, B, C에 넣는 공의 개수가 각각 $1, 2, 0$이고,\n나온 눈의 수가 3의 배수가 아니면\n세 상자 A, B, C에 넣는 공의 개수가 각각 $1, 1, 1$이다.\n\n이 시행을 5번 반복한 후 상자 B에 들어 있는 공의 개수가 홀수일 때, 상자 A에 들어 있는 공의 개수와 상자 C에 들어 있는 공의 개수의 합이 8 이상일 확률은?",
+  "choices": [
+   "$\\frac{44}{61}$",
+   "$\\frac{47}{61}$",
+   "$\\frac{50}{61}$",
+   "$\\frac{53}{61}$",
+   "$\\frac{56}{61}$"
+  ],
+  "figure": "images/kice-2026-06-stat-q28-fig.png",
+  "figureWidthMm": 75,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-06-stat-q29",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 6,
+   "grade": "고3",
+   "no": 29,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-02]",
+   "[12확통02-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 44,
+  "concepts": [
+   "확률의 덧셈정리",
+   "수학적 확률"
+  ],
+  "stem": "한 개의 주사위를 세 번 던져서 나오는 눈의 수를 차례로 $a, b, c$라 할 때, $a+b=8$ 또는 $b \\geq c$일 확률은 $\\frac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-06-stat-q30",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 6,
+   "grade": "고3",
+   "no": 30,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 115,
+  "concepts": [
+   "중복조합",
+   "함수의 개수",
+   "경우 나누기"
+  ],
+  "stem": "집합 $X=\\{1, 2, 3, 4, 5\\}$에 대하여 다음 조건을 만족시키는 함수 $f: X \\to X$의 개수를 구하시오.\n\n(가) $x=1, 2, 3, 4$일 때 $f(x+1)+3 \\geq f(x)+x$이다.\n(나) $f(2)$의 값은 홀수이다.",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]

@@ -103,3 +103,5 @@
 - 2026-12-11T04:35+09:00 · kice-2026-06-common 1–22 · 추가 22 · 확인 필요 0 (q11 전사 sonnet-low→sonnet-medium: `$$` 미지원) · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-low · cloud
 - 2026-12-11T04:35+09:00 · kice-2026-06-calc 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
 - 2026-12-11T04:45+09:00 · kice-2026-06-geom 23–30 · 추가 8 · 확인 필요 0 (q29 그림 누락 → 전사 sonnet-high, 오르빗 2회차 PASS) · 수준: 전사 sonnet-medium→sonnet-high, 분류 opus-medium, 오르빗 opus-medium · cloud
+- 2026-12-11T04:55+09:00 · kice-2026-06-stat 23–30 · 추가 8 · 확인 필요 0 (q30 분류 opus-medium→opus-high, q24 전사 sonnet-medium→sonnet-high, 각 2회차 PASS) · 수준: 전사 sonnet-medium/high, 분류 opus-medium/high, 오르빗 opus-medium · cloud
+- 2026-12-11T04:55+09:00 · 실행 요약 · 시험지 6개 · 추가 62 · 확인 필요 0 (큐 6개 모두 반영; 반영 직후 calc \displaystyle 빌드 실패를 곧바로 복구) · 걸린 시간 약 65분 · cloud
