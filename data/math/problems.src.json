@@ -45551,5 +45551,281 @@
   "stem": "최고차항의 계수가 $1$ 인 삼차함수 $f(x)$ 에 대하여 함수\n$g(x)=\\left|f\\left(\\frac{2}{1+e^{-x}}\\right)\\right|$\n가 실수 전체의 집합에서 미분가능하고 다음 조건을 만족시킨다.\n(가) 함수 $g(x)$ 는 $x=0$ 에서 극소이고, $g(0)>0$ 이다.\n(나) $g'(\\ln 3)<0$, $\\left|g'(-\\ln 3)\\right|=\\frac{3}{8}g(-\\ln 3)$\n$g(0)$ 의 최솟값을 $\\frac{q}{p}$ 라 할 때, $p+q$ 의 값을 구하시오.\n(단, $p$ 와 $q$ 는 서로소인 자연수이다.)",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-06-geom-q23",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 6,
+   "grade": "고3",
+   "no": 23,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-02]",
+   "[12기하03-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "성분으로 나타낸 벡터",
+   "벡터의 덧셈"
+  ],
+  "stem": "두 벡터 $\\vec{a}=(2, 6)$, $\\vec{b}=(k, -6)$에 대하여 $\\vec{a}+\\vec{b}$의 모든 성분의 합이 4일 때, $k$의 값은?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-06-geom-q24",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 6,
+   "grade": "고3",
+   "no": 24,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-04]",
+   "[12기하01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "포물선의 접선의 방정식"
+  ],
+  "stem": "포물선 $y^2=12x$ 위의 점 $(3, 6)$에서의 접선이 점 $(1, a)$를 지날 때, $a$의 값은?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-06-geom-q25",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 6,
+   "grade": "고3",
+   "no": 25,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-04]",
+   "[12기하03-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "법선벡터",
+   "벡터를 이용한 직선의 방정식"
+  ],
+  "stem": "좌표평면 위의 두 점 $\\mathrm{A}(4, 0)$, $\\mathrm{B}(2, -4)$에 대하여 점 $\\mathrm{A}$를 지나고 법선벡터가 $\\overrightarrow{\\mathrm{AB}}$인 직선의 $y$절편은?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-06-geom-q26",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 6,
+   "grade": "고3",
+   "no": 26,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-04]",
+   "[12기하01-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "쌍곡선의 점근선",
+   "쌍곡선의 접선의 방정식",
+   "두 직선의 수직 조건"
+  ],
+  "stem": "쌍곡선 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$의 한 점근선의 방정식이 $y=\\dfrac{1}{2}x$이다. 쌍곡선이 직선 $y=1$과 만나는 두 점을 각각 $\\mathrm{P}$, $\\mathrm{Q}$라 하자. 쌍곡선 위의 점 $\\mathrm{P}$에서의 접선과 쌍곡선 위의 점 $\\mathrm{Q}$에서의 접선이 서로 수직일 때, $a^2+b^2$의 값은? (단, $a$, $b$는 양수이다.)",
+  "choices": [
+   "15",
+   "$\\dfrac{35}{2}$",
+   "20",
+   "$\\dfrac{45}{2}$",
+   "25"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-06-geom-q27",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 6,
+   "grade": "고3",
+   "no": 27,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-03]",
+   "[12기하03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "벡터의 크기",
+   "벡터의 내적",
+   "내적을 이용한 삼각형의 넓이"
+  ],
+  "stem": "삼각형 $\\mathrm{OAB}$에 대하여 $\\overrightarrow{\\mathrm{OA}}=\\vec{a}$, $\\overrightarrow{\\mathrm{OB}}=\\vec{b}$라 하자.\n\n$|\\vec{a}+\\vec{b}|=6$, $|2\\vec{a}-\\vec{b}|=9$, $(\\vec{a}+\\vec{b})\\cdot(\\vec{a}-\\vec{b})=0$\n\n일 때, 삼각형 $\\mathrm{OAB}$의 넓이는?",
+  "choices": [
+   "$4\\sqrt{2}$",
+   "$5\\sqrt{2}$",
+   "$6\\sqrt{2}$",
+   "$7\\sqrt{2}$",
+   "$8\\sqrt{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-06-geom-q28",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 6,
+   "grade": "고3",
+   "no": 28,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "타원의 정의",
+   "타원의 초점",
+   "도형의 성질"
+  ],
+  "stem": "그림과 같이 두 점 $\\mathrm{F}(c, 0)$, $\\mathrm{F}'(-c, 0)$ $(c>0)$을 초점으로 하는 타원 $C_1 : \\dfrac{x^2}{a^2}+y^2=1$과 두 점 $\\mathrm{G}(0, d)$, $\\mathrm{G}'(0, -d)$ $(d>1)$을 초점으로 하고 타원 $C_1$의 두 꼭짓점을 지나는 타원 $C_2$가 있다. 직선 $\\mathrm{FG}$가 타원 $C_1$과 제1사분면에서 만나는 점을 $\\mathrm{P}$라 하고, 직선 $\\mathrm{F'P}$가 타원 $C_2$와 제1사분면에서 만나는 점을 $\\mathrm{Q}$라 하자. $\\overline{\\mathrm{GP}}=\\overline{\\mathrm{PF}}$이고 $\\overline{\\mathrm{GP}}+\\overline{\\mathrm{PF'}}=2\\sqrt{2}$일 때, $\\overline{\\mathrm{QG}}+\\overline{\\mathrm{QG'}}$의 값은? (단, $a$는 양수이다.)",
+  "choices": [
+   "$\\sqrt{19}$",
+   "$2\\sqrt{5}$",
+   "$\\sqrt{21}$",
+   "$\\sqrt{22}$",
+   "$\\sqrt{23}$"
+  ],
+  "figure": "images/kice-2026-06-geom-q28-fig.png",
+  "figureWidthMm": 51,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-06-geom-q29",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 6,
+   "grade": "고3",
+   "no": 29,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 20,
+  "concepts": [
+   "쌍곡선의 정의",
+   "쌍곡선의 주축",
+   "도형의 성질"
+  ],
+  "stem": "그림과 같이 두 점 $\\mathrm{F}(c, 0)$, $\\mathrm{F}'(-c, 0)$ $(c>0)$을 초점으로 하는 쌍곡선이 있다. 이 쌍곡선 위의 점 중 제1사분면에 있는 점 $\\mathrm{P}$에 대하여 선분 $\\mathrm{F'P}$가 $y$축과 만나는 점을 $\\mathrm{Q}$라 하고, 원점 $\\mathrm{O}$를 지나고 선분 $\\mathrm{F'P}$와 평행한 직선이 이 쌍곡선과 만나는 점 중 제1사분면에 있는 점을 $\\mathrm{R}$이라 하자. $\\overline{\\mathrm{F'Q}}=\\overline{\\mathrm{QP}}$, $\\overline{\\mathrm{OQ}}=2$이고 삼각형 $\\mathrm{PQR}$의 넓이가 3일 때, 이 쌍곡선의 주축의 길이는 $p+q\\sqrt{13}$이다. $p^2+q^2$의 값을 구하시오. (단, $p$와 $q$는 유리수이다.)",
+  "choices": [],
+  "outOfCurriculum": false,
+  "figure": "images/kice-2026-06-geom-q29-fig.png",
+  "figureWidthMm": 74
+ },
+ {
+  "id": "kice-2026-06-geom-q30",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 6,
+   "grade": "고3",
+   "no": 30,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-03]",
+   "[12기하03-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 36,
+  "concepts": [
+   "벡터의 내적",
+   "벡터의 연산",
+   "내적의 최솟값"
+  ],
+  "stem": "좌표평면에 $\\overline{\\mathrm{AB}}=6$, $\\overline{\\mathrm{AD}}=8$인 직사각형 $\\mathrm{ABCD}$와 $2\\overrightarrow{\\mathrm{BE}}=3\\overrightarrow{\\mathrm{BC}}-\\overrightarrow{\\mathrm{BA}}$를 만족시키는 점 $\\mathrm{E}$가 있다. 선분 $\\mathrm{BC}$ 위를 움직이는 점 $\\mathrm{P}$에 대하여 점 $\\mathrm{Q}$가\n\n$\\overrightarrow{\\mathrm{PQ}}\\cdot(\\overrightarrow{\\mathrm{PQ}}-\\overrightarrow{\\mathrm{AB}})=0$\n\n을 만족시킬 때, $\\overrightarrow{\\mathrm{AE}}\\cdot\\overrightarrow{\\mathrm{AQ}}$의 최솟값을 구하시오.",
+  "choices": [],
+  "figure": "images/kice-2026-06-geom-q30-fig.png",
+  "figureWidthMm": 34,
+  "outOfCurriculum": false
  }
 ]
