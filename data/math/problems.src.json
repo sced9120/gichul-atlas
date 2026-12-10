@@ -44299,5 +44299,271 @@
   "figure": "images/edu-2025-05-g3-geom-q30-fig.png",
   "figureWidthMm": 61,
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-05-g3-stat-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 5,
+   "grade": "고3",
+   "no": 23,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-02]",
+   "[12확통02-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "확률의 덧셈정리",
+   "배반사건"
+  ],
+  "stem": "두 사건 $A$, $B$는 서로 배반사건이고 $\\mathrm{P}(A)=\\frac{1}{4}$, $\\mathrm{P}(B)=\\frac{1}{6}$ 일 때, $\\mathrm{P}(A\\cup B)$의 값은?",
+  "choices": [
+   "$\\frac{1}{4}$",
+   "$\\frac{7}{24}$",
+   "$\\frac{1}{3}$",
+   "$\\frac{3}{8}$",
+   "$\\frac{5}{12}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-05-g3-stat-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 5,
+   "grade": "고3",
+   "no": 24,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "이항정리",
+   "전개식의 계수"
+  ],
+  "stem": "다항식 $\\left(x+\\frac{1}{2}\\right)^{8}$ 의 전개식에서 $x^{5}$의 계수는?",
+  "choices": [
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-05-g3-stat-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 5,
+   "grade": "고3",
+   "no": 25,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-03]",
+   "[12확통02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "여사건의 확률",
+   "수학적 확률"
+  ],
+  "stem": "세 주사위 A, B, C를 동시에 던져서 나오는 눈의 수를 각각 $a$, $b$, $c$라 할 때, $a\\times b\\times c$의 값이 3의 배수일 확률은?",
+  "choices": [
+   "$\\frac{17}{27}$",
+   "$\\frac{2}{3}$",
+   "$\\frac{19}{27}$",
+   "$\\frac{20}{27}$",
+   "$\\frac{7}{9}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-05-g3-stat-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 5,
+   "grade": "고3",
+   "no": 26,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "중복조합",
+   "공 나누어 넣기"
+  ],
+  "stem": "흰 공 5개와 검은 공 10개를 네 주머니 A, B, C, D에 다음 규칙에 따라 남김없이 나누어 넣는 경우의 수는? (단, 같은 색 공끼리는 서로 구별하지 않고, 검은 공을 넣지 않는 주머니가 있을 수 있다.)\n(가) 각 주머니에 흰 공을 1개 이상씩 넣는다.\n(나) 세 주머니 A, B, C에 넣는 흰 공의 개수의 합은 주머니 D에 넣는 검은 공의 개수와 같다.",
+  "choices": [
+   "120",
+   "135",
+   "150",
+   "165",
+   "180"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-05-g3-stat-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 5,
+   "grade": "고3",
+   "no": 27,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "같은 것이 있는 순열",
+   "소인수분해"
+  ],
+  "stem": "숫자 1, 2, 3, 4가 하나씩 적혀 있는 카드가 각각 5장씩 있다. 이 20장의 카드 중에서 5장을 택해 왼쪽에서 오른쪽으로 일렬로 나열할 때, 다음 조건을 만족시키는 경우의 수는? (단, 같은 숫자가 적힌 카드끼리는 서로 구별하지 않는다.)\n(가) 나열한 5장의 카드에 적힌 수의 곱은 96이다.\n(나) 오른쪽 끝에 놓인 카드에 적힌 수는 짝수이다.",
+  "choices": [
+   "48",
+   "50",
+   "52",
+   "54",
+   "56"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-05-g3-stat-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 5,
+   "grade": "고3",
+   "no": 28,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-02]",
+   "[12확통01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "중복조합",
+   "함수의 개수",
+   "조건을 만족시키는 함수"
+  ],
+  "stem": "집합 $X=\\{1, 2, 3, 4, 5, 6\\}$에 대하여 다음 조건을 만족시키는 함수 $f:X\\to X$의 개수는?\n(가) $2f(1)+2f(2)+f(6)=f(3)+16$\n(나) $f(3)\\le f(4)\\le f(5)\\le f(6)$",
+  "choices": [
+   "288",
+   "300",
+   "312",
+   "324",
+   "336"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-05-g3-stat-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 5,
+   "grade": "고3",
+   "no": 29,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 720,
+  "concepts": [
+   "원순열",
+   "이웃하는 경우의 수"
+  ],
+  "stem": "학생 A를 포함한 4명의 2학년 학생과 학생 B를 포함한 4명의 3학년 학생이 있다. 이 8명의 학생이 일정한 간격을 두고 원 모양의 탁자에 다음 조건을 만족시키도록 모두 둘러앉는 경우의 수를 구하시오. (단, 회전하여 일치하는 것은 같은 것으로 본다.)\n(가) 각 학생은 자신과 이웃한 두 학생 중 적어도 한 명과 같은 학년이다.\n(나) A와 B는 이웃하지 않는다.",
+  "choices": [],
+  "outOfCurriculum": true
+ },
+ {
+  "id": "edu-2025-05-g3-stat-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 5,
+   "grade": "고3",
+   "no": 30,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 376,
+  "concepts": [
+   "같은 것이 있는 순열",
+   "홀짝 조건"
+  ],
+  "stem": "1부터 6까지의 자연수가 하나씩 적혀 있는 6개의 전구가 있다. 이 6개의 전구는 모두 꺼져 있고, 각 전구는 전원 버튼을 누를 때마다 켜짐과 꺼짐이 전환된다. 이 6개의 전구와 한 개의 주사위를 사용하여 다음 시행을 한다.\n주사위를 한 번 던져 나온 눈의 수가 $n$일 때, $n$ 이하의 숫자가 적힌 모든 전구의 전원 버튼을 한 번씩 누른다.\n이 시행을 5번 반복할 때, 나오는 눈의 수를 차례로 $a$, $b$, $c$, $d$, $e$라 하자. 5번째 시행 후 전구가 모두 켜져 있도록 하는 모든 순서쌍 $(a, b, c, d, e)$의 개수를 구하시오.",
+  "choices": [],
+  "figure": "images/edu-2025-05-g3-stat-q30-fig.png",
+  "figureWidthMm": 56,
+  "outOfCurriculum": false
  }
 ]
