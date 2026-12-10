@@ -98,3 +98,4 @@
 - 2026-12-10T04:01+09:00 · edu-2025-05-g3-common 1–22 · 추가 22 · 확인 필요 0 (큐·출처 정정: 원본이 2025학년도 5월이라 id·month 4→5) · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-low · cloud
 - 2026-12-10T04:01+09:00 · edu-2025-05-g3-calc 23–30 · 추가 8 · 확인 필요 0 (출처 정정 4→5) · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
 - 2026-12-10T13:01+09:00 · 실행 요약 · 시험지 6개 · 추가 76 · 확인 필요 0 (출처 정정: 250403 묶음 4건은 원본이 2025학년도 5월 → id edu-2025-05-g3-*, geom/stat 은 todo 로 남음) · cloud
+- 2026-12-11T04:20+09:00 · edu-2025-05-g3-geom 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud

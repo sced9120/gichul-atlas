@@ -44022,5 +44022,282 @@
   "stem": "수열 $\\{a_n\\}$ 은 모든 항이 양수인 등비수열이고, 수열 $\\{b_n\\}$ 을 모든 자연수 $n$ 에 대하여\n$b_n=\\begin{cases}(-1)^n & (a_n<1) \\\\ a_n & (a_n \\ge 1)\\end{cases}$\n이라 할 때, 수열 $\\{b_n\\}$ 이 다음 조건을 만족시킨다.\n(가) 급수 $\\sum_{n=1}^{\\infty}(3b_{3n-2}-7b_{3n-1}+2b_{3n})$ 이 수렴한다.\n(나) $b_5^{\\,2}=b_4b_6-\\frac{9}{4}$\n$90a_3$ 의 값을 구하시오.",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-05-g3-geom-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 5,
+   "grade": "고3",
+   "no": 23,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-01]",
+   "[12기하03-02]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "벡터의 덧셈과 실수배",
+   "벡터의 크기"
+  ],
+  "stem": "그림과 같이 한 변의 길이가 $3$인 정사각형 $\\mathrm{ABCD}$에서 $\\left| \\overrightarrow{\\mathrm{AC}}+\\frac{1}{3}\\overrightarrow{\\mathrm{CD}} \\right|$의 값은?",
+  "choices": [
+   "$\\sqrt{13}$",
+   "$\\sqrt{14}$",
+   "$\\sqrt{15}$",
+   "$4$",
+   "$\\sqrt{17}$"
+  ],
+  "figure": "images/edu-2025-05-g3-geom-q23-fig.png",
+  "figureWidthMm": 41,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-05-g3-geom-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 5,
+   "grade": "고3",
+   "no": 24,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "타원의 방정식",
+   "장축과 단축의 길이"
+  ],
+  "stem": "타원 $\\frac{x^2}{a^2}+\\frac{y^2}{4}=1$의 장축의 길이가 단축의 길이의 $2$배가 되도록 하는 모든 양수 $a$의 값의 합은?",
+  "choices": [
+   "$3$",
+   "$4$",
+   "$5$",
+   "$6$",
+   "$7$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-05-g3-geom-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 5,
+   "grade": "고3",
+   "no": 25,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-04]",
+   "[12기하01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "포물선의 접선의 방정식",
+   "포물선의 준선"
+  ],
+  "stem": "양수 $p$에 대하여 포물선 $y^2=4px$ 위의 점 $\\left(\\frac{1}{p}, 2\\right)$에서의 접선이 포물선의 준선과 만나는 점의 $y$좌표가 $-\\frac{5}{4}$일 때, $p$의 값은?",
+  "choices": [
+   "$1$",
+   "$\\frac{3}{2}$",
+   "$2$",
+   "$\\frac{5}{2}$",
+   "$3$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-05-g3-geom-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 5,
+   "grade": "고3",
+   "no": 26,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "쌍곡선의 초점",
+   "쌍곡선의 점근선"
+  ],
+  "stem": "두 초점이 $\\mathrm{F}(c, 0)$, $\\mathrm{F}'(-c, 0)$ $(c>0)$인 쌍곡선 $\\frac{x^2}{4}-\\frac{y^2}{5}=1$에 대하여 점 $\\mathrm{F}$를 지나고 $x$축에 수직인 직선이 쌍곡선의 두 점근선과 만나는 점을 각각 $\\mathrm{P}$, $\\mathrm{Q}$라 할 때, 삼각형 $\\mathrm{F'PQ}$의 넓이는?",
+  "choices": [
+   "$5\\sqrt{5}$",
+   "$6\\sqrt{5}$",
+   "$7\\sqrt{5}$",
+   "$8\\sqrt{5}$",
+   "$9\\sqrt{5}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-05-g3-geom-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 5,
+   "grade": "고3",
+   "no": 27,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "포물선의 정의",
+   "포물선의 초점과 준선"
+  ],
+  "stem": "포물선 $C_1$의 초점 $\\mathrm{F}$에 대하여 점 $\\mathrm{F}$를 꼭짓점으로 하는 포물선 $C_2$가 있다. 두 포물선 $C_1$, $C_2$는 준선이 서로 일치하고 서로 다른 두 점 $\\mathrm{A}$, $\\mathrm{B}$에서 만난다. $\\overline{\\mathrm{AF}}=6$일 때, 삼각형 $\\mathrm{AFB}$의 넓이는?",
+  "choices": [
+   "$5\\sqrt{2}$",
+   "$6\\sqrt{2}$",
+   "$7\\sqrt{2}$",
+   "$8\\sqrt{2}$",
+   "$9\\sqrt{2}$"
+  ],
+  "figure": "images/edu-2025-05-g3-geom-q27-fig.png",
+  "figureWidthMm": 36,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-05-g3-geom-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 5,
+   "grade": "고3",
+   "no": 28,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-02]",
+   "[12기하01-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "타원의 정의",
+   "타원의 접선의 방정식",
+   "넓이의 최대"
+  ],
+  "stem": "그림과 같이 두 초점이 $\\mathrm{F}(1, 0)$, $\\mathrm{F}'(-1, 0)$이고 단축의 길이가 $2\\sqrt{5}$인 타원과 $y$축 위의 점 $\\mathrm{A}$가 있다. 점 $\\mathrm{A}$를 $x$축에 대하여 대칭이동한 점을 $\\mathrm{B}$라 하자. 제1사분면에서 이 타원 위를 움직이는 점 $\\mathrm{P}$에 대하여 네 선분 $\\mathrm{AB}$, $\\mathrm{BF}$, $\\mathrm{FP}$, $\\mathrm{PA}$로 둘러싸인 도형의 넓이가 최대가 되도록 하는 점 $\\mathrm{P}$를 $\\mathrm{P_0}(a, b)$라 하자. $\\overline{\\mathrm{BF}}+\\overline{\\mathrm{FP_0}}+\\overline{\\mathrm{P_0A}}=2\\sqrt{6}$일 때, $a\\times b$의 값은? (단, 점 $\\mathrm{A}$의 $y$좌표는 양수이고, $\\overline{\\mathrm{AB}}<2\\sqrt{5}$이다.)",
+  "choices": [
+   "$\\frac{11\\sqrt{2}}{8}$",
+   "$\\frac{3\\sqrt{2}}{2}$",
+   "$\\frac{13\\sqrt{2}}{8}$",
+   "$\\frac{7\\sqrt{2}}{4}$",
+   "$\\frac{15\\sqrt{2}}{8}$"
+  ],
+  "figure": "images/edu-2025-05-g3-geom-q28-fig.png",
+  "figureWidthMm": 57,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-05-g3-geom-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 5,
+   "grade": "고3",
+   "no": 29,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 20,
+  "concepts": [
+   "쌍곡선의 정의",
+   "원주각과 지름",
+   "피타고라스 정리"
+  ],
+  "stem": "그림과 같이 두 점 $\\mathrm{F}(c, 0)$, $\\mathrm{F}'(-c, 0)$ $(c>0)$을 초점으로 하는 쌍곡선이 있다. 이 쌍곡선 위의 제1사분면에 있는 점 $\\mathrm{P}$와 이 쌍곡선 위의 제4사분면에 있는 점 $\\mathrm{Q}$에 대하여 직선 $\\mathrm{PQ}$가 점 $\\mathrm{F}$를 지나고 $\\overline{\\mathrm{OF}}=\\overline{\\mathrm{OP}}$이다. 세 점 $\\mathrm{P}$, $\\mathrm{F}'$, $\\mathrm{Q}$를 지나는 원의 넓이가 $25\\pi$이고 $\\overline{\\mathrm{F'Q}}:\\overline{\\mathrm{FQ}}=5:3$일 때, $c^2\\times\\overline{\\mathrm{PF}}$의 값을 구하시오. (단, $\\mathrm{O}$는 원점이다.)",
+  "choices": [],
+  "figure": "images/edu-2025-05-g3-geom-q29-fig.png",
+  "figureWidthMm": 56,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-05-g3-geom-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 5,
+   "grade": "고3",
+   "no": 30,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-01]",
+   "[12기하03-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 243,
+  "concepts": [
+   "벡터의 덧셈과 크기",
+   "위치벡터와 내분점",
+   "자취와 최대·최소"
+  ],
+  "stem": "그림과 같이 $\\overline{\\mathrm{AD}}=8\\sqrt{3}$인 직사각형 $\\mathrm{ABCD}$가 있다. 두 점 $\\mathrm{E}$, $\\mathrm{F}$가 점 $\\mathrm{E}$는 선분 $\\mathrm{AD}$ 위를, 점 $\\mathrm{F}$는 선분 $\\mathrm{BC}$ 위를 $\\angle \\mathrm{CFE}=60^\\circ$를 만족시키며 움직인다. 선분 $\\mathrm{EF}$를 $1:2$로 내분하는 점을 $\\mathrm{G}$라 할 때, 점 $\\mathrm{G}$가 다음 조건을 만족시킨다.\n\n$\\left| \\overrightarrow{\\mathrm{GA}}+\\overrightarrow{\\mathrm{GC}} \\right|$의 최댓값을 $M$, 최솟값을 $m$이라 할 때, $M:m=\\sqrt{13}:1$이다.\n\n$\\left| \\overrightarrow{\\mathrm{GA}}+\\overrightarrow{\\mathrm{GC}} \\right|$의 값이 최대일 때의 점 $\\mathrm{G}$를 $\\mathrm{G_1}$, 최소일 때의 점 $\\mathrm{G}$를 $\\mathrm{G_2}$라 하자. 삼각형 $\\mathrm{BG_1G_2}$의 넓이를 $S$라 할 때, $S^2$의 값을 구하시오. (단, $\\overline{\\mathrm{AB}}\\le 18$)",
+  "choices": [],
+  "figure": "images/edu-2025-05-g3-geom-q30-fig.png",
+  "figureWidthMm": 61,
+  "outOfCurriculum": false
  }
 ]
