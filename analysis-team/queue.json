@@ -1206,8 +1206,10 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/250703_기하-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/250703_기하.pdf"
+   "status": "done",
+   "pdf": "inbox/250703_기하.pdf",
+   "finished_at": "2026-12-12",
+   "next_no": 31
   },
   {
    "id": "edu-2025-07-g3-stat",
