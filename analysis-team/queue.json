@@ -2022,12 +2022,14 @@
    "grade": "고1",
    "curriculum": "2015",
    "answer_key": "inbox/220301-1.pdf",
-   "status": "todo",
+   "status": "done",
    "pdf": "inbox/220301.pdf",
    "range": [
     1,
     30
-   ]
+   ],
+   "finished_at": "2026-12-13T03:57+09:00",
+   "next_no": 31
   },
   {
    "id": "edu-2022-03-g2",
