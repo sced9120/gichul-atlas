@@ -113,3 +113,4 @@
 - 2026-12-12T04:40+09:00 · kice-2026-09-calc 23-30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
 - 2026-12-12T04:50+09:00 · 실행 요약 · 시험지 6개 · 추가 76 · 확인 필요 0 (prefill q23 정답 6 오류 3건 수동 정정; 전사 LaTeX \displaystyle 등 기계 제거) · cloud
 - 2026-12-12T04:40+09:00 · edu-2025-10-g3-common 1-22 · 추가 22 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-low · cloud
+- 2026-12-12T04:40+09:00 · kice-2026-09-geom 23-29 · 추가 7 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
