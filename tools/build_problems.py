@@ -47,7 +47,13 @@ NEG_SYMBOLS = [
 ]
 
 
+# 크기 지정 명령(\displaystyle·\textstyle)은 한글 수식에 대응하는 것이 없고 변환 라이브러리가 모르는 명령이라 지운다.
+# 지워도 수식 내용은 같다 (2026-12-11 빌드 실패 재발 방지).
+STYLE_ONLY = re.compile(r"\\(?:displaystyle|textstyle)(?![a-zA-Z])\s*")
+
+
 def latex_to_script(tex: str) -> str:
+    tex = STYLE_ONLY.sub("", tex)
     marks = []
     for pat, name, ch in NEG_SYMBOLS:
         tex = pat.sub(lambda m, n=name: r"\mathrm{%s}" % n, tex)
