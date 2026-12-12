@@ -77,6 +77,8 @@
    - `PASS` 문항을 `data/math/problems.src.json` 에 추가(같은 id 가 있으면 바꿔 넣기).
    - `NEEDS_TEACHER` 문항은 `review/needs_teacher.json` 에 이유와 함께 추가. 그 문항의 그림 조각은 남겨 둔다.
    - `npm run build && npm test` (실패하면 그 묶음 반영을 되돌리고 그 문항들을 needs_teacher 로).
+   - **커밋 직전에 한 번 더:** 여러 묶음(예: 공통과 미적분)을 한 커밋에 담을 때는 마지막 묶음까지 반영한 뒤 `npm run build && npm test` 를 다시 돌리고, 통과했을 때만 커밋한다. 마지막 빌드 뒤에 `problems.src.json` 을 고쳤으면 다시 돌린다.
+   - 새 그림이 있으면 `git status` 로 원본(`data/math/images/<문항 id>-fig.png`)이 커밋에 들어가는지 확인한다. `site/data/math/images/` 의 복사본만 있으면 Actions 빌드가 그림을 못 찾아 실패한다.
    - 큐 갱신: `next_no` 를 다음 번호로. 시험지 끝까지 했으면 `status: done`, `finished_at`.
    - 오르빗 보고 전문을 `log/<id>.md` 끝에 붙인다.
    - **시험지 하나가 끝날 때마다 커밋·push** 한다(4절 방식). 실행이 중간에 끊겨도 끝난 시험지는 남는다.
