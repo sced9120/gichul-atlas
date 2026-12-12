@@ -1384,8 +1384,10 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/251003_확률과통계-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/251003_확률과통계.pdf"
+   "status": "done",
+   "pdf": "inbox/251003_확률과통계.pdf",
+   "finished_at": "2026-12-12",
+   "next_no": 31
   },
   {
    "id": "kice-2026-11-common",
