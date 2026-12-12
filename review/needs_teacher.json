@@ -1,1 +1,37 @@
-[]
+[
+ {
+  "id": "kice-2026-09-geom-q30",
+  "reason": "오르빗 NEEDS_TEACHER: 벡터로 나타낸 원 자취(|3XP+XR|=|PR|)가 2022 교육과정 밖인지 판단 필요(legacy-map '벡터를 이용한 원의 방정식(평면)' 선생님 판단 항목). 오르빗 의견: 원의 뜻만으로 풀려 outOfCurriculum false·[12기하03-03,03-02,03-01] 이 맞아 보임. 전사·정답(69)·그림 없음 모두 확인됨.",
+  "draft": {
+   "id": "kice-2026-09-geom-q30",
+   "area": "math",
+   "src": {
+    "org": "kice",
+    "year": 2026,
+    "month": 9,
+    "grade": "고3",
+    "no": 30,
+    "subject": "기하"
+   },
+   "subject": "기하",
+   "unit": "벡터",
+   "standards": [
+    "[12기하03-03]",
+    "[12기하03-02]",
+    "[12기하03-01]"
+   ],
+   "points": 4,
+   "rate": null,
+   "type": "단답형",
+   "answer": 69,
+   "concepts": [
+    "벡터의 내적",
+    "위치벡터와 내분점",
+    "벡터의 크기와 자취"
+   ],
+   "stem": "좌표평면에 $\\overline{\\mathrm{AB}}=\\overline{\\mathrm{AC}}=8\\sqrt{5}$, $\\overline{\\mathrm{BC}}=16$인 삼각형 $\\mathrm{ABC}$가 있다. 선분 $\\mathrm{AB}$ 위의 점 $\\mathrm{P}$, 선분 $\\mathrm{BC}$ 위의 점 $\\mathrm{Q}$, 선분 $\\mathrm{CA}$ 위의 점 $\\mathrm{R}$이 다음 조건을 만족시킨다.\n(가) $\\left(\\overrightarrow{\\mathrm{PB}}+\\overrightarrow{\\mathrm{PQ}}\\right)\\cdot\\overrightarrow{\\mathrm{BC}}=\\left(\\overrightarrow{\\mathrm{RC}}+\\overrightarrow{\\mathrm{RQ}}\\right)\\cdot\\overrightarrow{\\mathrm{BC}}=0$\n(나) $\\overrightarrow{\\mathrm{QP}}\\cdot\\overrightarrow{\\mathrm{QR}}=\\left|\\overrightarrow{\\mathrm{QP}}\\right|^2$\n$\\left|3\\overrightarrow{\\mathrm{XP}}+\\overrightarrow{\\mathrm{XR}}\\right|=\\left|\\overrightarrow{\\mathrm{PR}}\\right|$을 만족시키는 점 $\\mathrm{X}$에 대하여 $\\left|\\overrightarrow{\\mathrm{BX}}\\right|$의 최댓값과 최솟값을 각각 $M$, $m$이라 할 때, $M\\times m$의 값을 구하시오. (단, $\\left|\\overrightarrow{\\mathrm{PQ}}\\right|>0$)",
+   "choices": [],
+   "outOfCurriculum": false
+  }
+ }
+]

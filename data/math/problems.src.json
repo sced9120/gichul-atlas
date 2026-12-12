@@ -48597,5 +48597,948 @@
   "stem": "실수 전체의 집합에서 미분가능한 함수 $f(x)$ 와 실수 전체의 집합에서 연속인 함수 $g(x)$ 는 모든 실수 $x$ 에 대하여\n$f(x)=\\ln\\left(\\frac{g(x)}{1+xf'(x)}\\right)$\n를 만족시킨다. $f(1)=4\\ln 2$ 이고\n$\\int_1^2 g(x)dx=34$, $\\int_1^2 xg(x)dx=53$\n일 때, $\\int_1^2 xe^{f(x)}dx$ 의 값을 구하시오.",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q1",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 1
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-03]",
+   "[12대수01-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "거듭제곱근",
+   "지수법칙"
+  ],
+  "stem": "$\\sqrt[3]{3}\\times 9^{\\frac{1}{3}}$ 의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q2",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 2
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-01]",
+   "[12미적Ⅰ-02-04]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "미분계수의 정의",
+   "다항함수의 미분"
+  ],
+  "stem": "함수 $f(x)=x^3+2x+1$ 에 대하여 $\\lim_{h\\to 0}\\frac{f(1+h)-f(1)}{h}$ 의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q3",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 3
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "등비수열의 일반항"
+  ],
+  "stem": "첫째항이 $8$이고 공비가 $0$이 아닌 등비수열 $\\{a_n\\}$ 이\n$a_1a_3=2a_2a_4$\n를 만족시킬 때, $a_5$의 값은?",
+  "choices": [
+   "$\\frac{1}{4}$",
+   "$\\frac{1}{2}$",
+   "$1$",
+   "$2$",
+   "$4$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q4",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 4
+  },
+  "subject": "미적분I",
+  "unit": "함수의 극한과 연속",
+  "standards": [
+   "[12미적Ⅰ-01-03]",
+   "[12미적Ⅰ-01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "함수의 연속",
+   "좌극한과 우극한"
+  ],
+  "stem": "함수\n$f(x)=\\begin{cases} x^2+a & (x<3) \\\\ x+2a & (x\\ge 3) \\end{cases}$\n이 실수 전체의 집합에서 연속일 때, 상수 $a$의 값은?",
+  "choices": [
+   "$6$",
+   "$7$",
+   "$8$",
+   "$9$",
+   "$10$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q5",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 5
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "곱의 미분법"
+  ],
+  "stem": "함수 $f(x)=(x^2-x)(2x^2-5)$ 에 대하여 $f'(2)$의 값은?",
+  "choices": [
+   "$25$",
+   "$26$",
+   "$27$",
+   "$28$",
+   "$29$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q6",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 6
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "삼각함수의 성질",
+   "삼각함수 사이의 관계"
+  ],
+  "stem": "$\\pi<\\theta<\\frac{3}{2}\\pi$ 인 $\\theta$에 대하여 $\\tan(\\pi-\\theta)=-2$ 일 때,\n$\\cos\\theta-\\sin\\theta$의 값은?",
+  "choices": [
+   "$-\\frac{\\sqrt{5}}{5}$",
+   "$-\\frac{\\sqrt{5}}{10}$",
+   "$0$",
+   "$\\frac{\\sqrt{5}}{10}$",
+   "$\\frac{\\sqrt{5}}{5}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q7",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 7
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-05]",
+   "[12미적Ⅰ-02-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "접선의 방정식"
+  ],
+  "stem": "곡선 $y=x^3-6x+7$ 위의 점 $(1, 2)$에서의 접선의 $y$절편은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q8",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 8
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "로그의 성질",
+   "밑의 변환"
+  ],
+  "stem": "두 실수 $a$, $b$가\n$3a+b=\\log_3 45$, $a+b=\\log_9 5$\n를 만족시킬 때, $a-b$의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q9",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 9
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-10]",
+   "[12미적Ⅰ-02-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "속도와 위치",
+   "도함수"
+  ],
+  "stem": "수직선 위를 움직이는 두 점 P, Q의 시각 $t$ $(t\\ge 0)$에서의 위치가 각각\n$x_1=-t^3+7t^2-10t$, $x_2=t^2+2t$\n이다. 두 점 P, Q의 속도가 같아지는 순간 두 점 P, Q 사이의 거리는?",
+  "choices": [
+   "$6$",
+   "$7$",
+   "$8$",
+   "$9$",
+   "$10$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q10",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 10
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "사인함수의 그래프",
+   "주기와 최솟값"
+  ],
+  "stem": "두 양수 $a$, $b$에 대하여 닫힌구간 $[0, 2a]$에서 정의된 함수\n$f(x)=3\\sin\\frac{\\pi x}{a}+b$\n의 그래프가 $x$축과 오직 한 점 $(2, 0)$에서 만날 때, $a+b$의 값은?",
+  "choices": [
+   "$\\frac{25}{6}$",
+   "$\\frac{13}{3}$",
+   "$\\frac{9}{2}$",
+   "$\\frac{14}{3}$",
+   "$\\frac{29}{6}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q11",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 11
+  },
+  "subject": "미적분I",
+  "unit": "적분",
+  "standards": [
+   "[12미적Ⅰ-03-04]",
+   "[12미적Ⅰ-02-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "정적분으로 정의된 함수",
+   "곱의 미분법"
+  ],
+  "stem": "이차함수 $f(x)$가 모든 실수 $x$에 대하여\n$(x+3)f(x)=\\int_{-3}^{x}(4f(t)-2t^2)dt$\n를 만족시킨다. $f(2)$의 값은?",
+  "choices": [
+   "$24$",
+   "$25$",
+   "$26$",
+   "$27$",
+   "$28$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q12",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 12
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-04]",
+   "[12대수03-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "합의 기호 ∑",
+   "등차수열의 합",
+   "인수분해"
+  ],
+  "stem": "모든 항이 정수이고 다음 조건을 만족시키는 모든 수열 $\\{a_n\\}$에 대하여 $\\sum_{n=1}^{30} a_n$의 최댓값과 최솟값을 각각 $M$, $m$이라 할 때, $M-m$의 값은?\n모든 자연수 $n$에 대하여 $3a_n^{\\,2}+2na_n-8n^2=0$이다.",
+  "choices": [
+   "540",
+   "550",
+   "560",
+   "570",
+   "580"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q13",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 13
+  },
+  "subject": "미적분I",
+  "unit": "적분",
+  "standards": [
+   "[12미적Ⅰ-03-05]",
+   "[12미적Ⅰ-03-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "곡선과 직선 사이의 넓이",
+   "삼차함수의 그래프"
+  ],
+  "stem": "상수 $a$ ($a>1$)에 대하여 최고차항의 계수가 1인 삼차함수 $f(x)$가\n$f(0)=f(a)=f(a+1)=0$\n을 만족시킨다. 곡선 $y=f(x)$와 직선 $y=2x$가 세 점 O, P, Q ($\\overline{\\mathrm{OP}}<\\overline{\\mathrm{OQ}}$)에서 만난다. 두 점 R$(a, 0)$, S$(a+1, 0)$에 대하여 곡선 $y=f(x)$와 두 선분 OP, OR로 둘러싸인 부분의 넓이를 $A$, 곡선 $y=f(x)$와 선분 RS로 둘러싸인 부분의 넓이를 $B$라 하자. $\\overline{\\mathrm{OQ}}=5\\sqrt{5}$일 때, $A-B$의 값은? (단, O는 원점이다.)",
+  "choices": [
+   "$\\dfrac{61}{12}$",
+   "$\\dfrac{31}{6}$",
+   "$\\dfrac{21}{4}$",
+   "$\\dfrac{16}{3}$",
+   "$\\dfrac{65}{12}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q14",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 14
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "사인법칙",
+   "코사인법칙",
+   "외접원의 반지름"
+  ],
+  "stem": "그림과 같이 $\\overline{\\mathrm{BC}}=6$인 삼각형 ABC에서 선분 AC를 $4:3$으로 내분하는 점을 D라 하자. 선분 BD 위의 점 E가\n$\\angle \\mathrm{DAE}=\\angle \\mathrm{DBC}$, $\\sin(\\angle \\mathrm{DAE}):\\sin(\\angle \\mathrm{EDA})=1:3$\n을 만족시킨다. $\\overline{\\mathrm{AE}}=\\sqrt{5}$일 때, 삼각형 BCD의 외접원의 넓이는?",
+  "choices": [
+   "$\\dfrac{180}{11}\\pi$",
+   "$\\dfrac{195}{11}\\pi$",
+   "$\\dfrac{210}{11}\\pi$",
+   "$\\dfrac{225}{11}\\pi$",
+   "$\\dfrac{240}{11}\\pi$"
+  ],
+  "figure": "images/edu-2025-10-g3-common-q14-fig.png",
+  "figureWidthMm": 55,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q15",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 15
+  },
+  "subject": "미적분I",
+  "unit": "적분",
+  "standards": [
+   "[12미적Ⅰ-03-04]",
+   "[12미적Ⅰ-03-03]",
+   "[12미적Ⅰ-02-08]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "정적분으로 정의된 함수",
+   "절댓값 함수의 적분",
+   "그래프의 개형"
+  ],
+  "stem": "최고차항의 계수가 양수인 이차함수 $f(x)$에 대하여 함수 $g(x)$를\n$g(x)=\\int_0^x |f(t)|\\,dt+\\left|\\int_0^x f(t)\\,dt\\right|$\n라 하자. 함수 $g(x)$가 다음 조건을 만족시킨다.\n(가) $g(x)=0$을 만족시키는 모든 실수 $x$의 값의 범위는 $-7\\le x\\le 0$이다.\n(나) 양수 $p$에 대하여 $g(x)=81$을 만족시키는 모든 실수 $x$의 값의 범위는 $4p\\le x\\le 7p$이다.\n$f(-10)$의 값은?",
+  "choices": [
+   "3",
+   "6",
+   "9",
+   "12",
+   "15"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q16",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 16
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-08]",
+   "[12대수01-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 6,
+  "concepts": [
+   "로그방정식",
+   "진수 조건"
+  ],
+  "stem": "방정식\n$\\log_4 (x+2)+\\log_4 2=\\log_2 (x-2)$\n를 만족시키는 실수 $x$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q17",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 17
+  },
+  "subject": "미적분I",
+  "unit": "적분",
+  "standards": [
+   "[12미적Ⅰ-03-02]",
+   "[12미적Ⅰ-03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 14,
+  "concepts": [
+   "부정적분",
+   "적분상수 결정"
+  ],
+  "stem": "다항함수 $f(x)$에 대하여 $f'(x)=6x^2-2x$이고 $f(1)=3$일 때, $f(2)$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q18",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 18
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 120,
+  "concepts": [
+   "합의 기호 ∑의 성질"
+  ],
+  "stem": "두 수열 $\\{a_n\\}$, $\\{b_n\\}$에 대하여\n$\\sum_{n=1}^{7} (a_n-2)(b_n-2)=60$, $\\sum_{n=1}^{7} (a_n+b_n)=44$\n일 때, $\\sum_{n=1}^{7} a_n b_n$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q19",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 19
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-07]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 11,
+  "concepts": [
+   "극대와 극소",
+   "도함수의 부호"
+  ],
+  "stem": "두 상수 $a$, $b$에 대하여 함수 $f(x)$를\n$f(x)=x^3-6x^2+ax+b$\n라 하자. 함수 $f(x)$는 $x=3$에서 극값을 갖고, 함수 $f(x)$의 극댓값과 극솟값의 합이 8이다. $a+b$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q20",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 20
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-07]",
+   "[12대수01-08]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 3,
+  "concepts": [
+   "지수함수의 그래프",
+   "교점의 개수",
+   "최솟값"
+  ],
+  "stem": "상수 $a$에 대하여 실수 전체의 집합에서 최솟값을 갖는 함수\n$f(x)=\\begin{cases} 2^{x+2}+7 & (x<-2) \\\\ -\\left(\\dfrac{1}{2}\\right)^{x-a}+10 & (x\\ge -2) \\end{cases}$\n가 있다. 실수 $t$에 대하여 함수 $y=f(x)$의 그래프와 직선 $x+2^a y-t=0$이 만나는 점의 개수를 $g(t)$라 하자. $g(t)=2$를 만족시키는 $t$의 최솟값이 함수 $f(x)$의 최솟값과 같도록 하는 모든 $2^a$의 값의 곱을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q21",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 21
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-01]",
+   "[12미적Ⅰ-01-02]",
+   "[12미적Ⅰ-02-07]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 81,
+  "concepts": [
+   "미분계수의 정의",
+   "함수의 극한",
+   "사차함수의 최솟값"
+  ],
+  "stem": "최고차항의 계수가 1인 사차함수 $f(x)$가 다음 조건을 만족시킨다.\n$\\lim_{x \\to k} \\dfrac{2x^2 f(x)-(f(k))^2}{x-k}=\\lim_{x \\to k} \\dfrac{(f(x))^2-(f(k))^2}{x-k}$\n을 만족시키는 실수 $k$는 $t$, $-t$ ($t>1$)뿐이다.\n함수 $f(x)$의 최솟값이 17일 때, $f(4)$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-common-q22",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 22
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-06]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 63,
+  "concepts": [
+   "수열의 귀납적 정의",
+   "절댓값과 경우 나누기"
+  ],
+  "stem": "실수 $k$에 대하여 다음 조건을 만족시키는 수열 $\\{a_n\\}$이 있다.\n$a_1=3$이고, 모든 자연수 $n$에 대하여\n$a_{n+1}=\\begin{cases} |a_n+n| & (a_n<0) \\\\ a_n-10+k & (a_n\\ge 0) \\end{cases}$\n이다.\n$a_4\\times a_5=0$이 되도록 하는 $k$의 최댓값을 $M$, 최솟값을 $m$이라 할 때, $M+m=\\dfrac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-09-geom-q23",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 9,
+   "grade": "고3",
+   "no": 23,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "포물선의 방정식",
+   "포물선의 초점"
+  ],
+  "stem": "포물선 $y^2=8x$의 초점의 좌표가 $(p, 0)$일 때, $p$의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-09-geom-q24",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 9,
+   "grade": "고3",
+   "no": 24,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "직선의 방향벡터",
+   "두 직선의 평행"
+  ],
+  "stem": "좌표평면에서 두 직선\n$\\frac{x-1}{2}=y-4$, $\\frac{x+2}{8}=\\frac{y+5}{a}$\n가 서로 평행할 때, 상수 $a$의 값은? (단, $a\\neq 0$)",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-09-geom-q25",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 9,
+   "grade": "고3",
+   "no": 25,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "공간도형과 공간좌표",
+  "standards": [
+   "[12기하02-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "좌표공간에서의 대칭이동",
+   "좌표공간의 두 점 사이의 거리"
+  ],
+  "stem": "좌표공간의 점 $\\mathrm{A}(4, 3, -9)$를 $xy$평면에 대하여 대칭이동한 점을 $\\mathrm{B}$, 점 $\\mathrm{A}$를 원점에 대하여 대칭이동한 점을 $\\mathrm{C}$라 할 때, 선분 $\\mathrm{BC}$의 길이는?",
+  "choices": [
+   "$10$",
+   "$12$",
+   "$14$",
+   "$16$",
+   "$18$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-09-geom-q26",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 9,
+   "grade": "고3",
+   "no": 26,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "공간도형과 공간좌표",
+  "standards": [
+   "[12기하02-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "삼수선 정리",
+   "점과 직선 사이의 거리"
+  ],
+  "stem": "그림과 같이 $\\overline{\\mathrm{AB}}=10$, $\\overline{\\mathrm{AD}}=5$, $\\overline{\\mathrm{AE}}=1$인 직육면체 $\\mathrm{ABCD-EFGH}$가 있다. 점 $\\mathrm{A}$와 직선 $\\mathrm{FH}$ 사이의 거리는?",
+  "choices": [
+   "$\\sqrt{21}$",
+   "$\\sqrt{22}$",
+   "$\\sqrt{23}$",
+   "$2\\sqrt{6}$",
+   "$5$"
+  ],
+  "figure": "images/kice-2026-09-geom-q26-fig.png",
+  "figureWidthMm": 44,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-09-geom-q27",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 9,
+   "grade": "고3",
+   "no": 27,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-03]",
+   "[12기하01-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "쌍곡선의 정의",
+   "쌍곡선의 접선의 방정식"
+  ],
+  "stem": "두 초점이 $\\mathrm{F}(0, c)$, $\\mathrm{F'}(0, -c)$ $(c>0)$인 쌍곡선\n$\\frac{x^2}{9}-\\frac{y^2}{16}=-1$ 위의 점 $\\mathrm{P}$가 제2사분면에 있다.\n삼각형 $\\mathrm{PF'F}$의 둘레의 길이가 30일 때,\n이 쌍곡선 위의 점 $\\mathrm{P}$에서의 접선의 기울기는?",
+  "choices": [
+   "$-\\frac{7\\sqrt{3}}{9}$",
+   "$-\\frac{2\\sqrt{3}}{3}$",
+   "$-\\frac{5\\sqrt{3}}{9}$",
+   "$-\\frac{4\\sqrt{3}}{9}$",
+   "$-\\frac{\\sqrt{3}}{3}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-09-geom-q28",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 9,
+   "grade": "고3",
+   "no": 28,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "공간도형과 공간좌표",
+  "standards": [
+   "[12기하02-03]",
+   "[12기하02-05]",
+   "[12기하02-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "구의 방정식",
+   "직선과 평면이 이루는 각",
+   "정사영의 넓이",
+   "두 평면이 이루는 각"
+  ],
+  "stem": "좌표공간의 구 $S: x^2+y^2+z^2=36$ 위의 점 $\\mathrm{A}$에 대하여 구 $S$ 위의 점 $\\mathrm{B}$가 다음 조건을 만족시킨다.\n(가) 선분 $\\mathrm{OA}$ 위의 $\\overline{\\mathrm{OC}}=4$인 점 $\\mathrm{C}$에 대하여 직선 $\\mathrm{BC}$와 $xy$평면이 서로 평행하다.\n(나) 두 직선 $\\mathrm{OA}$, $\\mathrm{AB}$와 $xy$평면이 이루는 예각의 크기를 각각 $\\alpha$, $\\beta$라 하면 $\\sin\\alpha=3\\sin\\beta$이다.\n삼각형 $\\mathrm{OAB}$의 $xy$평면 위로의 정사영이 직각삼각형일 때, 평면 $\\mathrm{OAB}$와 $xy$평면이 이루는 예각의 크기를 $\\theta$라 하자. $\\cos\\theta$의 값은? (단, $\\mathrm{O}$는 원점이고, 점 $\\mathrm{A}$의 $z$좌표는 6이 아닌 양수이다.)",
+  "choices": [
+   "$\\frac{\\sqrt{2}}{6}$",
+   "$\\frac{\\sqrt{2}}{5}$",
+   "$\\frac{\\sqrt{2}}{4}$",
+   "$\\frac{\\sqrt{2}}{3}$",
+   "$\\frac{\\sqrt{2}}{2}$"
+  ],
+  "figure": "images/kice-2026-09-geom-q28-fig.png",
+  "figureWidthMm": 45,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2026-09-geom-q29",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2026,
+   "month": 9,
+   "grade": "고3",
+   "no": 29,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 396,
+  "concepts": [
+   "타원의 정의",
+   "타원의 장축의 길이"
+  ],
+  "stem": "두 점 $\\mathrm{F}(0, 6)$, $\\mathrm{F'}(0, -6)$을 초점으로 하는 타원 $C_1$에 대하여 점 $\\mathrm{F}$를 지나고 $x$축과 평행한 직선이 타원 $C_1$과 만나는 점 중 제1사분면 위에 있는 점을 $\\mathrm{P}$, 선분 $\\mathrm{PF'}$과 $x$축이 만나는 점을 $\\mathrm{Q}$라 하자. 두 점 $\\mathrm{P}$, $\\mathrm{F}$를 초점으로 하고 점 $\\mathrm{Q}$가 꼭짓점인 타원 $C_2$에 대하여 두 타원 $C_1$, $C_2$가 만나는 점 중 $x$축에 가까운 점을 $\\mathrm{R}$이라 하자.\n$\\overline{\\mathrm{F'R}}-\\overline{\\mathrm{PR}}=7\\sqrt{2}$일 때, 두 타원 $C_1$, $C_2$의 장축의 길이의 곱을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
