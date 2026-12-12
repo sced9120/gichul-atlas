@@ -1506,8 +1506,10 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/260303_미적분-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/260303_미적분.pdf"
+   "status": "done",
+   "pdf": "inbox/260303_미적분.pdf",
+   "finished_at": "2026-12-12",
+   "next_no": 31
   },
   {
    "id": "edu-2026-03-g3-geom",

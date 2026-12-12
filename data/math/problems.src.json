@@ -52883,5 +52883,279 @@
   "stem": "자연수 $k$에 대하여 두 함수\n$f(x)=2^x$, $g(x)=2\\times 4^x+\\left(\\frac{1}{2}\\right)^k$\n이 있다. 실수 $t$에 대하여 직선 $x=t$가 두 곡선 $y=f(x)$, $y=g(x)$와 만나는 점을 각각 A, B라 하자. 두 점 A, B 사이의 거리가 $\\frac{1}{5}$이 되도록 하는 실수 $t$의 개수가 2이고 이 두 실수의 합을 $p$라 할 때,\n$k\\times\\left(\\frac{1}{2}\\right)^p$의 값을 구하시오.",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2026-03-g3-calc-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2026,
+   "month": 3,
+   "grade": "고3",
+   "no": 23,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-02]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "수열의 극한값 계산",
+   "수열의 극한의 성질"
+  ],
+  "stem": "$\\lim_{n \\to \\infty} \\frac{n^2(12n+1)}{4n^3-1}$ 의 값은?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2026-03-g3-calc-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2026,
+   "month": 3,
+   "grade": "고3",
+   "no": 24,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "수열의 극한의 성질",
+   "수렴하는 수열의 곱"
+  ],
+  "stem": "두 수열 $\\{a_n\\}$, $\\{b_n\\}$ 에 대하여\n$\\lim_{n \\to \\infty} (3n+2)a_n = 6$, $\\lim_{n \\to \\infty} \\frac{b_n}{n} = 2$\n일 때, $\\lim_{n \\to \\infty} a_n b_n$ 의 값은?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2026-03-g3-calc-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2026,
+   "month": 3,
+   "grade": "고3",
+   "no": 25,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-02]",
+   "[12대수03-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "수열의 합과 일반항의 관계",
+   "무리식 수열의 극한"
+  ],
+  "stem": "수열 $\\{a_n\\}$ 이 모든 자연수 $n$ 에 대하여\n$\\sum_{k=1}^{n} a_k = \\sqrt{n+2}$\n를 만족시킬 때, $\\lim_{n \\to \\infty} \\sqrt{n} a_n$ 의 값은?",
+  "choices": [
+   "$\\frac{1}{2}$",
+   "1",
+   "$\\frac{3}{2}$",
+   "2",
+   "$\\frac{5}{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2026-03-g3-calc-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2026,
+   "month": 3,
+   "grade": "고3",
+   "no": 26,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "등비수열의 극한",
+   "공비 비교에 따른 극한"
+  ],
+  "stem": "자연수 $a$ 에 대하여\n$\\lim_{n \\to \\infty} \\frac{5a^{2n}+(2a)^{n+1}}{a^{2n}+(2a)^n} = a+1$\n을 만족시키는 모든 자연수 $a$ 의 값의 합은?",
+  "choices": [
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2026-03-g3-calc-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2026,
+   "month": 3,
+   "grade": "고3",
+   "no": 27,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-02]",
+   "[10공수2-01-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "수열의 극한의 대소 관계",
+   "점과 직선 사이의 거리",
+   "직선과 원의 위치 관계"
+  ],
+  "stem": "모든 항이 양수인 수열 $\\{a_n\\}$ 이 모든 자연수 $n$ 에 대하여 다음 조건을 만족시킨다.\n좌표평면에서 원점을 지나고 기울기가 $a_n$ 인 직선이\n점 $(2n-1, 0)$ 을 중심으로 하고 반지름의 길이가 $n$ 인 원과 서로 다른 두 점에서 만나고\n점 $(2n+1, 0)$ 을 중심으로 하고 반지름의 길이가 $n+1$ 인 원과 만나지 않는다.\n$\\lim_{n \\to \\infty} n\\left(3-\\frac{1}{a_n^2}\\right)$ 의 값은?",
+  "choices": [
+   "2",
+   "$\\frac{5}{2}$",
+   "3",
+   "$\\frac{7}{2}$",
+   "4"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2026-03-g3-calc-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2026,
+   "month": 3,
+   "grade": "고3",
+   "no": 28,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-03]",
+   "[12미적Ⅰ-01-03]",
+   "[12미적Ⅰ-02-08]",
+   "[12미적Ⅰ-02-05]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "등비수열의 극한으로 정의된 함수",
+   "함수의 연속",
+   "삼차함수의 그래프",
+   "접선의 기울기"
+  ],
+  "stem": "함수 $f(x)=\\frac{1}{2}x^3-\\frac{3}{2}x^2+5$ 가 있다.\n두 자연수 $p$, $q$ 에 대하여 함수 $g(x)$ 를\n$g(x)=\\begin{cases} \\frac{1}{2}px^2+\\frac{1}{2}qx+5 & (x<0) \\\\ 5 & (x \\geq 0) \\end{cases}$\n이라 하자.\n실수 전체의 집합에서 연속인 함수\n$h(x)=\\lim_{n \\to \\infty} \\frac{\\left(f(x)\\right)^{2n+1}+5^{2n} \\times g(x)}{\\left(f(x)\\right)^{2n}+5^{2n}}$\n에 대하여 다음 조건을 만족시키는 자연수 $k$ 의 개수가 7이다.\n자연수 $n$ 에 대하여 직선 $y=\\left(k-\\frac{1}{2^n}\\right)x+5$ 가\n함수 $y=h(x)$ 의 그래프와 만나는 점의 개수를 $a_n$ 이라\n할 때, $\\lim_{n \\to \\infty} a_n = 4$ 이다.\n$p+q+h(4)$ 의 값은?",
+  "choices": [
+   "38",
+   "41",
+   "44",
+   "47",
+   "50"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2026-03-g3-calc-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2026,
+   "month": 3,
+   "grade": "고3",
+   "no": 29,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-02]",
+   "[12대수02-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 11,
+  "concepts": [
+   "코사인법칙",
+   "평행선과 엇각",
+   "수열의 극한값 계산"
+  ],
+  "stem": "그림과 같이 자연수 $n$ 에 대하여 $\\overline{AC}=\\overline{BC}=4n+2$ 인 사각형 ABCD 가 있다. 선분 AB 의 중점을 P, 선분 BC 의 중점을 Q 라 하고, 선분 DQ 가 선분 AC 와 만나는 점을 R 이라 하자.\n$\\angle CAB = \\angle PQR$, $\\overline{CP}=\\sqrt{15n^2+16n+4}$, $\\overline{DR} : \\overline{DC} = 1 : 2$\n일 때, $\\lim_{n \\to \\infty} \\left(\\overline{DR}-\\frac{4}{3}n\\right)=\\frac{q}{p}$ 이다. $p+q$ 의 값을 구하시오. (단, $p$ 와 $q$ 는 서로소인 자연수이다.)",
+  "choices": [],
+  "figure": "images/edu-2026-03-g3-calc-q29-fig.png",
+  "figureWidthMm": 62,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2026-03-g3-calc-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2026,
+   "month": 3,
+   "grade": "고3",
+   "no": 30,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-03]",
+   "[12미적Ⅱ-01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 57,
+  "concepts": [
+   "등비수열의 수렴 조건",
+   "등비수열의 극한값",
+   "순서쌍의 개수"
+  ],
+  "stem": "다음 조건을 만족시키는 모든 자연수 $k$ 의 값의 합을 구하시오. (단, $k$ 는 20 이하의 자연수이다.)\n두 정수 $a$, $b$ 에 대하여\n$\\lim_{n \\to \\infty} |a|(a+b)^n$ 의 값과 $\\lim_{n \\to \\infty} \\left|\\frac{2a+2b-20}{k}\\right|^n$ 의 값이 모두 존재하며\n$\\lim_{n \\to \\infty} |a|(a+b)^n = \\lim_{n \\to \\infty} \\left|\\frac{2a+2b-20}{k}\\right|^n$ 이 되도록 하는\n정수 $a$, $b$ 의 모든 순서쌍 $(a, b)$ 의 개수는 19 이다.",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
