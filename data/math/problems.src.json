@@ -49811,5 +49811,284 @@
   "stem": "학생 A는 숫자 1, 8이 각각 하나씩 적혀 있는 2장의 카드 중 임의로 한 장의 카드를 선택하여 선택한 카드에 적힌 수가 8일 때만 선택한 카드를 바닥에 내려놓고, 학생 B는 숫자 2, 3, 4, 5, 6, 7이 각각 하나씩 적혀 있는 6장의 카드 중 임의로 한 장의 카드를 선택하여 선택한 카드에 적힌 수가 자연수 $n$보다 작거나 같을 때만 선택한 카드를 바닥에 내려놓는다. 다음 규칙에 따라 학생 A가 귤을 받을 확률을 $p$, 학생 B가 귤을 받을 확률을 $q$라 하자.\n∙ 카드를 내려놓은 학생이 2명이면 더 큰 수가 적힌 카드를 내려놓은 학생만 귤을 받는다.\n∙ 카드를 내려놓은 학생이 1명이면 카드를 내려놓지 <u>않은</u> 학생만 귤을 받는다.\n∙ 카드를 내려놓은 학생이 없으면 어느 학생도 귤을 받지 못한다.\n$p=q$일 때, $24(n+p)$의 값을 구하시오. (단, $n$은 7 이하의 자연수이다.)",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-calc-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 23,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-03]",
+   "[12미적Ⅱ-02-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "삼각함수의 극한",
+   "지수함수의 극한"
+  ],
+  "stem": "$\\lim_{x \\to 0} \\frac{\\tan 5x}{e^x-1}$ 의 값은?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-calc-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 24,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "적분법",
+  "standards": [
+   "[12미적Ⅱ-03-04]",
+   "[12미적Ⅱ-03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "정적분과 급수의 합",
+   "1/x 꼴의 정적분"
+  ],
+  "stem": "$\\lim_{n \\to \\infty} \\sum_{k=1}^{n} \\frac{1}{2n+k}$ 의 값은?",
+  "choices": [
+   "$\\ln\\frac{3}{2}$",
+   "$\\ln 2$",
+   "$\\ln\\frac{5}{2}$",
+   "$\\ln 3$",
+   "$\\ln\\frac{7}{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-calc-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 25,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-02]",
+   "[12대수03-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "수열의 극한의 성질",
+   "무리식의 극한",
+   "등차수열의 일반항"
+  ],
+  "stem": "등차수열 $\\{a_n\\}$ 에 대하여 $\\lim_{n \\to \\infty} \\left(\\sqrt{a_n^{\\,2}+2n}-a_n\\right)=\\frac{1}{3}$ 일 때, 수열 $\\{a_n\\}$ 의 공차는?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-calc-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 26,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "적분법",
+  "standards": [
+   "[12미적Ⅱ-03-06]",
+   "[12미적Ⅱ-03-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "입체도형의 부피",
+   "치환적분법"
+  ],
+  "stem": "그림과 같이 곡선 $y=2\\sqrt{x}e^{-x^2}$ 과 $x$축 및 두 직선 $x=\\frac{1}{2}$, $x=1$로 둘러싸인 부분을 밑면으로 하는 입체도형이 있다. 이 입체도형을 $x$축에 수직인 평면으로 자른 단면이 모두 정사각형일 때, 이 입체도형의 부피는?",
+  "choices": [
+   "$e^{-1}-e^{-2}$",
+   "$e^{-\\frac{1}{2}}-e^{-1}$",
+   "$e^{-\\frac{1}{2}}-2e^{-2}$",
+   "$e^{-\\frac{1}{2}}-e^{-2}$",
+   "$2e^{-\\frac{1}{2}}-e^{-2}$"
+  ],
+  "figure": "images/edu-2025-10-g3-calc-q26-fig.png",
+  "figureWidthMm": 55,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-calc-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 27,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-07]",
+   "[12미적Ⅱ-02-08]",
+   "[12미적Ⅱ-02-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "음함수의 미분",
+   "곡선의 접선",
+   "두 직선이 이루는 각과 탄젠트의 덧셈정리"
+  ],
+  "stem": "세 실수 $k$ $(k<-1)$, $a$, $b$ $(1<a<b)$에 대하여 두 점 $\\mathrm{A}(a, b)$, $\\mathrm{B}(b, a)$가 곡선 $C: x^2-xy+y^2+k=0$ 위에 있다. 곡선 $C$ 위의 점 $\\mathrm{A}$에서의 접선과 곡선 $C$ 위의 점 $\\mathrm{B}$에서의 접선이 이루는 예각의 크기를 $\\theta$라 하자.\n$\\overline{\\mathrm{AB}}=2\\sqrt{2}$, $\\tan\\theta=\\frac{4}{3}$\n일 때, $k+a+b$의 값은?",
+  "choices": [
+   "$-35$",
+   "$-27$",
+   "$-19$",
+   "$-11$",
+   "$-3$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-calc-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 28,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "적분법",
+  "standards": [
+   "[12미적Ⅱ-03-03]",
+   "[12미적Ⅱ-02-01]",
+   "[12미적Ⅱ-02-09]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "부분적분법",
+   "로그함수의 미분",
+   "정적분으로 정의된 함수의 극대·극소"
+  ],
+  "stem": "최고차항의 계수가 $1$인 이차함수 $f(x)$가 모든 실수 $x$에 대하여 $f(x)>0$이다. 상수 $k$에 대하여 함수 $g(x)$를\n$g(x)=\\int_{k}^{x} f'(t)\\ln f(t)dt$\n라 하자. 함수 $g(x)$가 $x=a$에서 극대 또는 극소인 모든 $a$를 작은 수부터 크기순으로 나열하면 $a_1$, $a_2$, $a_3$이다. 두 함수 $f(x)$와 $g(x)$가 다음 조건을 만족시킬 때, $f(a_2)$의 값은?\n(가) 모든 실수 $x$에 대하여 $g(x)\\geq 0$이다.\n(나) $\\int_{a_1}^{a_3} \\left(g(x)+f(x)-f(x)\\ln f(x)\\right)dx=\\frac{3}{2}$",
+  "choices": [
+   "$\\frac{3}{8}$",
+   "$\\frac{7}{16}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{9}{16}$",
+   "$\\frac{5}{8}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-calc-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 29,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-05]",
+   "[12미적Ⅱ-01-04]",
+   "[12대수02-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 686,
+  "concepts": [
+   "등비급수의 합",
+   "급수의 수렴",
+   "삼각함수의 값의 주기성"
+  ],
+  "stem": "등비수열 $\\{a_n\\}$ 에 대하여\n$\\sum_{n=1}^{\\infty}(a_n+a_{n+1})=5$, $\\sum_{n=1}^{\\infty}\\left(|a_{n+1}+a_{n+2}|\\times\\sin\\frac{n\\pi}{2}\\right)=2$\n일 때, $\\sum_{n=1}^{\\infty}(100a_n-ma_{3n})$의 값이 자연수가 되도록 하는 자연수 $m$의 최댓값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2025-10-g3-calc-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2025,
+   "month": 10,
+   "grade": "고3",
+   "no": 30,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-07]",
+   "[12미적Ⅱ-02-05]",
+   "[12미적Ⅱ-02-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 8,
+  "concepts": [
+   "역함수의 미분",
+   "합성함수의 미분",
+   "코사인함수의 미분"
+  ],
+  "stem": "함수 $f(x)=ax^3-2ax^2+bx-b-2$가 다음 조건을 만족시키도록 하는 두 정수 $a$ $(a \\neq 0)$, $b$에 대하여 $h'(-\\sqrt{2})$의 최댓값이 $\\frac{k}{\\pi}$ 일 때, $k^2$의 값을 구하시오.\n실수 전체의 집합에서 정의된 함수\n$g(x)=\\begin{cases} f(x)+2 & (x<0 \\text{ 또는 } x>2) \\\\ -2\\cos\\left(\\frac{\\pi}{4}f(x)\\right) & (0\\leq x\\leq 2) \\end{cases}$\n는 역함수 $h(x)$를 갖는다.",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
