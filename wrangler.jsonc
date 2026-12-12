@@ -2,6 +2,8 @@
   // Cloudflare Workers 정적 사이트 설정 (빌드 단계 없음)
   "name": "gichul-atlas",
   "compatibility_date": "2025-09-01",
+  // 브랜치(PR) 빌드는 미리보기로 올린다. wrangler preview 가 이 칸을 요구한다 (비워 둬도 됨)
+  "previews": {},
   "assets": {
     "directory": "./site",
     // 없는 주소는 404.html을 보여줍니다
