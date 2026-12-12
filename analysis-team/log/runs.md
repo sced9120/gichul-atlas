@@ -125,3 +125,4 @@
 - 2026-12-12T04:40+09:00 · edu-2026-03-g3-common 1-22 · 추가 22 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low→opus-medium(q9 코드), 오르빗 opus-low(q9 2회차) · cloud
 - 2026-12-12T04:40+09:00 · edu-2026-03-g3-calc 23-30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium→sonnet-high(q28 괄호·q29 그림), 분류 opus-medium, 오르빗 opus-medium(2회차) · cloud
 - 2026-12-12T04:40+09:00 · edu-2026-03-g3-geom 23-30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
+- 2026-12-12T04:40+09:00 · edu-2026-03-g3-stat 23-30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
