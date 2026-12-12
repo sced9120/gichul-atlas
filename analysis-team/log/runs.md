@@ -131,3 +131,5 @@
 - 2026-12-13T03:54+09:00 · edu-2026-05-g3-geom 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
 - 2026-12-13T03:54+09:00 · edu-2026-05-g3-stat 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
 - 2026-12-13T03:57+09:00 · edu-2022-03-g1 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-low · cloud
+- 2026-12-13T03:59+09:00 · edu-2022-03-g2 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low→opus-medium(q16), 오르빗 opus-low · cloud
+- 2026-12-13T03:59+09:00 · 실행 요약 · 시험지 6개 · 추가 106 · 확인 필요 0 (2022-03 g1·g2 큐에 range [1,30] 추가; 5월 선택과목 정답은 haiku 가 채우고 오르빗이 대조) · 걸린 시간 약 10분 · cloud
