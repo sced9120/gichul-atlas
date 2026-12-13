@@ -139,3 +139,4 @@
 - 2026-12-14T03:54+09:00 · edu-2022-03-g3-stat 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
 - 2026-12-14T03:57+09:00 · edu-2022-04-g3-common 1–22 · 추가 22 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-low · cloud
 - 2026-12-14T03:58+09:00 · edu-2022-04-g3-calc 23–30 · 추가 7 · 확인 필요 1 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
+- 2026-12-14T03:58+09:00 · 실행 요약 · 시험지 6개 · 추가 75 · 확인 필요 1 (edu-2022-04-g3-calc-q28 발문 도형 기호) · 걸린 시간 약 9분 · cloud
