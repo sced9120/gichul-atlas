@@ -2126,8 +2126,10 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/220303_확률과통계-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/220303_확률과통계.pdf"
+   "status": "done",
+   "pdf": "inbox/220303_확률과통계.pdf",
+   "finished_at": "2026-12-14T03:54+09:00",
+   "next_no": 31
   },
   {
    "id": "edu-2022-04-g3-common",

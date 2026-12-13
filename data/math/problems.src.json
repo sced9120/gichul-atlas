@@ -58441,5 +58441,273 @@
   "figure": "images/edu-2022-03-g3-geom-q30-fig.png",
   "figureWidthMm": 39,
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-03-g3-stat-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 3,
+   "grade": "고3",
+   "no": 23,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "중복순열",
+   "중복순열의 수 계산"
+  ],
+  "stem": "${}_{3}\\Pi_{4}$의 값은?",
+  "choices": [
+   "$63$",
+   "$69$",
+   "$75$",
+   "$81$",
+   "$87$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-03-g3-stat-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 3,
+   "grade": "고3",
+   "no": 24,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "같은 것이 있는 순열",
+   "홀수 조건"
+  ],
+  "stem": "$6$개의 숫자 $1$, $1$, $2$, $2$, $2$, $3$을 일렬로 나열하여 만들 수 있는 여섯 자리의 자연수 중 홀수의 개수는?",
+  "choices": [
+   "$20$",
+   "$30$",
+   "$40$",
+   "$50$",
+   "$60$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-03-g3-stat-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 3,
+   "grade": "고3",
+   "no": 25,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "원순열",
+   "이웃하지 않는 배열"
+  ],
+  "stem": "$\\mathrm{A}$ 학교 학생 $5$명, $\\mathrm{B}$ 학교 학생 $2$명이 일정한 간격을 두고 원 모양의 탁자에 모두 둘러앉을 때, $\\mathrm{B}$ 학교 학생끼리는 이웃하지 않도록 앉는 경우의 수는? (단, 회전하여 일치하는 것은 같은 것으로 본다.)",
+  "choices": [
+   "$320$",
+   "$360$",
+   "$400$",
+   "$440$",
+   "$480$"
+  ],
+  "outOfCurriculum": true
+ },
+ {
+  "id": "edu-2022-03-g3-stat-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 3,
+   "grade": "고3",
+   "no": 26,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "같은 것이 있는 순열",
+   "최단 경로의 수"
+  ],
+  "stem": "그림과 같이 직사각형 모양으로 연결된 도로망이 있다. 이 도로망을 따라 $\\mathrm{A}$ 지점에서 출발하여 $\\mathrm{P}$ 지점을 지나 $\\mathrm{B}$ 지점까지 최단 거리로 가는 경우의 수는? (단, 한 번 지난 도로를 다시 지날 수 있다.)",
+  "choices": [
+   "$200$",
+   "$210$",
+   "$220$",
+   "$230$",
+   "$240$"
+  ],
+  "figure": "images/edu-2022-03-g3-stat-q26-fig.png",
+  "figureWidthMm": 41,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-03-g3-stat-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 3,
+   "grade": "고3",
+   "no": 27,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "중복조합",
+   "여사건 이용"
+  ],
+  "stem": "그림과 같이 같은 종류의 책 $8$권과 이 책을 각 칸에 최대 $5$권, $5$권, $8$권을 꽂을 수 있는 $3$개의 칸으로 이루어진 책장이 있다. 이 책 $8$권을 책장에 남김없이 나누어 꽂는 경우의 수는? (단, 비어 있는 칸이 있을 수 있다.)",
+  "choices": [
+   "$31$",
+   "$32$",
+   "$33$",
+   "$34$",
+   "$35$"
+  ],
+  "figure": "images/edu-2022-03-g3-stat-q27-fig.png",
+  "figureWidthMm": 54,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-03-g3-stat-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 3,
+   "grade": "고3",
+   "no": 28,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "중복순열",
+   "여사건 이용",
+   "조건에 맞는 분배"
+  ],
+  "stem": "세 명의 학생 $\\mathrm{A}$, $\\mathrm{B}$, $\\mathrm{C}$에게 서로 다른 종류의 사탕 $5$개를 다음 규칙에 따라 남김없이 나누어 주는 경우의 수는? (단, 사탕을 받지 못하는 학생이 있을 수 있다.)\n(가) 학생 $\\mathrm{A}$는 적어도 하나의 사탕을 받는다.\n(나) 학생 $\\mathrm{B}$가 받는 사탕의 개수는 $2$ 이하이다.",
+  "choices": [
+   "$167$",
+   "$170$",
+   "$173$",
+   "$176$",
+   "$179$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-03-g3-stat-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 3,
+   "grade": "고3",
+   "no": 29,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 65,
+  "concepts": [
+   "중복조합",
+   "함수의 개수",
+   "대소 조건이 있는 함수"
+  ],
+  "stem": "두 집합 $X=\\{1, 2, 3, 4, 5\\}$, $Y=\\{-1, 0, 1, 2, 3\\}$에 대하여 다음 조건을 만족시키는 함수 $f : X \\to Y$의 개수를 구하시오.\n(가) $f(1) \\le f(2) \\le f(3) \\le f(4) \\le f(5)$\n(나) $f(a)+f(b)=0$을 만족시키는 집합 $X$의 서로 다른 두 원소 $a$, $b$가 존재한다.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-03-g3-stat-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 3,
+   "grade": "고3",
+   "no": 30,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 708,
+  "concepts": [
+   "같은 것이 있는 순열",
+   "조건에 맞는 배열"
+  ],
+  "stem": "흰색 원판 $4$개와 검은색 원판 $4$개에 각각 $\\mathrm{A}$, $\\mathrm{B}$, $\\mathrm{C}$, $\\mathrm{D}$의 문자가 하나씩 적혀 있다. 이 $8$개의 원판 중에서 $4$개를 택하여 다음 규칙에 따라 원기둥 모양으로 쌓는 경우의 수를 구하시오. (단, 원판의 크기는 모두 같고, 원판의 두 밑면은 서로 구별하지 않는다.)\n(가) 선택된 $4$개의 원판 중 같은 문자가 적힌 원판이 있으면 같은 문자가 적힌 원판끼리는 검은색 원판이 흰색 원판보다 아래쪽에 놓이도록 쌓는다.\n(나) 선택된 $4$개의 원판 중 같은 문자가 적힌 원판이 없으면 $\\mathrm{D}$가 적힌 원판이 맨 아래에 놓이도록 쌓는다.",
+  "choices": [],
+  "figure": "images/edu-2022-03-g3-stat-q30-fig.png",
+  "figureWidthMm": 53,
+  "outOfCurriculum": false
  }
 ]
