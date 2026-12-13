@@ -33,5 +33,46 @@
    "choices": [],
    "outOfCurriculum": false
   }
+ },
+ {
+  "id": "edu-2022-04-g3-calc-q28",
+  "reason": "오르빗 확인 필요: 원본 발문 두 곳의 글자로 옮길 수 없는 작은 도형 기호(\"[기호] 모양의\")를 빼고 \"둘러싸인 도형에\", \"같은 방법으로 도형을\"로 옮김. 수학 내용은 온전함. 이대로 넣어도 되는지 선생님 판단 필요. 정답(②)·배점·분류·그림 폭(73mm)은 모두 확인됨.",
+  "draft": {
+   "id": "edu-2022-04-g3-calc-q28",
+   "area": "math",
+   "src": {
+    "org": "edu",
+    "year": 2022,
+    "month": 4,
+    "grade": "고3",
+    "no": 28,
+    "subject": "미적분"
+   },
+   "subject": "미적분II",
+   "unit": "수열의 극한",
+   "standards": [
+    "[12미적Ⅱ-01-05]"
+   ],
+   "points": 4,
+   "rate": null,
+   "type": "선택형",
+   "answer": 2,
+   "concepts": [
+    "등비급수의 활용",
+    "닮음비",
+    "부채꼴의 넓이"
+   ],
+   "stem": "그림과 같이 $\\overline{\\mathrm{A}_1\\mathrm{B}_1}=2$, $\\overline{\\mathrm{B}_1\\mathrm{C}_1}=2\\sqrt{3}$인 직사각형 $\\mathrm{A}_1\\mathrm{B}_1\\mathrm{C}_1\\mathrm{D}_1$이 있다. 선분 $\\mathrm{A}_1\\mathrm{D}_1$을 $1:2$로 내분하는 점을 $\\mathrm{E}_1$이라 하고 선분 $\\mathrm{B}_1\\mathrm{C}_1$을 지름으로 하는 반원의 호 $\\mathrm{B}_1\\mathrm{C}_1$이 두 선분 $\\mathrm{B}_1\\mathrm{E}_1$, $\\mathrm{B}_1\\mathrm{D}_1$과 만나는 점 중 점 $\\mathrm{B}_1$이 아닌 점을 각각 $\\mathrm{F}_1$, $\\mathrm{G}_1$이라 하자. 세 선분 $\\mathrm{F}_1\\mathrm{E}_1$, $\\mathrm{E}_1\\mathrm{D}_1$, $\\mathrm{D}_1\\mathrm{G}_1$과 호 $\\mathrm{F}_1\\mathrm{G}_1$로 둘러싸인 도형에 색칠하여 얻은 그림을 $R_1$이라 하자.\n그림 $R_1$에 선분 $\\mathrm{B}_1\\mathrm{G}_1$ 위의 점 $\\mathrm{A}_2$, 호 $\\mathrm{G}_1\\mathrm{C}_1$ 위의 점 $\\mathrm{D}_2$와 선분 $\\mathrm{B}_1\\mathrm{C}_1$ 위의 두 점 $\\mathrm{B}_2$, $\\mathrm{C}_2$를 꼭짓점으로 하고 $\\overline{\\mathrm{A}_2\\mathrm{B}_2}:\\overline{\\mathrm{B}_2\\mathrm{C}_2}=1:\\sqrt{3}$인 직사각형 $\\mathrm{A}_2\\mathrm{B}_2\\mathrm{C}_2\\mathrm{D}_2$를 그린다. 직사각형 $\\mathrm{A}_2\\mathrm{B}_2\\mathrm{C}_2\\mathrm{D}_2$에 그림 $R_1$을 얻은 것과 같은 방법으로 도형을 그리고 색칠하여 얻은 그림을 $R_2$라 하자.\n이와 같은 과정을 계속하여 $n$번째 얻은 그림 $R_n$에 색칠되어 있는 부분의 넓이를 $S_n$이라 할 때, $\\lim_{n\\to\\infty}S_n$의 값은?",
+   "choices": [
+    "$\\frac{169}{864}(8\\sqrt{3}-3\\pi)$",
+    "$\\frac{169}{798}(8\\sqrt{3}-3\\pi)$",
+    "$\\frac{169}{720}(8\\sqrt{3}-3\\pi)$",
+    "$\\frac{169}{864}(16\\sqrt{3}-3\\pi)$",
+    "$\\frac{169}{798}(16\\sqrt{3}-3\\pi)$"
+   ],
+   "figure": "images/edu-2022-04-g3-calc-q28-fig.png",
+   "figureWidthMm": 73,
+   "outOfCurriculum": false
+  }
  }
 ]

@@ -59418,5 +59418,243 @@
   "stem": "양수 $a$와 최고차항의 계수가 $1$인 삼차함수 $f(x)$에 대하여 함수\n$g(x)=\\int_{0}^{x}\\{f'(t+a)\\times f'(t-a)\\}dt$\n가 다음 조건을 만족시킨다.\n함수 $g(x)$는 $x=\\frac{1}{2}$과 $x=\\frac{13}{2}$에서만 극값을 갖는다.\n$f(0)=-\\frac{1}{2}$일 때, $a\\times f(1)$의 값을 구하시오.",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-04-g3-calc-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 4,
+   "grade": "고3",
+   "no": 23,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-01]",
+   "[12미적Ⅰ-02-04]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "지수함수의 미분",
+   "곱의 미분법"
+  ],
+  "stem": "함수 $f(x)=(x+a)e^x$에 대하여 $f'(2)=8e^2$일 때, 상수 $a$의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-04-g3-calc-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 4,
+   "grade": "고3",
+   "no": 24,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-02]",
+   "[12대수02-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "시컨트함수",
+   "삼각함수 사이의 관계"
+  ],
+  "stem": "$\\sec\\theta=\\dfrac{\\sqrt{10}}{3}$일 때, $\\sin^2\\theta$의 값은?",
+  "choices": [
+   "$\\frac{1}{10}$",
+   "$\\frac{3}{20}$",
+   "$\\frac{1}{5}$",
+   "$\\frac{1}{4}$",
+   "$\\frac{3}{10}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-04-g3-calc-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 4,
+   "grade": "고3",
+   "no": 25,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "로그함수의 극한",
+   "로그의 성질"
+  ],
+  "stem": "$\\lim_{x\\to 0+}\\dfrac{\\ln\\left(2x^2+3x\\right)-\\ln 3x}{x}$의 값은?",
+  "choices": [
+   "$\\frac{1}{3}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{2}{3}$",
+   "$\\frac{5}{6}$",
+   "$1$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-04-g3-calc-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 4,
+   "grade": "고3",
+   "no": 26,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-03]",
+   "[12미적Ⅱ-01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "등비수열의 극한",
+   "극한으로 정의된 함수"
+  ],
+  "stem": "함수\n$f(x)=\\lim_{n\\to\\infty}\\dfrac{3\\times\\left(\\dfrac{x}{2}\\right)^{2n+1}-1}{\\left(\\dfrac{x}{2}\\right)^{2n}+1}$\n에 대하여 $f(k)=k$를 만족시키는 모든 실수 $k$의 값의 합은?",
+  "choices": [
+   "$-6$",
+   "$-5$",
+   "$-4$",
+   "$-3$",
+   "$-2$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-04-g3-calc-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 4,
+   "grade": "고3",
+   "no": 27,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-04]",
+   "[10공수1-02-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "급수의 합",
+   "부분분수 분해",
+   "이차방정식의 근과 계수의 관계"
+  ],
+  "stem": "자연수 $n$에 대하여 곡선 $y=x^2-2nx-2n$이 직선 $y=x+1$과 만나는 두 점을 각각 $\\mathrm{P}_n$, $\\mathrm{Q}_n$이라 하자. 선분 $\\mathrm{P}_n\\mathrm{Q}_n$을 대각선으로 하는 정사각형의 넓이를 $a_n$이라 할 때, $\\sum_{n=1}^{\\infty}\\dfrac{1}{a_n}$의 값은?",
+  "choices": [
+   "$\\frac{1}{10}$",
+   "$\\frac{2}{15}$",
+   "$\\frac{1}{6}$",
+   "$\\frac{1}{5}$",
+   "$\\frac{7}{30}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-04-g3-calc-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 4,
+   "grade": "고3",
+   "no": 29,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-02]",
+   "[12대수02-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 18,
+  "concepts": [
+   "탄젠트함수의 덧셈정리",
+   "직선의 기울기와 tan",
+   "사인법칙"
+  ],
+  "stem": "그림과 같이 좌표평면 위의 제$2$사분면에 있는 점 $\\mathrm{A}$를 지나고 기울기가 각각 $m_1$, $m_2$ $(0<m_1<m_2<1)$인 두 직선을 $l_1$, $l_2$라 하고, 직선 $l_1$을 $y$축에 대하여 대칭이동한 직선을 $l_3$이라 하자. 직선 $l_3$이 두 직선 $l_1$, $l_2$와 만나는 점을 각각 $\\mathrm{B}$, $\\mathrm{C}$라 하면 삼각형 $\\mathrm{ABC}$가 다음 조건을 만족시킨다.\n(가) $\\overline{\\mathrm{AB}}=12$, $\\overline{\\mathrm{AC}}=9$\n(나) 삼각형 $\\mathrm{ABC}$의 외접원의 반지름의 길이는 $\\dfrac{15}{2}$이다.\n$78\\times m_1\\times m_2$의 값을 구하시오.",
+  "choices": [],
+  "figure": "images/edu-2022-04-g3-calc-q29-fig.png",
+  "figureWidthMm": 58,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-04-g3-calc-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 4,
+   "grade": "고3",
+   "no": 30,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-03]",
+   "[12미적Ⅰ-02-04]",
+   "[12미적Ⅰ-02-07]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 135,
+  "concepts": [
+   "삼각함수의 미분",
+   "삼각함수의 극한",
+   "극값"
+  ],
+  "stem": "함수 $f(x)=a\\cos x+x\\sin x+b$와 $-\\pi<\\alpha<0<\\beta<\\pi$인 두 실수 $\\alpha$, $\\beta$가 다음 조건을 만족시킨다.\n(가) $f'(\\alpha)=f'(\\beta)=0$\n(나) $\\dfrac{\\tan\\beta-\\tan\\alpha}{\\beta-\\alpha}+\\dfrac{1}{\\beta}=0$\n$\\lim_{x\\to 0}\\dfrac{f(x)}{x^2}=c$일 때, $f\\left(\\dfrac{\\beta-\\alpha}{3}\\right)+c=p+q\\pi$이다. 두 유리수 $p$, $q$에 대하여 $120\\times(p+q)$의 값을 구하시오. (단, $a$, $b$, $c$는 상수이고, $a<1$이다.)",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
