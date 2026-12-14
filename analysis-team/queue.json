@@ -2242,13 +2242,14 @@
    "grade": "고2",
    "curriculum": "2015",
    "answer_key": "inbox/220602-1.pdf",
-   "status": "doing",
+   "status": "done",
    "pdf": "inbox/220602.pdf",
    "range": [
     1,
     30
    ],
-   "next_no": 1
+   "next_no": 31,
+   "finished_at": "2026-12-15T04:03+09:00"
   },
   {
    "id": "kice-2023-06-common",
@@ -2265,8 +2266,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/220603_미적분-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/220603_미적분.pdf"
+   "status": "doing",
+   "pdf": "inbox/220603_미적분.pdf",
+   "next_no": 1
   },
   {
    "id": "kice-2023-06-calc",
@@ -2283,8 +2285,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/220603_미적분-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/220603_미적분.pdf"
+   "status": "doing",
+   "pdf": "inbox/220603_미적분.pdf",
+   "next_no": 23
   },
   {
    "id": "kice-2023-06-geom",

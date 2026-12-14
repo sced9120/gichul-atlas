@@ -145,3 +145,4 @@
 - 2026-12-15T03:56+09:00 · edu-2022-04-g3-geom 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
 - 2026-12-15T03:56+09:00 · edu-2022-04-g3-stat 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
 - 2026-12-15T03:56+09:00 · edu-2022-06-g1 1–30 · 추가 29 · 확인 필요 1 · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-low · cloud
+- 2026-12-15T04:03+09:00 · edu-2022-06-g2 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low→opus-medium(q21), 오르빗 opus-low→2회차 opus-medium(q21) · cloud
