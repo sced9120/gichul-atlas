@@ -62829,5 +62829,249 @@
   "stem": "두 양수 $a$, $b\\,(b>3)$과 최고차항의 계수가 $1$인 이차함수 $f(x)$에 대하여 함수\n$g(x)=\\begin{cases} (x+3)f(x) & (x<0) \\\\ (x+a)f(x-b) & (x\\geq 0) \\end{cases}$\n이 실수 전체의 집합에서 연속이고 다음 조건을 만족시킬 때, $g(4)$의 값을 구하시오.\n$\\lim_{x\\to -3}\\frac{\\sqrt{|g(x)|+\\{g(t)\\}^2}-|g(t)|}{(x+3)^2}$의 값이 <u>존재하지 않는</u> 실수 $t$의 값은 $-3$과 $6$뿐이다.",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-06-calc-q23",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 6,
+   "grade": "고3",
+   "no": 23,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-02]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "수열의 극한의 성질",
+   "무리식의 유리화"
+  ],
+  "stem": "$\\lim_{n\\to\\infty}\\frac{1}{\\sqrt{n^2+3n}-\\sqrt{n^2+n}}$의 값은?",
+  "choices": [
+   "$1$",
+   "$\\frac{3}{2}$",
+   "$2$",
+   "$\\frac{5}{2}$",
+   "$3$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-06-calc-q24",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 6,
+   "grade": "고3",
+   "no": 24,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-07]",
+   "[12미적Ⅱ-02-08]",
+   "[12미적Ⅱ-02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "음함수의 미분법",
+   "접선의 기울기",
+   "로그함수의 미분"
+  ],
+  "stem": "곡선 $x^2-y\\ln x+x=e$ 위의 점 $(e,\\,e^2)$에서의 접선의 기울기는?",
+  "choices": [
+   "$e+1$",
+   "$e+2$",
+   "$e+3$",
+   "$2e+1$",
+   "$2e+2$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-06-calc-q25",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 6,
+   "grade": "고3",
+   "no": 25,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-07]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "역함수의 미분법"
+  ],
+  "stem": "함수 $f(x)=x^3+2x+3$의 역함수를 $g(x)$라 할 때, $g'(3)$의 값은?",
+  "choices": [
+   "$1$",
+   "$\\frac{1}{2}$",
+   "$\\frac{1}{3}$",
+   "$\\frac{1}{4}$",
+   "$\\frac{1}{5}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-06-calc-q27",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 6,
+   "grade": "고3",
+   "no": 27,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-04]",
+   "[12미적Ⅱ-01-02]",
+   "[12대수03-02]",
+   "[12대수03-05]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "급수의 수렴 조건",
+   "등차수열의 일반항",
+   "부분분수의 합"
+  ],
+  "stem": "첫째항이 $4$인 등차수열 $\\{a_n\\}$에 대하여 급수\n$\\sum_{n=1}^{\\infty}\\left(\\frac{a_n}{n}-\\frac{3n+7}{n+2}\\right)$\n이 실수 $S$에 수렴할 때, $S$의 값은?",
+  "choices": [
+   "$\\frac{1}{2}$",
+   "$1$",
+   "$\\frac{3}{2}$",
+   "$2$",
+   "$\\frac{5}{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-06-calc-q28",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 6,
+   "grade": "고3",
+   "no": 28,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-09]",
+   "[12미적Ⅱ-02-01]",
+   "[12미적Ⅱ-02-05]",
+   "[12미적Ⅰ-01-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "로그함수의 미분",
+   "함수의 극대·극소",
+   "함수의 연속"
+  ],
+  "stem": "최고차항의 계수가 $\\frac{1}{2}$인 삼차함수 $f(x)$에 대하여 함수 $g(x)$가\n$g(x)=\\begin{cases} \\ln|f(x)| & (f(x)\\neq 0) \\\\ 1 & (f(x)=0) \\end{cases}$\n이고 다음 조건을 만족시킬 때, 함수 $g(x)$의 극솟값은?\n(가) 함수 $g(x)$는 $x\\neq 1$인 모든 실수 $x$에서 연속이다.\n(나) 함수 $g(x)$는 $x=2$에서 극대이고, 함수 $|g(x)|$는 $x=2$에서 극소이다.\n(다) 방정식 $g(x)=0$의 서로 다른 실근의 개수는 $3$이다.",
+  "choices": [
+   "$\\ln\\frac{13}{27}$",
+   "$\\ln\\frac{16}{27}$",
+   "$\\ln\\frac{19}{27}$",
+   "$\\ln\\frac{22}{27}$",
+   "$\\ln\\frac{25}{27}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-06-calc-q29",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 6,
+   "grade": "고3",
+   "no": 29,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-03]",
+   "[12대수02-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 50,
+  "concepts": [
+   "삼각함수의 극한",
+   "도형과 삼각함수",
+   "각의 이등분선"
+  ],
+  "stem": "그림과 같이 반지름의 길이가 $1$이고 중심각의 크기가 $\\frac{\\pi}{2}$인 부채꼴 $\\mathrm{OAB}$가 있다. 호 $\\mathrm{AB}$ 위의 점 $\\mathrm{P}$에서 선분 $\\mathrm{OA}$에 내린 수선의 발을 $\\mathrm{H}$라 하고, $\\angle\\mathrm{OAP}$를 이등분하는 직선과 세 선분 $\\mathrm{HP}$, $\\mathrm{OP}$, $\\mathrm{OB}$의 교점을 각각 $\\mathrm{Q}$, $\\mathrm{R}$, $\\mathrm{S}$라 하자. $\\angle\\mathrm{APH}=\\theta$일 때, 삼각형 $\\mathrm{AQH}$의 넓이를 $f(\\theta)$, 삼각형 $\\mathrm{PSR}$의 넓이를 $g(\\theta)$라 하자. $\\lim_{\\theta\\to 0+}\\frac{\\theta^3\\times g(\\theta)}{f(\\theta)}=k$일 때, $100k$의 값을 구하시오. (단, $0<\\theta<\\frac{\\pi}{4}$)",
+  "choices": [],
+  "figure": "images/kice-2023-06-calc-q29-fig.png",
+  "figureWidthMm": 46,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-06-calc-q30",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 6,
+   "grade": "고3",
+   "no": 30,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-09]",
+   "[12미적Ⅱ-02-08]",
+   "[12미적Ⅱ-02-10]",
+   "[12미적Ⅱ-02-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 16,
+  "concepts": [
+   "변곡점과 그래프 개형",
+   "접선과 곡선의 교점 개수",
+   "지수함수의 미분"
+  ],
+  "stem": "양수 $a$에 대하여 함수 $f(x)$는\n$f(x)=\\frac{x^2-ax}{e^x}$\n이다. 실수 $t$에 대하여 $x$에 대한 방정식\n$f(x)=f'(t)(x-t)+f(t)$\n의 서로 다른 실근의 개수를 $g(t)$라 하자.\n$g(5)+\\lim_{t\\to 5}g(t)=5$일 때, $\\lim_{t\\to k-}g(t)\\neq\\lim_{t\\to k+}g(t)$를 만족시키는 모든 실수 $k$의 값의 합은 $\\frac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]

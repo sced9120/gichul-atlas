@@ -73,5 +73,47 @@
    "figureWidthMm": 56,
    "outOfCurriculum": false
   }
+ },
+ {
+  "id": "kice-2023-06-calc-q26",
+  "reason": "오르빗 NEEDS_TEACHER: 발문의 작은 도형 기호(두 삼각형이 꼭짓점에서 만나는 나비 모양) 2곳을 글자로 옮길 수 없음. 초안은 기호를 빼고 \"모양의 도형\"만 남긴 문장 — 그대로 올릴지 판단 필요. 정답②·분류·그림은 확인됨.",
+  "draft": {
+   "id": "kice-2023-06-calc-q26",
+   "area": "math",
+   "src": {
+    "org": "kice",
+    "year": 2023,
+    "month": 6,
+    "grade": "고3",
+    "no": 26,
+    "subject": "미적분"
+   },
+   "subject": "미적분II",
+   "unit": "수열의 극한",
+   "standards": [
+    "[12미적Ⅱ-01-05]",
+    "[12대수02-03]"
+   ],
+   "points": 3,
+   "rate": null,
+   "type": "선택형",
+   "answer": 2,
+   "concepts": [
+    "등비급수의 활용",
+    "코사인법칙",
+    "닮음비"
+   ],
+   "stem": "그림과 같이 $\\overline{\\mathrm{A_1B_1}}=2$, $\\overline{\\mathrm{B_1A_2}}=3$이고 $\\angle\\mathrm{A_1B_1A_2}=\\frac{\\pi}{3}$인 삼각형 $\\mathrm{A_1A_2B_1}$과 이 삼각형의 외접원 $O_1$이 있다.\n점 $\\mathrm{A_2}$를 지나고 직선 $\\mathrm{A_1B_1}$에 평행한 직선이 원 $O_1$과 만나는 점 중 $\\mathrm{A_2}$가 아닌 점을 $\\mathrm{B_2}$라 하자. 두 선분 $\\mathrm{A_1B_2}$, $\\mathrm{B_1A_2}$가 만나는 점을 $\\mathrm{C_1}$이라 할 때, 두 삼각형 $\\mathrm{A_1A_2C_1}$, $\\mathrm{B_1C_1B_2}$로 만들어진 모양의 도형에 색칠하여 얻은 그림을 $R_1$이라 하자.\n그림 $R_1$에서 점 $\\mathrm{B_2}$를 지나고 직선 $\\mathrm{B_1A_2}$에 평행한 직선이 직선 $\\mathrm{A_1A_2}$와 만나는 점을 $\\mathrm{A_3}$이라 할 때, 삼각형 $\\mathrm{A_2A_3B_2}$의 외접원을 $O_2$라 하자. 그림 $R_1$을 얻은 것과 같은 방법으로 두 점 $\\mathrm{B_3}$, $\\mathrm{C_2}$를 잡아 원 $O_2$에 모양의 도형을 그리고 색칠하여 얻은 그림을 $R_2$라 하자.\n이와 같은 과정을 계속하여 $n$번째 얻은 그림 $R_n$에 색칠되어 있는 부분의 넓이를 $S_n$이라 할 때, $\\lim_{n\\to\\infty}S_n$의 값은?",
+   "choices": [
+    "$\\frac{11\\sqrt{3}}{9}$",
+    "$\\frac{4\\sqrt{3}}{3}$",
+    "$\\frac{13\\sqrt{3}}{9}$",
+    "$\\frac{14\\sqrt{3}}{9}$",
+    "$\\frac{5\\sqrt{3}}{3}$"
+   ],
+   "figure": "images/kice-2023-06-calc-q26-fig.png",
+   "figureWidthMm": 65,
+   "outOfCurriculum": false
+  }
  }
 ]

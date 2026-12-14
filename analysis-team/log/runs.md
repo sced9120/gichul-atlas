@@ -147,3 +147,5 @@
 - 2026-12-15T03:56+09:00 · edu-2022-06-g1 1–30 · 추가 29 · 확인 필요 1 · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-low · cloud
 - 2026-12-15T04:03+09:00 · edu-2022-06-g2 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low→opus-medium(q21), 오르빗 opus-low→2회차 opus-medium(q21) · cloud
 - 2026-12-15T04:03+09:00 · kice-2023-06-common 1–22 · 추가 22 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-low→2회차 opus-medium(q22), 정답 haiku(q22) · cloud
+- 2026-12-15T04:04+09:00 · kice-2023-06-calc 23–30 · 추가 7 · 확인 필요 1 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
+- 2026-12-15T04:04+09:00 · 실행 요약 · 시험지 6개 · 추가 104 · 확인 필요 2 (edu-2022-06-g1-q7, kice-2023-06-calc-q26: 발문 도형 기호) · 새 시험지 58개 접수 · 걸린 시간 약 15분 · cloud
