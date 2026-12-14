@@ -59693,5 +59693,285 @@
   "stem": "함수 $f(x)=a\\cos x+x\\sin x+b$와 $-\\pi<\\alpha<0<\\beta<\\pi$인 두 실수 $\\alpha$, $\\beta$가 다음 조건을 만족시킨다.\n(가) $f'(\\alpha)=f'(\\beta)=0$\n(나) $\\dfrac{\\tan\\beta-\\tan\\alpha}{\\beta-\\alpha}+\\dfrac{1}{\\beta}=0$\n$\\lim_{x\\to 0}\\dfrac{f(x)}{x^2}=c$일 때, $f\\left(\\dfrac{\\beta-\\alpha}{3}\\right)+c=p+q\\pi$이다. 두 유리수 $p$, $q$에 대하여 $120\\times(p+q)$의 값을 구하시오. (단, $a$, $b$, $c$는 상수이고, $a<1$이다.)",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-04-g3-geom-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 4,
+   "grade": "고3",
+   "no": 23,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "벡터의 덧셈과 실수배",
+   "벡터의 크기",
+   "정육각형의 성질"
+  ],
+  "stem": "그림과 같이 한 변의 길이가 $1$인 정육각형 $\\mathrm{ABCDEF}$에서 $\\left| \\overrightarrow{\\mathrm{AD}}+2\\overrightarrow{\\mathrm{DE}} \\right|$의 값은?",
+  "choices": [
+   "$1$",
+   "$\\sqrt{3}$",
+   "$2$",
+   "$3$",
+   "$2\\sqrt{3}$"
+  ],
+  "figure": "images/edu-2022-04-g3-geom-q23-fig.png",
+  "figureWidthMm": 50,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-04-g3-geom-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 4,
+   "grade": "고3",
+   "no": 24,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "쌍곡선의 정의",
+   "쌍곡선의 초점"
+  ],
+  "stem": "그림과 같이 두 초점이 $\\mathrm{F}(c,\\,0)$, $\\mathrm{F'}(-c,\\,0)$ $(c>0)$인 쌍곡선 $\\frac{x^2}{9}-\\frac{y^2}{16}=1$이 있다. 쌍곡선 위의 점 중 제$1$사분면에 있는 점 $\\mathrm{P}$에 대하여 $\\overline{\\mathrm{FP}}=\\overline{\\mathrm{FF'}}$일 때, 삼각형 $\\mathrm{PF'F}$의 둘레의 길이는?",
+  "choices": [
+   "$35$",
+   "$36$",
+   "$37$",
+   "$38$",
+   "$39$"
+  ],
+  "figure": "images/edu-2022-04-g3-geom-q24-fig.png",
+  "figureWidthMm": 57,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-04-g3-geom-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 4,
+   "grade": "고3",
+   "no": 25,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-01]",
+   "[12기하01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "포물선의 정의",
+   "타원의 정의",
+   "타원의 장축"
+  ],
+  "stem": "그림과 같이 두 점 $\\mathrm{F}(c,\\,0)$, $\\mathrm{F'}(-c,\\,0)$ $(c>0)$을 초점으로 하는 타원과 꼭짓점이 원점 $\\mathrm{O}$이고 점 $\\mathrm{F}$를 초점으로 하는 포물선이 있다. 타원과 포물선이 만나는 점 중 제$1$사분면 위의 점을 $\\mathrm{P}$라 하고, 점 $\\mathrm{P}$에서 직선 $x=-c$에 내린 수선의 발을 $\\mathrm{Q}$라 하자. $\\overline{\\mathrm{FP}}=8$이고 삼각형 $\\mathrm{FPQ}$의 넓이가 $24$일 때, 타원의 장축의 길이는?",
+  "choices": [
+   "$18$",
+   "$19$",
+   "$20$",
+   "$21$",
+   "$22$"
+  ],
+  "figure": "images/edu-2022-04-g3-geom-q25-fig.png",
+  "figureWidthMm": 57,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-04-g3-geom-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 4,
+   "grade": "고3",
+   "no": 26,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-04]",
+   "[12기하01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "타원의 접선의 방정식",
+   "두 직선의 수직 조건"
+  ],
+  "stem": "$y$축 위의 점 $\\mathrm{A}$에서 타원 $C:\\frac{x^2}{8}+y^2=1$에 그은 두 접선을 $l_1$, $l_2$라 하고, 두 직선 $l_1$, $l_2$가 타원 $C$와 만나는 점을 각각 $\\mathrm{P}$, $\\mathrm{Q}$라 하자. 두 직선 $l_1$, $l_2$가 서로 수직일 때, 선분 $\\mathrm{PQ}$의 길이는? (단, 점 $\\mathrm{A}$의 $y$좌표는 $1$보다 크다.)",
+  "choices": [
+   "$4$",
+   "$\\frac{13}{3}$",
+   "$\\frac{14}{3}$",
+   "$5$",
+   "$\\frac{16}{3}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-04-g3-geom-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 4,
+   "grade": "고3",
+   "no": 27,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-01]",
+   "[12기하03-02]",
+   "[12기하01-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "벡터의 덧셈",
+   "위치벡터와 좌표",
+   "쌍곡선과 원의 교점"
+  ],
+  "stem": "쌍곡선 $\\frac{x^2}{2}-\\frac{y^2}{2}=1$의 꼭짓점 중 $x$좌표가 양수인 점을 $\\mathrm{A}$라 하자. 이 쌍곡선 위의 점 $\\mathrm{P}$에 대하여 $\\left| \\overrightarrow{\\mathrm{OA}}+\\overrightarrow{\\mathrm{OP}} \\right|=k$를 만족시키는 점 $\\mathrm{P}$의 개수가 $3$일 때, 상수 $k$의 값은? (단, $\\mathrm{O}$는 원점이다.)",
+  "choices": [
+   "$1$",
+   "$\\sqrt{2}$",
+   "$2$",
+   "$2\\sqrt{2}$",
+   "$4$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-04-g3-geom-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 4,
+   "grade": "고3",
+   "no": 28,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "타원의 정의",
+   "삼각형의 내접원"
+  ],
+  "stem": "그림과 같이 두 점 $\\mathrm{F}(c,\\,0)$, $\\mathrm{F'}(-c,\\,0)$을 초점으로 하는 타원이 있다. 타원 위의 점 중 제$1$사분면에 있는 점 $\\mathrm{P}$에 대하여 직선 $\\mathrm{PF}$가 타원과 만나는 점 중 점 $\\mathrm{P}$가 아닌 점을 $\\mathrm{Q}$라 하자. $\\overline{\\mathrm{OQ}}=\\overline{\\mathrm{OF}}$, $\\overline{\\mathrm{FQ}}:\\overline{\\mathrm{F'Q}}=1:4$이고 삼각형 $\\mathrm{PF'Q}$의 내접원의 반지름의 길이가 $2$일 때, 양수 $c$의 값은? (단, $\\mathrm{O}$는 원점이다.)",
+  "choices": [
+   "$\\frac{17}{3}$",
+   "$\\frac{7\\sqrt{17}}{5}$",
+   "$\\frac{3\\sqrt{17}}{2}$",
+   "$\\frac{51}{8}$",
+   "$\\frac{8\\sqrt{17}}{5}$"
+  ],
+  "figure": "images/edu-2022-04-g3-geom-q28-fig.png",
+  "figureWidthMm": 57,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-04-g3-geom-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 4,
+   "grade": "고3",
+   "no": 29,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-04]",
+   "[12기하01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 21,
+  "concepts": [
+   "포물선의 접선의 방정식",
+   "포물선의 정의"
+  ],
+  "stem": "초점이 $\\mathrm{F}$인 포물선 $y^2=4px$ $(p>0)$에 대하여 이 포물선 위의 점 중 제$1$사분면에 있는 점 $\\mathrm{P}$에서의 접선이 직선 $x=-p$와 만나는 점을 $\\mathrm{Q}$라 하고, 점 $\\mathrm{Q}$를 지나고 직선 $x=-p$에 수직인 직선이 포물선과 만나는 점을 $\\mathrm{R}$라 하자. $\\angle \\mathrm{PRQ}=\\frac{\\pi}{2}$일 때, 사각형 $\\mathrm{PQRF}$의 둘레의 길이가 $140$이 되도록 하는 상수 $p$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-04-g3-geom-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 4,
+   "grade": "고3",
+   "no": 30,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-04]",
+   "[12기하01-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 13,
+  "concepts": [
+   "쌍곡선의 접선의 방정식",
+   "쌍곡선의 정의",
+   "기울기가 주어진 접선"
+  ],
+  "stem": "그림과 같이 두 점 $\\mathrm{F}(c,\\,0)$, $\\mathrm{F'}(-c,\\,0)$ $(c>0)$을 초점으로 하는 쌍곡선 $\\frac{x^2}{10}-\\frac{y^2}{a^2}=1$이 있다. 쌍곡선 위의 점 중 제$2$사분면에 있는 점 $\\mathrm{P}$에 대하여 삼각형 $\\mathrm{F'FP}$는 넓이가 $15$이고 $\\angle \\mathrm{F'PF}=\\frac{\\pi}{2}$인 직각삼각형이다. 직선 $\\mathrm{PF'}$과 평행하고 쌍곡선에 접하는 두 직선을 각각 $l_1$, $l_2$라 하자. 두 직선 $l_1$, $l_2$가 $x$축과 만나는 점을 각각 $\\mathrm{Q}_1$, $\\mathrm{Q}_2$라 할 때, $\\overline{\\mathrm{Q}_1 \\mathrm{Q}_2}=\\frac{q}{p}\\sqrt{3}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이고, $a$는 양수이다.)",
+  "choices": [],
+  "figure": "images/edu-2022-04-g3-geom-q30-fig.png",
+  "figureWidthMm": 61,
+  "outOfCurriculum": false
  }
 ]
