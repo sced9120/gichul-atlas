@@ -33,5 +33,44 @@
    "choices": [],
    "outOfCurriculum": false
   }
+ },
+ {
+  "id": "edu-2022-07-g3-geom-q25",
+  "reason": "오르빗 NEEDS_TEACHER: 벡터를 이용한 원의 방정식(2015 [12기하02-05]) — legacy-map 이 선생님 판단 항목으로 둔 경우. 전사·정답(5)·배점 확인됨. 오르빗 의견: [12기하03-03]·[12기하03-02] 와 공통수학2 원의 방정식으로 풀려 outOfCurriculum false 안도 가능.",
+  "draft": {
+   "id": "edu-2022-07-g3-geom-q25",
+   "area": "math",
+   "src": {
+    "org": "edu",
+    "year": 2022,
+    "month": 7,
+    "grade": "고3",
+    "no": 25,
+    "subject": "기하"
+   },
+   "subject": "기하",
+   "unit": "벡터",
+   "standards": [
+    "[12기하03-03]",
+    "[12기하03-02]"
+   ],
+   "points": 3,
+   "rate": null,
+   "type": "선택형",
+   "answer": 5,
+   "concepts": [
+    "벡터의 내적",
+    "벡터를 이용한 원의 방정식"
+   ],
+   "stem": "좌표평면에서 두 점 $\\mathrm{A}(-2, 0)$, $\\mathrm{B}(3, 3)$에 대하여\n$(\\overrightarrow{\\mathrm{OP}}-\\overrightarrow{\\mathrm{OA}})\\cdot(\\overrightarrow{\\mathrm{OP}}-2\\overrightarrow{\\mathrm{OB}})=0$\n을 만족시키는 점 $\\mathrm{P}$가 나타내는 도형의 길이는? (단, $\\mathrm{O}$는 원점이다.)",
+   "choices": [
+    "$6\\pi$",
+    "$7\\pi$",
+    "$8\\pi$",
+    "$9\\pi$",
+    "$10\\pi$"
+   ],
+   "outOfCurriculum": false
+  }
  }
 ]
