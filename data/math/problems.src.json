@@ -64397,5 +64397,281 @@
   "stem": "삼차함수 $f(x)$에 대하여 곡선 $y=f(x)$ 위의 점 $(0, 0)$에서의 접선의 방정식을 $y=g(x)$라 할 때, 함수 $h(x)$를\n$h(x)=|f(x)|+g(x)$\n라 하자. 함수 $h(x)$가 다음 조건을 만족시킨다.\n(가) 곡선 $y=h(x)$ 위의 점 $(k, 0)$ $(k\\ne 0)$에서의 접선의 방정식은 $y=0$이다.\n(나) 방정식 $h(x)=0$의 실근 중에서 가장 큰 값은 $12$이다.\n$h(3)=-\\dfrac{9}{2}$일 때, $k\\times\\{h(6)-h(11)\\}$의 값을 구하시오. (단, $k$는 상수이다.)",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-07-g3-calc-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 7,
+   "grade": "고3",
+   "no": 23,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-02]",
+   "[12미적Ⅱ-01-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "수열의 극한",
+   "∞−∞ 꼴 유리화"
+  ],
+  "stem": "$\\lim_{n\\to\\infty}\\left(\\sqrt{n^4+5n^2+5}-n^2\\right)$ 의 값은?",
+  "choices": [
+   "$\\frac{7}{4}$",
+   "$2$",
+   "$\\frac{9}{4}$",
+   "$\\frac{5}{2}$",
+   "$\\frac{11}{4}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-07-g3-calc-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 7,
+   "grade": "고3",
+   "no": 24,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "적분법",
+  "standards": [
+   "[12미적Ⅱ-03-02]",
+   "[12미적Ⅱ-03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "치환적분법",
+   "로그함수의 정적분"
+  ],
+  "stem": "$\\int_1^e \\left(\\frac{3}{x}+\\frac{2}{x^2}\\right)\\ln x\\,dx-\\int_1^e \\frac{2}{x^2}\\ln x\\,dx$ 의 값은?",
+  "choices": [
+   "$\\frac{1}{2}$",
+   "$1$",
+   "$\\frac{3}{2}$",
+   "$2$",
+   "$\\frac{5}{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-07-g3-calc-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 7,
+   "grade": "고3",
+   "no": 25,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-06]",
+   "[12미적Ⅱ-02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "매개변수로 나타낸 함수의 미분",
+   "지수함수·로그함수의 미분"
+  ],
+  "stem": "매개변수 $t$ $(t>0)$ 으로 나타내어진 곡선\n$x=t^2\\ln t+3t, y=6te^{t-1}$\n에서 $t=1$ 일 때, $\\frac{dy}{dx}$ 의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-07-g3-calc-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 7,
+   "grade": "고3",
+   "no": 26,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-07]",
+   "[12미적Ⅱ-02-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "역함수의 미분법",
+   "함수의 몫의 미분법",
+   "미분계수의 정의"
+  ],
+  "stem": "양의 실수 전체의 집합에서 정의된 미분가능한 두 함수 $f(x)$, $g(x)$ 에 대하여 $f(x)$ 가 함수 $g(x)$ 의 역함수이고, $\\lim_{x\\to2}\\frac{f(x)-2}{x-2}=\\frac{1}{3}$ 이다. 함수 $h(x)=\\frac{g(x)}{f(x)}$ 라 할 때, $h'(2)$ 의 값은?",
+  "choices": [
+   "$\\frac{7}{6}$",
+   "$\\frac{4}{3}$",
+   "$\\frac{3}{2}$",
+   "$\\frac{5}{3}$",
+   "$\\frac{11}{6}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-07-g3-calc-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 7,
+   "grade": "고3",
+   "no": 27,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-05]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "등비급수의 활용",
+   "닮음비와 넓이의 비"
+  ],
+  "stem": "그림과 같이 $\\overline{A_1B_1}=1$, $\\overline{B_1C_1}=2$ 인 직사각형 $A_1B_1C_1D_1$ 이 있다. 선분 $A_1D_1$ 의 중점 $E_1$ 에 대하여 두 선분 $B_1D_1$, $C_1E_1$ 이 만나는 점을 $F_1$ 이라 하자. $\\overline{G_1E_1}=\\overline{G_1F_1}$ 이 되도록 선분 $B_1D_1$ 위에 점 $G_1$ 을 잡아 삼각형 $G_1F_1E_1$ 을 그린다. 두 삼각형 $C_1D_1F_1$, $G_1F_1E_1$ 로 만들어진 <icon:images/edu-2022-07-g3-calc-q27-icon.png:1.52> 모양의 도형에 색칠하여 얻은 그림을 $R_1$ 이라 하자.\n그림 $R_1$ 에서 선분 $B_1F_1$ 위의 점 $A_2$, 선분 $B_1C_1$ 위의 두 점 $B_2$, $C_2$, 선분 $C_1F_1$ 위의 점 $D_2$ 를 꼭짓점으로 하고 $\\overline{A_2B_2}:\\overline{B_2C_2}=1:2$ 인 직사각형 $A_2B_2C_2D_2$ 를 그린다. 직사각형 $A_2B_2C_2D_2$ 에 그림 $R_1$ 을 얻은 것과 같은 방법으로 <icon:images/edu-2022-07-g3-calc-q27-icon.png:1.52> 모양의 도형에 색칠하여 얻은 그림을 $R_2$ 라 하자.\n이와 같은 과정을 계속하여 $n$ 번째 얻은 그림 $R_n$ 에 색칠되어 있는 부분의 넓이를 $S_n$ 이라 할 때, $\\lim_{n\\to\\infty}S_n$ 의 값은?",
+  "choices": [
+   "$\\frac{23}{42}$",
+   "$\\frac{25}{42}$",
+   "$\\frac{9}{14}$",
+   "$\\frac{29}{42}$",
+   "$\\frac{31}{42}$"
+  ],
+  "figure": "images/edu-2022-07-g3-calc-q27-fig.png",
+  "figureWidthMm": 66,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-07-g3-calc-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 7,
+   "grade": "고3",
+   "no": 28,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "적분법",
+  "standards": [
+   "[12미적Ⅱ-03-03]",
+   "[12미적Ⅱ-03-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "부분적분법",
+   "주기함수·우함수의 정적분",
+   "삼각함수의 정적분"
+  ],
+  "stem": "실수 전체의 집합에서 도함수가 연속인 함수 $f(x)$ 가 모든 실수 $x$ 에 대하여 다음 조건을 만족시킨다.\n(가) $f(-x)=f(x)$\n(나) $f(x+2)=f(x)$\n$\\int_{-1}^{5} f(x)(x+\\cos 2\\pi x)\\,dx=\\frac{47}{2}$, $\\int_0^1 f(x)\\,dx=2$ 일 때, $\\int_0^1 f'(x)\\sin 2\\pi x\\,dx$ 의 값은?",
+  "choices": [
+   "$\\frac{\\pi}{6}$",
+   "$\\frac{\\pi}{4}$",
+   "$\\frac{\\pi}{3}$",
+   "$\\frac{5}{12}\\pi$",
+   "$\\frac{\\pi}{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-07-g3-calc-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 7,
+   "grade": "고3",
+   "no": 29,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-03]",
+   "[12미적Ⅱ-02-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 4,
+  "concepts": [
+   "삼각함수의 극한",
+   "부채꼴과 삼각형의 넓이"
+  ],
+  "stem": "그림과 같이 길이가 $2$ 인 선분 $AB$ 를 지름으로 하는 반원의 호 $AB$ 위에 점 $P$ 가 있다. 호 $AP$ 위에 점 $Q$ 를 호 $PB$ 와 호 $PQ$ 의 길이가 같도록 잡을 때, 두 선분 $AP$, $BQ$ 가 만나는 점을 $R$ 라 하고 점 $B$ 를 지나고 선분 $AB$ 에 수직인 직선이 직선 $AP$ 와 만나는 점을 $S$ 라 하자. $\\angle BAP=\\theta$ 라 할 때, 두 선분 $PR$, $QR$ 와 호 $PQ$ 로 둘러싸인 부분의 넓이를 $f(\\theta)$, 두 선분 $PS$, $BS$ 와 호 $BP$ 로 둘러싸인 부분의 넓이를 $g(\\theta)$ 라 하자. $\\lim_{\\theta\\to0+}\\frac{f(\\theta)+g(\\theta)}{\\theta^3}$ 의 값을 구하시오. (단, $0<\\theta<\\frac{\\pi}{4}$)",
+  "choices": [],
+  "figure": "images/edu-2022-07-g3-calc-q29-fig.png",
+  "figureWidthMm": 50,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-07-g3-calc-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 7,
+   "grade": "고3",
+   "no": 30,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-09]",
+   "[12미적Ⅱ-02-10]",
+   "[12미적Ⅱ-02-01]",
+   "[12미적Ⅰ-01-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 129,
+  "concepts": [
+   "함수의 그래프의 개형",
+   "방정식의 실근",
+   "함수의 연속"
+  ],
+  "stem": "최고차항의 계수가 $3$ 보다 크고 실수 전체의 집합에서 최솟값이 양수인 이차함수 $f(x)$ 에 대하여 함수 $g(x)$ 가\n$g(x)=e^x f(x)$\n이다. 양수 $k$ 에 대하여 집합 $\\{x\\mid g(x)=k, x\\text{는 실수}\\}$ 의 모든 원소의 합을 $h(k)$ 라 할 때, 양의 실수 전체의 집합에서 정의된 함수 $h(k)$ 는 다음 조건을 만족시킨다.\n(가) 함수 $h(k)$ 가 $k=t$ 에서 불연속인 $t$ 의 개수는 $1$ 이다.\n(나) $\\lim_{k\\to3e+}h(k)-\\lim_{k\\to3e-}h(k)=2$\n$g(-6)\\times g(2)$ 의 값을 구하시오. (단, $\\lim_{x\\to-\\infty}x^2e^x=0$)",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]

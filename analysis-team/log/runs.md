@@ -153,3 +153,4 @@
 - 2026-12-16T04:00+09:00 · kice-2023-06-geom 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
 - 2026-12-16T04:00+09:00 · kice-2023-06-stat 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
 - 2026-12-16T04:00+09:00 · edu-2022-07-g3-common 1–22 · 추가 22 · 확인 필요 0 · 수준: 전사 sonnet-low(1–11)/sonnet-medium(12–22), 분류 opus-low→opus-medium(q14 보조 코드 [12대수02-02] 제거), 오르빗 opus-low→2회차 q14 · cloud
+- 2026-12-16T04:00+09:00 · edu-2022-07-g3-calc 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium→sonnet-high(q27 도형 기호 <icon:…>), 분류 opus-medium, 오르빗 opus-medium→2회차 q27 · cloud
