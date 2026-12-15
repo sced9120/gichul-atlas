@@ -63147,5 +63147,279 @@
   "stem": "양수 $a$에 대하여 함수 $f(x)$는\n$f(x)=\\frac{x^2-ax}{e^x}$\n이다. 실수 $t$에 대하여 $x$에 대한 방정식\n$f(x)=f'(t)(x-t)+f(t)$\n의 서로 다른 실근의 개수를 $g(t)$라 하자.\n$g(5)+\\lim_{t\\to 5}g(t)=5$일 때, $\\lim_{t\\to k-}g(t)\\neq\\lim_{t\\to k+}g(t)$를 만족시키는 모든 실수 $k$의 값의 합은 $\\frac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-06-geom-q23",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 6,
+   "grade": "고3",
+   "no": 23,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "벡터의 실수배",
+   "두 벡터의 평행"
+  ],
+  "stem": "서로 평행하지 않은 두 벡터 $\\vec{a}$, $\\vec{b}$ 에 대하여 두 벡터\n$\\vec{a}+2\\vec{b}$, $3\\vec{a}+k\\vec{b}$\n가 서로 평행하도록 하는 실수 $k$ 의 값은? (단, $\\vec{a}\\neq\\vec{0}$, $\\vec{b}\\neq\\vec{0}$)",
+  "choices": [
+   "$2$",
+   "$4$",
+   "$6$",
+   "$8$",
+   "$10$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-06-geom-q24",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 6,
+   "grade": "고3",
+   "no": 24,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "쌍곡선의 방정식",
+   "쌍곡선의 점근선",
+   "쌍곡선의 초점"
+  ],
+  "stem": "쌍곡선 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$ 의 주축의 길이가 $6$ 이고 한 점근선의 방정식이 $y=2x$ 일 때, 두 초점 사이의 거리는? (단, $a$ 와 $b$ 는 양수이다.)",
+  "choices": [
+   "$4\\sqrt{5}$",
+   "$6\\sqrt{5}$",
+   "$8\\sqrt{5}$",
+   "$10\\sqrt{5}$",
+   "$12\\sqrt{5}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-06-geom-q25",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 6,
+   "grade": "고3",
+   "no": 25,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-04]",
+   "[12기하03-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "방향벡터와 직선의 방정식",
+   "두 직선이 이루는 각",
+   "벡터의 내적"
+  ],
+  "stem": "좌표평면에서 두 직선\n$\\frac{x-3}{4}=\\frac{y-5}{3}$, $x-1=\\frac{2-y}{3}$\n가 이루는 예각의 크기를 $\\theta$ 라 할 때, $\\cos\\theta$ 의 값은?",
+  "choices": [
+   "$\\frac{\\sqrt{11}}{11}$",
+   "$\\frac{\\sqrt{10}}{10}$",
+   "$\\frac{1}{3}$",
+   "$\\frac{\\sqrt{2}}{4}$",
+   "$\\frac{\\sqrt{7}}{7}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-06-geom-q26",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 6,
+   "grade": "고3",
+   "no": 26,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-04]",
+   "[12기하01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "타원의 방정식",
+   "기울기가 주어진 타원의 접선",
+   "점과 직선 사이의 거리"
+  ],
+  "stem": "좌표평면에서 타원 $\\frac{x^2}{3}+y^2=1$ 과 직선 $y=x-1$ 이 만나는 두 점을 A, C라 하자. 선분 AC가 사각형 ABCD의 대각선이 되도록 타원 위에 두 점 B, D를 잡을 때, 사각형 ABCD의 넓이의 최댓값은?",
+  "choices": [
+   "$2$",
+   "$\\frac{9}{4}$",
+   "$\\frac{5}{2}$",
+   "$\\frac{11}{4}$",
+   "$3$"
+  ],
+  "figure": "images/kice-2023-06-geom-q26-fig.png",
+  "figureWidthMm": 64,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-06-geom-q27",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 6,
+   "grade": "고3",
+   "no": 27,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-03]",
+   "[12기하03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "벡터의 내적",
+   "벡터의 실수배",
+   "닮음과 선분의 비"
+  ],
+  "stem": "$\\overline{AD}=2$, $\\overline{AB}=\\overline{CD}=\\sqrt{2}$, $\\angle ABC=\\angle BCD=45^\\circ$ 인 사다리꼴 ABCD가 있다. 두 대각선 AC와 BD의 교점을 E, 점 A에서 선분 BC에 내린 수선의 발을 H, 선분 AH와 선분 BD의 교점을 F라 할 때, $\\overrightarrow{AF}\\cdot\\overrightarrow{CE}$ 의 값은?",
+  "choices": [
+   "$-\\frac{1}{9}$",
+   "$-\\frac{2}{9}$",
+   "$-\\frac{1}{3}$",
+   "$-\\frac{4}{9}$",
+   "$-\\frac{5}{9}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-06-geom-q28",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 6,
+   "grade": "고3",
+   "no": 28,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-03]",
+   "[12기하01-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "쌍곡선의 정의",
+   "쌍곡선의 접선의 방정식"
+  ],
+  "stem": "좌표평면에서 직선 $y=2x-3$ 위를 움직이는 점 P가 있다. 두 점 A$(c, 0)$, B$(-c, 0)$ $(c>0)$ 에 대하여 $\\overline{PB}-\\overline{PA}$ 의 값이 최대가 되도록 하는 점 P의 좌표가 $(3, 3)$ 일 때, 상수 $c$ 의 값은?",
+  "choices": [
+   "$\\frac{3\\sqrt{6}}{2}$",
+   "$\\frac{3\\sqrt{7}}{2}$",
+   "$3\\sqrt{2}$",
+   "$\\frac{9}{2}$",
+   "$\\frac{3\\sqrt{10}}{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-06-geom-q29",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 6,
+   "grade": "고3",
+   "no": 29,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 23,
+  "concepts": [
+   "포물선의 정의",
+   "포물선의 초점과 준선"
+  ],
+  "stem": "초점이 F인 포물선 $y^2=8x$ 위의 점 중 제1사분면에 있는 점 P를 지나고 $x$축과 평행한 직선이 포물선 $y^2=8x$ 의 준선과 만나는 점을 F$'$ 이라 하자. 점 F$'$ 을 초점, 점 P를 꼭짓점으로 하는 포물선이 포물선 $y^2=8x$ 와 만나는 점 중 P가 아닌 점을 Q라 하자. 사각형 PF$'$QF의 둘레의 길이가 12일 때, 삼각형 PF$'$Q의 넓이는 $\\frac{q}{p}\\sqrt{2}$ 이다. $p+q$ 의 값을 구하시오. (단, 점 P의 $x$좌표는 $2$보다 작고, $p$와 $q$는 서로소인 자연수이다.)",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-06-geom-q30",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 6,
+   "grade": "고3",
+   "no": 30,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-01]",
+   "[12기하03-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 8,
+  "concepts": [
+   "벡터의 연산",
+   "위치벡터",
+   "벡터의 크기의 최대·최소"
+  ],
+  "stem": "좌표평면에서 한 변의 길이가 $4$ 인 정육각형 ABCDEF의 변 위를 움직이는 점 P가 있고, 점 C를 중심으로 하고 반지름의 길이가 $1$ 인 원 위를 움직이는 점 Q가 있다. 두 점 P, Q와 실수 $k$ 에 대하여 점 X가 다음 조건을 만족시킬 때, $|\\overrightarrow{CX}|$ 의 값이 최소가 되도록 하는 $k$ 의 값을 $\\alpha$, $|\\overrightarrow{CX}|$ 의 값이 최대가 되도록 하는 $k$ 의 값을 $\\beta$ 라 하자.\n(가) $\\overrightarrow{CX}=\\frac{1}{2}\\overrightarrow{CP}+\\overrightarrow{CQ}$\n(나) $\\overrightarrow{XA}+\\overrightarrow{XC}+2\\overrightarrow{XD}=k\\overrightarrow{CD}$\n$\\alpha^2+\\beta^2$ 의 값을 구하시오.",
+  "choices": [],
+  "figure": "images/kice-2023-06-geom-q30-fig.png",
+  "figureWidthMm": 50,
+  "outOfCurriculum": false
  }
 ]
