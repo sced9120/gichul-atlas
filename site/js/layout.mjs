@@ -7,7 +7,7 @@
 export const ROW5_MAX = 3400;
 
 const textWidth = t => [...String(t)].reduce((a, c) => a + (/[ㄱ-힣]/.test(c) ? 1000 : /\s/.test(c) ? 300 : 560), 0);
-export const choiceWidth = runs => (runs || []).reduce((a, r) => a + (r.eq != null ? (r.w ?? 1500) : textWidth(r.t ?? '')), 0);
+export const choiceWidth = runs => (runs || []).reduce((a, r) => a + (r.eq != null || r.img != null ? (r.w ?? 1500) : textWidth(r.t ?? '')), 0);
 
 /** 'row5' | 'grid3' | 'list' | null(선택지 없음) */
 export function choiceLayoutOf(p) {

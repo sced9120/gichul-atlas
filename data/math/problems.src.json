@@ -59619,7 +59619,7 @@
    "닮음비",
    "부채꼴의 넓이"
   ],
-  "stem": "그림과 같이 $\\overline{\\mathrm{A}_1\\mathrm{B}_1}=2$, $\\overline{\\mathrm{B}_1\\mathrm{C}_1}=2\\sqrt{3}$인 직사각형 $\\mathrm{A}_1\\mathrm{B}_1\\mathrm{C}_1\\mathrm{D}_1$이 있다. 선분 $\\mathrm{A}_1\\mathrm{D}_1$을 $1:2$로 내분하는 점을 $\\mathrm{E}_1$이라 하고 선분 $\\mathrm{B}_1\\mathrm{C}_1$을 지름으로 하는 반원의 호 $\\mathrm{B}_1\\mathrm{C}_1$이 두 선분 $\\mathrm{B}_1\\mathrm{E}_1$, $\\mathrm{B}_1\\mathrm{D}_1$과 만나는 점 중 점 $\\mathrm{B}_1$이 아닌 점을 각각 $\\mathrm{F}_1$, $\\mathrm{G}_1$이라 하자. 세 선분 $\\mathrm{F}_1\\mathrm{E}_1$, $\\mathrm{E}_1\\mathrm{D}_1$, $\\mathrm{D}_1\\mathrm{G}_1$과 호 $\\mathrm{F}_1\\mathrm{G}_1$로 둘러싸인 도형에 색칠하여 얻은 그림을 $R_1$이라 하자.\n그림 $R_1$에 선분 $\\mathrm{B}_1\\mathrm{G}_1$ 위의 점 $\\mathrm{A}_2$, 호 $\\mathrm{G}_1\\mathrm{C}_1$ 위의 점 $\\mathrm{D}_2$와 선분 $\\mathrm{B}_1\\mathrm{C}_1$ 위의 두 점 $\\mathrm{B}_2$, $\\mathrm{C}_2$를 꼭짓점으로 하고 $\\overline{\\mathrm{A}_2\\mathrm{B}_2}:\\overline{\\mathrm{B}_2\\mathrm{C}_2}=1:\\sqrt{3}$인 직사각형 $\\mathrm{A}_2\\mathrm{B}_2\\mathrm{C}_2\\mathrm{D}_2$를 그린다. 직사각형 $\\mathrm{A}_2\\mathrm{B}_2\\mathrm{C}_2\\mathrm{D}_2$에 그림 $R_1$을 얻은 것과 같은 방법으로 도형을 그리고 색칠하여 얻은 그림을 $R_2$라 하자.\n이와 같은 과정을 계속하여 $n$번째 얻은 그림 $R_n$에 색칠되어 있는 부분의 넓이를 $S_n$이라 할 때, $\\lim_{n\\to\\infty}S_n$의 값은?",
+  "stem": "그림과 같이 $\\overline{\\mathrm{A}_1\\mathrm{B}_1}=2$, $\\overline{\\mathrm{B}_1\\mathrm{C}_1}=2\\sqrt{3}$인 직사각형 $\\mathrm{A}_1\\mathrm{B}_1\\mathrm{C}_1\\mathrm{D}_1$이 있다. 선분 $\\mathrm{A}_1\\mathrm{D}_1$을 $1:2$로 내분하는 점을 $\\mathrm{E}_1$이라 하고 선분 $\\mathrm{B}_1\\mathrm{C}_1$을 지름으로 하는 반원의 호 $\\mathrm{B}_1\\mathrm{C}_1$이 두 선분 $\\mathrm{B}_1\\mathrm{E}_1$, $\\mathrm{B}_1\\mathrm{D}_1$과 만나는 점 중 점 $\\mathrm{B}_1$이 아닌 점을 각각 $\\mathrm{F}_1$, $\\mathrm{G}_1$이라 하자. 세 선분 $\\mathrm{F}_1\\mathrm{E}_1$, $\\mathrm{E}_1\\mathrm{D}_1$, $\\mathrm{D}_1\\mathrm{G}_1$과 호 $\\mathrm{F}_1\\mathrm{G}_1$로 둘러싸인 <icon:images/edu-2022-04-g3-calc-q28-icon.png:2.84> 모양의 도형에 색칠하여 얻은 그림을 $R_1$이라 하자.\n그림 $R_1$에 선분 $\\mathrm{B}_1\\mathrm{G}_1$ 위의 점 $\\mathrm{A}_2$, 호 $\\mathrm{G}_1\\mathrm{C}_1$ 위의 점 $\\mathrm{D}_2$와 선분 $\\mathrm{B}_1\\mathrm{C}_1$ 위의 두 점 $\\mathrm{B}_2$, $\\mathrm{C}_2$를 꼭짓점으로 하고 $\\overline{\\mathrm{A}_2\\mathrm{B}_2}:\\overline{\\mathrm{B}_2\\mathrm{C}_2}=1:\\sqrt{3}$인 직사각형 $\\mathrm{A}_2\\mathrm{B}_2\\mathrm{C}_2\\mathrm{D}_2$를 그린다. 직사각형 $\\mathrm{A}_2\\mathrm{B}_2\\mathrm{C}_2\\mathrm{D}_2$에 그림 $R_1$을 얻은 것과 같은 방법으로 <icon:images/edu-2022-04-g3-calc-q28-icon.png:2.84> 모양의 도형을 그리고 색칠하여 얻은 그림을 $R_2$라 하자.\n이와 같은 과정을 계속하여 $n$번째 얻은 그림 $R_n$에 색칠되어 있는 부분의 넓이를 $S_n$이라 할 때, $\\lim_{n\\to\\infty}S_n$의 값은?",
   "choices": [
    "$\\frac{169}{864}(8\\sqrt{3}-3\\pi)$",
    "$\\frac{169}{798}(8\\sqrt{3}-3\\pi)$",
@@ -60438,6 +60438,42 @@
    "$3\\times 10^6$",
    "$10^7$"
   ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-06-g1-q7",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 6,
+   "grade": "고1",
+   "no": 7
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-02]",
+   "[10공수1-01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "이차방정식의 풀이",
+   "도형의 넓이 활용"
+  ],
+  "stem": "어느 가족이 작년까지 한 변의 길이가 $10\\,\\mathrm{m}$인 정사각형 모양의 밭을 가꾸었다. 올해는 그림과 같이 가로의 길이를 $x\\,\\mathrm{m}$만큼, 세로의 길이를 $(x-10)\\,\\mathrm{m}$만큼 늘여서 새로운 직사각형 모양의 밭을 가꾸었다. 올해 늘어난 <icon:images/edu-2022-06-g1-q7-icon.png:1.75> 모양의 밭의 넓이가 $500\\,\\mathrm{m}^2$일 때, $x$의 값은? (단, $x>10$)",
+  "choices": [
+   "$20$",
+   "$21$",
+   "$22$",
+   "$23$",
+   "$24$"
+  ],
+  "figure": "images/edu-2022-06-g1-q7-fig.png",
+  "figureWidthMm": 56,
   "outOfCurriculum": false
  },
  {
@@ -62932,6 +62968,44 @@
    "$\\frac{1}{4}$",
    "$\\frac{1}{5}$"
   ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-06-calc-q26",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 6,
+   "grade": "고3",
+   "no": 26,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-05]",
+   "[12대수02-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "등비급수의 활용",
+   "코사인법칙",
+   "닮음비"
+  ],
+  "stem": "그림과 같이 $\\overline{\\mathrm{A_1B_1}}=2$, $\\overline{\\mathrm{B_1A_2}}=3$이고 $\\angle\\mathrm{A_1B_1A_2}=\\frac{\\pi}{3}$인 삼각형 $\\mathrm{A_1A_2B_1}$과 이 삼각형의 외접원 $O_1$이 있다.\n점 $\\mathrm{A_2}$를 지나고 직선 $\\mathrm{A_1B_1}$에 평행한 직선이 원 $O_1$과 만나는 점 중 $\\mathrm{A_2}$가 아닌 점을 $\\mathrm{B_2}$라 하자. 두 선분 $\\mathrm{A_1B_2}$, $\\mathrm{B_1A_2}$가 만나는 점을 $\\mathrm{C_1}$이라 할 때, 두 삼각형 $\\mathrm{A_1A_2C_1}$, $\\mathrm{B_1C_1B_2}$로 만들어진 <icon:images/kice-2023-06-calc-q26-icon.png:1.85> 모양의 도형에 색칠하여 얻은 그림을 $R_1$이라 하자.\n그림 $R_1$에서 점 $\\mathrm{B_2}$를 지나고 직선 $\\mathrm{B_1A_2}$에 평행한 직선이 직선 $\\mathrm{A_1A_2}$와 만나는 점을 $\\mathrm{A_3}$이라 할 때, 삼각형 $\\mathrm{A_2A_3B_2}$의 외접원을 $O_2$라 하자. 그림 $R_1$을 얻은 것과 같은 방법으로 두 점 $\\mathrm{B_3}$, $\\mathrm{C_2}$를 잡아 원 $O_2$에 <icon:images/kice-2023-06-calc-q26-icon.png:1.85> 모양의 도형을 그리고 색칠하여 얻은 그림을 $R_2$라 하자.\n이와 같은 과정을 계속하여 $n$번째 얻은 그림 $R_n$에 색칠되어 있는 부분의 넓이를 $S_n$이라 할 때, $\\lim_{n\\to\\infty}S_n$의 값은?",
+  "choices": [
+   "$\\frac{11\\sqrt{3}}{9}$",
+   "$\\frac{4\\sqrt{3}}{3}$",
+   "$\\frac{13\\sqrt{3}}{9}$",
+   "$\\frac{14\\sqrt{3}}{9}$",
+   "$\\frac{5\\sqrt{3}}{3}$"
+  ],
+  "figure": "images/kice-2023-06-calc-q26-fig.png",
+  "figureWidthMm": 65,
   "outOfCurriculum": false
  },
  {

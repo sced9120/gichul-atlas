@@ -68,3 +68,12 @@ console.log(`exam.hwpx ${bytes.length} bytes, ${(performance.now() - t0).toFixed
   });
   console.log(`그림 ${pics.length}개 자르기·너비 확인`);
 }
+
+// 문장 속 도형 기호: 한글 파일에 글자 취급 그림으로 들어가고 그림 파일도 함께 담긴다
+{
+  const z = await JSZip.loadAsync(bytes);
+  const sec = await z.file('Contents/section0.xml').async('string');
+  const icons = problems.flatMap(p => (p.stemRuns || []).filter(r => r.img != null));
+  if (!icons.length || !icons.every(r => r.h > 0 && sec.includes(`<hp:sz width="${r.w}" widthRelTo="ABSOLUTE" height="${r.h}"`))) { console.error('실패: 도형 기호'); process.exit(1); }
+  console.log(`도형 기호 ${icons.length}개 확인`);
+}

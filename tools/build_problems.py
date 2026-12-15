@@ -21,6 +21,8 @@ from PIL import Image
 
 MATH = re.compile(r"\$([^$]+)\$")
 UNDERLINE = re.compile(r"<u>(.*?)</u>")
+# 문장 속 도형 기호: <icon:images/파일.png:폭> — 폭은 글자 크기의 배수(1.75 = 글자 1.75개 너비). 원본 PDF 의 기호를 잘라 쓴다.
+ICON = re.compile(r"<icon:(images/[^:<>]+):(\d+(?:\.\d+)?)>")
 BASE_UNIT = 1000           # 10pt, 원본 양식과 같은 크기
 GRID_CELL_CONTENT = 6000   # 선택지 3칸 표 한 칸의 글자 폭 (셀 8410 - 여백 - "① ")
 
@@ -65,7 +67,17 @@ def latex_to_script(tex: str) -> str:
 
 
 def to_runs(src: str) -> list[dict]:
-    """'다음 중 <u>틀린</u> 점 $(3,4)$를' → 글자·밑줄·수식 조각 목록"""
+    """'다음 중 <u>틀린</u> 점 $(3,4)$를' → 글자·밑줄·수식·도형 기호 조각 목록"""
+    pieces = ICON.split(src)   # [글, 경로, 폭, 글, 경로, 폭, 글 …]
+    runs = []
+    for i in range(0, len(pieces), 3):
+        runs += _text_runs(pieces[i])
+        if i + 2 < len(pieces):
+            runs.append({"img": pieces[i + 1], "w": round(float(pieces[i + 2]) * BASE_UNIT)})   # h·px 는 build() 가 채운다
+    return runs
+
+
+def _text_runs(src: str) -> list[dict]:
     runs = []
     for k, part in enumerate(UNDERLINE.split(src)):
         under = k % 2 == 1
@@ -83,7 +95,13 @@ def to_runs(src: str) -> list[dict]:
 
 
 def runs_width(runs: list[dict]) -> int:
-    return sum(r["w"] + 112 if "eq" in r else text_width(r["t"]) for r in runs)
+    return sum(r["w"] + 112 if "eq" in r else r["w"] if "img" in r else text_width(r["t"]) for r in runs)
+
+
+def icon_runs(built: dict) -> list[dict]:
+    """발문·선택지 안의 도형 기호 조각"""
+    all_runs = list(built.get("stemRuns") or []) + [r for c in built.get("choiceRuns") or [] for r in c]
+    return [r for r in all_runs if "img" in r]
 
 
 def build(item: dict, base: Path) -> dict:
@@ -105,6 +123,10 @@ def build(item: dict, base: Path) -> dict:
         choices = [to_runs(c) for c in item["choices"]]
         out["choiceRuns"] = choices
         out["choiceLayout"] = "grid3" if max(runs_width(c) for c in choices) <= GRID_CELL_CONTENT else "list"
+    for r in icon_runs(out):
+        with Image.open(base / r["img"]) as im:
+            r["px"] = list(im.size)
+            r["h"] = round(r["w"] * im.size[1] / im.size[0])
     return out
 
 
@@ -115,11 +137,10 @@ def main(src: str, dst: str) -> None:
     Path(dst).write_text(json.dumps(built, ensure_ascii=False, indent=1), encoding="utf-8")
     # 문항이 쓰는 그림을 사이트 폴더로 복사 (data/math/images → site/data/math/images)
     for b in built:
-        for key in ("figure", "image"):
-            if b.get(key):
-                target = Path(dst).parent / b[key]
-                target.parent.mkdir(parents=True, exist_ok=True)
-                shutil.copyfile(Path(src).parent / b[key], target)
+        for name in [b[k] for k in ("figure", "image") if b.get(k)] + [r["img"] for r in icon_runs(b)]:
+            target = Path(dst).parent / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(Path(src).parent / name, target)
     for b in built:
         print(b["id"], b.get("choiceLayout", "-"), b["source"])
     # 출처 문구 형식 예시

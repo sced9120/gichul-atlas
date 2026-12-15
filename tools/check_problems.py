@@ -62,7 +62,11 @@ def main() -> int:
                 err(pid, "전사", f"{label}: $ 짝이 맞지 않음")
                 continue
             try:
-                to_runs(text)
+                for r in to_runs(text):
+                    if "img" in r and not (Path(a.images).parent / r["img"]).exists():
+                        err(pid, "전사", f"{label}: 도형 기호 파일 없음: {r['img']}")
+                    elif "<icon" in r.get("t", ""):
+                        err(pid, "전사", f"{label}: 도형 기호 표기가 잘못됨 — <icon:images/파일.png:폭>")
             except Exception as e:  # 지원되지 않는 LaTeX 명령 등
                 err(pid, "전사", f"{label}: 수식 변환 실패 — {e}")
         if it.get("type") == "선택형" and len(it.get("choices") or []) != 5:

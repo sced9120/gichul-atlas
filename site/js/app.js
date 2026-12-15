@@ -1,5 +1,5 @@
-import { buildExamHwpx, sortProblems } from './exam-hwpx.mjs?v=20261128f';
-import { sheetHtml, singleHtml } from './paper.mjs?v=20261128c';
+import { buildExamHwpx, sortProblems } from './exam-hwpx.mjs?v=20261215a';
+import { sheetHtml, singleHtml } from './paper.mjs?v=20261215a';
 
 const $ = id => document.getElementById(id);
 const AREA = 'math';
@@ -107,8 +107,10 @@ function eqHtml(r) {
   }
   return eqToHtml(r.eq);
 }
+// 문장 속 도형 기호: 폭은 글자 크기의 배수
+function iconHtml(r) { return `<img class="runic" src="${DATA}${esc(r.img)}" alt="도형 기호" style="width:${r.w / 1000}em">`; }
 function runsToHtml(runs) {
-  return (runs || []).map(r => r.eq != null ? eqHtml(r) : (r.u ? `<u>${esc(r.t)}</u>` : esc(r.t ?? ''))).join('');
+  return (runs || []).map(r => r.eq != null ? eqHtml(r) : r.img != null ? iconHtml(r) : (r.u ? `<u>${esc(r.t)}</u>` : esc(r.t ?? ''))).join('');
 }
 function runsPlain(runs) { return (runs || []).map(r => r.eq != null ? '' : (r.t ?? '')).join(''); }
 

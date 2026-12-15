@@ -6,7 +6,7 @@
  * 서버·AI 없이 브라우저에서 그린다. 수식·밑줄 변환은 호출하는 쪽(app.js)이 넘긴다.
  */
 
-import { choiceLayoutOf } from './layout.mjs?v=20261128c';
+import { choiceLayoutOf } from './layout.mjs?v=20261215a';
 
 const MARK = ['①', '②', '③', '④', '⑤'];
 export const PER_PAGE = 4;

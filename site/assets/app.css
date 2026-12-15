@@ -43,6 +43,7 @@ body {
   word-break: keep-all; overflow-wrap: break-word;
 }
 img, svg { max-width: 100%; }
+img.runic { display: inline-block; height: auto; vertical-align: -.1em; background: #fff; }
 a { color: var(--hand-ink); text-underline-offset: 3px; }
 a:hover { color: var(--ink); }
 :focus-visible { outline: 2px solid var(--hand); outline-offset: 3px; border-radius: 4px; }

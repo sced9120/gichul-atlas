@@ -12,7 +12,7 @@
  *   saveAs(new Blob([bytes], { type: 'application/hwp+zip' }), '기출문항지.hwpx');
  */
 
-import { choiceLayoutOf } from './layout.mjs?v=20261128c';
+import { choiceLayoutOf } from './layout.mjs?v=20261215a';
 
 const MARK = ['①', '②', '③', '④', '⑤'];
 const HWP_PER_MM = 7200 / 25.4;
@@ -69,6 +69,8 @@ export async function buildExamHwpx({ JSZip, template, style: S, problems, loadI
     if (prefix) segs.push([charId, `<hp:t>${esc(prefix)}</hp:t>`]);
     for (const r of runs) {
       if (r.eq != null) segs.push([charId, eqXml(r)]);
+      // 문장 속 도형 기호: 수식처럼 글자 취급(treatAsChar)하는 작은 그림
+      else if (r.img != null) segs.push([charId, picXml(iconIds.get(r.img), r.w, r.h, r.px[0], r.px[1])]);
       else segs.push([r.u ? S.underlineChar : charId, `<hp:t>${esc(r.t)}</hp:t>`]);
     }
     if (suffix) segs.push([charId, `<hp:t>${esc(suffix)}</hp:t>`]);
@@ -132,6 +134,15 @@ export async function buildExamHwpx({ JSZip, template, style: S, problems, loadI
     imgItems.push(`<opf:item id="${binId}" href="BinData/${binId}.${ext}" media-type="image/${ext === 'jpg' ? 'jpeg' : ext}" isEmbeded="1"/>`);
     return binId;
   };
+
+  // 문장 속 도형 기호 파일은 먼저 넣어 둔다 (같은 파일은 한 번만)
+  const iconIds = new Map();
+  for (const p of items) {
+    if (p.image) continue;
+    for (const r of [...(p.stemRuns || []), ...(p.choiceRuns || []).flat()]) {
+      if (r.img != null && !iconIds.has(r.img)) iconIds.set(r.img, await embedImage(r.img));
+    }
+  }
 
   // ---------- 문항 블록 ----------
   const choiceCell = (k, runs) => para(S.choicePara, richRuns(S.choiceChar, runs, `${MARK[k]} `));
