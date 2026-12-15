@@ -2346,8 +2346,10 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/220703_미적분-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/220703_미적분.pdf"
+   "status": "done",
+   "pdf": "inbox/220703_미적분.pdf",
+   "next_no": 23,
+   "finished_at": "2026-12-16"
   },
   {
    "id": "edu-2022-07-g3-calc",
