@@ -164,3 +164,6 @@
 - 2026-12-17T12:10+09:00 · kice-2023-09-geom 23–30 · 추가 6 · 확인 필요 2 (q26·q30 벡터로 원) · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
 - 2026-12-17T12:10+09:00 · kice-2023-09-stat 23–30 · 추가 7 · 확인 필요 1 (q26 원순열 범위) · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
 - 2026-12-17T12:10+09:00 · 실행 요약 · 시험지 6개 · 추가 101 · 확인 필요 5 (g1-q4, common-q11, geom-q26·q30, stat-q26) · 사용 한도 없음 · 걸린 시간 78분 · cloud
+- 2026-12-18T04:25+09:00 · edu-2022-10-g3-common 1–22 · 추가 22 · 확인 필요 0 · 수준: 전사 sonnet-low/sonnet-medium→sonnet-high(q21), 분류 opus-low, 오르빗 opus-low · cloud
+- 2026-12-18T04:25+09:00 · edu-2022-10-g3-calc 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
+- 2026-12-18T04:25+09:00 · edu-2022-10-g3-geom 23–30 · 추가 8 · 확인 필요 0 (기하 발췌 2차 자료) · 수준: 전사 sonnet-medium→sonnet-high(q28·q29), 분류 opus-medium, 오르빗 opus-medium · cloud

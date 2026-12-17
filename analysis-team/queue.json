@@ -2532,8 +2532,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/221003_미적분-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/221003_미적분.pdf"
+   "status": "done",
+   "pdf": "inbox/221003_미적분.pdf",
+   "finished_at": "2026-12-18T04:25+09:00"
   },
   {
    "id": "edu-2022-10-g3-calc",
@@ -2550,8 +2551,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/221003_미적분-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/221003_미적분.pdf"
+   "status": "done",
+   "pdf": "inbox/221003_미적분.pdf",
+   "finished_at": "2026-12-18T04:25+09:00"
   },
   {
    "id": "edu-2022-10-g3-geom",
@@ -2568,8 +2570,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/221003_기하-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/221003_기하.pdf"
+   "status": "done",
+   "pdf": "inbox/221003_기하.pdf",
+   "finished_at": "2026-12-18T04:25+09:00"
   },
   {
    "id": "edu-2022-10-g3-stat",
