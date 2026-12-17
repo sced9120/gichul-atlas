@@ -38,7 +38,7 @@ def main() -> int:
     ap.add_argument("--dpi", type=int, default=150)
     a = ap.parse_args()
     e = load_entry(a.id)
-    lo, hi = e["range"]
+    lo, hi = e.get("range") or [1, e["count"]]
     work = ROOT / "analysis-team/work" / a.id
     res = preprocess.run(str(ROOT / e["pdf"]), work / "pre", str(ROOT / e["answer_key"]) if e.get("answer_key") else None,
                          lo, hi, a.dpi, e.get("subject"))
