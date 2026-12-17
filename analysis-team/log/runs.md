@@ -157,3 +157,4 @@
 - 2026-12-16T04:00+09:00 · edu-2022-07-g3-geom 23–30 · 추가 7 · 확인 필요 1 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
 - 2026-12-16T04:00+09:00 · edu-2022-07-g3-stat 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
 - 2026-12-16T04:20+09:00 · 실행 요약 · 시험지 6개 · 추가 61 · 확인 필요 1 (edu-2022-07-g3-geom-q25: 벡터로 원의 방정식, 선생님 판단) · 사용 한도 없음 · cloud
+- 2026-12-17T11:25+09:00 · edu-2022-09-g1 1–30 · 추가 29 · 확인 필요 1 (q4 두 점 사이의 거리, 성취기준 없음) · 수준: 전사 sonnet-low(1–11)/sonnet-medium(12–30), 분류 opus-low(1–22)/opus-medium(23–30), 오르빗 opus-low/opus-medium · cloud

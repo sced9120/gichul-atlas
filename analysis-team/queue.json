@@ -2422,8 +2422,9 @@
    "grade": "고1",
    "curriculum": "2015",
    "answer_key": "inbox/220901-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/220901.pdf"
+   "status": "done",
+   "pdf": "inbox/220901.pdf",
+   "finished_at": "2026-12-17T11:20+09:00"
   },
   {
    "id": "edu-2022-09-g2",
