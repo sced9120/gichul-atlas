@@ -2437,8 +2437,9 @@
    "grade": "고2",
    "curriculum": "2015",
    "answer_key": "inbox/220902-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/220902.pdf"
+   "status": "done",
+   "pdf": "inbox/220902.pdf",
+   "finished_at": "2026-12-17T11:45+09:00"
   },
   {
    "id": "kice-2023-09-common",
