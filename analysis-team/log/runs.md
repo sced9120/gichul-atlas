@@ -167,3 +167,5 @@
 - 2026-12-18T04:25+09:00 · edu-2022-10-g3-common 1–22 · 추가 22 · 확인 필요 0 · 수준: 전사 sonnet-low/sonnet-medium→sonnet-high(q21), 분류 opus-low, 오르빗 opus-low · cloud
 - 2026-12-18T04:25+09:00 · edu-2022-10-g3-calc 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
 - 2026-12-18T04:25+09:00 · edu-2022-10-g3-geom 23–30 · 추가 8 · 확인 필요 0 (기하 발췌 2차 자료) · 수준: 전사 sonnet-medium→sonnet-high(q28·q29), 분류 opus-medium, 오르빗 opus-medium · cloud
+- 2026-12-18T05:10+09:00 · edu-2022-10-g3-stat 23–30 · 추가 7 · 확인 필요 1 (q27 분류 판정 충돌) · 수준: 전사 sonnet-medium, 분류 opus-medium→opus-high(q27), 오르빗 opus-medium/opus-low · cloud
+- 2026-12-18T05:10+09:00 · edu-2022-11-g1 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/sonnet-medium, 분류 opus-low/opus-medium, 오르빗 opus-low/opus-medium · cloud
