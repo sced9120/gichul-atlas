@@ -72630,5 +72630,283 @@
   "stem": "최고차항의 계수가 $1$인 삼차함수 $f(x)$와 실수 전체의 집합에서 연속인 함수 $g(x)$가 다음 조건을 만족시킬 때, $f(4)$의 값을 구하시오.\n(가) 모든 실수 $x$에 대하여 $f(x)=f(1)+(x-1)f'(g(x))$이다.\n(나) 함수 $g(x)$의 최솟값은 $\\frac{5}{2}$이다.\n(다) $f(0)=-3$, $f(g(1))=6$",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-11-calc-q23",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 11,
+   "grade": "고3",
+   "no": 23,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-01]",
+   "[12미적Ⅰ-01-02]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "로그함수의 극한",
+   "분모의 유리화"
+  ],
+  "stem": "$\\displaystyle\\lim_{x \\to 0} \\frac{\\ln(x+1)}{\\sqrt{x+4}-2}$ 의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-11-calc-q24",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 11,
+   "grade": "고3",
+   "no": 24,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "적분법",
+  "standards": [
+   "[12미적Ⅱ-03-04]",
+   "[12미적Ⅱ-03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "정적분과 급수의 합",
+   "무리함수의 정적분"
+  ],
+  "stem": "$\\displaystyle\\lim_{n \\to \\infty} \\frac{1}{n} \\sum_{k=1}^{n} \\sqrt{1+\\frac{3k}{n}}$ 의 값은?",
+  "choices": [
+   "$\\frac{4}{3}$",
+   "$\\frac{13}{9}$",
+   "$\\frac{14}{9}$",
+   "$\\frac{5}{3}$",
+   "$\\frac{16}{9}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-11-calc-q25",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 11,
+   "grade": "고3",
+   "no": 25,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-03]",
+   "[12미적Ⅱ-01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "등비수열의 극한",
+   "수열의 극한의 성질"
+  ],
+  "stem": "등비수열 $\\{a_n\\}$ 에 대하여 $\\displaystyle\\lim_{n \\to \\infty} \\frac{a_n+1}{3^n+2^{2n-1}}=3$ 일 때, $a_2$ 의 값은?",
+  "choices": [
+   "$16$",
+   "$18$",
+   "$20$",
+   "$22$",
+   "$24$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-11-calc-q26",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 11,
+   "grade": "고3",
+   "no": 26,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "적분법",
+  "standards": [
+   "[12미적Ⅱ-03-06]",
+   "[12미적Ⅱ-03-02]",
+   "[12미적Ⅱ-03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "입체도형의 부피",
+   "삼각함수의 정적분",
+   "치환적분법"
+  ],
+  "stem": "그림과 같이 곡선 $y=\\sqrt{\\sec^2 x+\\tan x}$ $\\left(0 \\le x \\le \\frac{\\pi}{3}\\right)$ 와 $x$ 축, $y$ 축 및 직선 $x=\\frac{\\pi}{3}$ 로 둘러싸인 부분을 밑면으로 하는 입체도형이 있다. 이 입체도형을 $x$ 축에 수직인 평면으로 자른 단면이 모두 정사각형일 때, 이 입체도형의 부피는?",
+  "choices": [
+   "$\\frac{\\sqrt{3}}{2}+\\frac{\\ln 2}{2}$",
+   "$\\frac{\\sqrt{3}}{2}+\\ln 2$",
+   "$\\sqrt{3}+\\frac{\\ln 2}{2}$",
+   "$\\sqrt{3}+\\ln 2$",
+   "$\\sqrt{3}+2\\ln 2$"
+  ],
+  "figure": "images/kice-2023-11-calc-q26-fig.png",
+  "figureWidthMm": 63,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-11-calc-q27",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 11,
+   "grade": "고3",
+   "no": 27,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-05]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "등비급수의 활용",
+   "닮음비"
+  ],
+  "stem": "그림과 같이 중심이 $\\mathrm{O}$, 반지름의 길이가 $1$ 이고 중심각의 크기가 $\\frac{\\pi}{2}$ 인 부채꼴 $\\mathrm{OA_1B_1}$ 이 있다. 호 $\\mathrm{A_1B_1}$ 위에 점 $\\mathrm{P_1}$, 선분 $\\mathrm{OA_1}$ 위에 점 $\\mathrm{C_1}$, 선분 $\\mathrm{OB_1}$ 위에 점 $\\mathrm{D_1}$ 을 사각형 $\\mathrm{OC_1P_1D_1}$ 이 $\\overline{\\mathrm{OC_1}} : \\overline{\\mathrm{OD_1}} = 3 : 4$ 인 직사각형이 되도록 잡는다. 부채꼴 $\\mathrm{OA_1B_1}$ 의 내부에 점 $\\mathrm{Q_1}$ 을 $\\overline{\\mathrm{P_1Q_1}}=\\overline{\\mathrm{A_1Q_1}}$, $\\angle \\mathrm{P_1Q_1A_1}=\\frac{\\pi}{2}$ 가 되도록 잡고, 이등변삼각형 $\\mathrm{P_1Q_1A_1}$ 에 색칠하여 얻은 그림을 $R_1$ 이라 하자.\n그림 $R_1$ 에서 선분 $\\mathrm{OA_1}$ 위의 점 $\\mathrm{A_2}$ 와 선분 $\\mathrm{OB_1}$ 위의 점 $\\mathrm{B_2}$ 를 $\\overline{\\mathrm{OQ_1}}=\\overline{\\mathrm{OA_2}}=\\overline{\\mathrm{OB_2}}$ 가 되도록 잡고, 중심이 $\\mathrm{O}$, 반지름의 길이가 $\\overline{\\mathrm{OQ_1}}$, 중심각의 크기가 $\\frac{\\pi}{2}$ 인 부채꼴 $\\mathrm{OA_2B_2}$ 를 그린다. 그림 $R_1$ 을 얻은 것과 같은 방법으로 네 점 $\\mathrm{P_2}$, $\\mathrm{C_2}$, $\\mathrm{D_2}$, $\\mathrm{Q_2}$ 를 잡고, 이등변삼각형 $\\mathrm{P_2Q_2A_2}$ 에 색칠하여 얻은 그림을 $R_2$ 라 하자. 이와 같은 과정을 계속하여 $n$ 번째 얻은 그림 $R_n$ 에 색칠되어 있는 부분의 넓이를 $S_n$ 이라 할 때, $\\displaystyle\\lim_{n \\to \\infty} S_n$ 의 값은?",
+  "choices": [
+   "$\\frac{9}{40}$",
+   "$\\frac{1}{4}$",
+   "$\\frac{11}{40}$",
+   "$\\frac{3}{10}$",
+   "$\\frac{13}{40}$"
+  ],
+  "figure": "images/kice-2023-11-calc-q27-fig.png",
+  "figureWidthMm": 47,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-11-calc-q28",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 11,
+   "grade": "고3",
+   "no": 28,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "삼각함수의 극한",
+   "도형과 삼각함수"
+  ],
+  "stem": "그림과 같이 중심이 $\\mathrm{O}$ 이고 길이가 $2$ 인 선분 $\\mathrm{AB}$ 를 지름으로 하는 반원 위에 $\\angle \\mathrm{AOC}=\\frac{\\pi}{2}$ 인 점 $\\mathrm{C}$ 가 있다. 호 $\\mathrm{BC}$ 위에 점 $\\mathrm{P}$ 와 호 $\\mathrm{CA}$ 위에 점 $\\mathrm{Q}$ 를 $\\overline{\\mathrm{PB}}=\\overline{\\mathrm{QC}}$ 가 되도록 잡고, 선분 $\\mathrm{AP}$ 위에 점 $\\mathrm{R}$ 를 $\\angle \\mathrm{CQR}=\\frac{\\pi}{2}$ 가 되도록 잡는다. 선분 $\\mathrm{AP}$ 와 선분 $\\mathrm{CO}$ 의 교점을 $\\mathrm{S}$ 라 하자. $\\angle \\mathrm{PAB}=\\theta$ 일 때, 삼각형 $\\mathrm{POB}$ 의 넓이를 $f(\\theta)$, 사각형 $\\mathrm{CQRS}$ 의 넓이를 $g(\\theta)$ 라 하자. $\\displaystyle\\lim_{\\theta \\to 0+} \\frac{3f(\\theta)-2g(\\theta)}{\\theta^2}$ 의 값은? (단, $0<\\theta<\\frac{\\pi}{4}$)",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "figure": "images/kice-2023-11-calc-q28-fig.png",
+  "figureWidthMm": 69,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-11-calc-q29",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 11,
+   "grade": "고3",
+   "no": 29,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "적분법",
+  "standards": [
+   "[12미적Ⅱ-03-01]",
+   "[12미적Ⅱ-03-05]",
+   "[12미적Ⅱ-02-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 26,
+  "concepts": [
+   "역함수의 정적분",
+   "지수함수의 정적분",
+   "지수함수의 극한"
+  ],
+  "stem": "세 상수 $a$, $b$, $c$ 에 대하여 함수 $f(x)=ae^{2x}+be^x+c$ 가 다음 조건을 만족시킨다.\n(가) $\\displaystyle\\lim_{x \\to -\\infty} \\frac{f(x)+6}{e^x}=1$\n(나) $f(\\ln 2)=0$\n함수 $f(x)$ 의 역함수를 $g(x)$ 라 할 때, $\\displaystyle\\int_0^{14} g(x)\\,dx=p+q\\ln 2$ 이다. $p+q$ 의 값을 구하시오. (단, $p$, $q$ 는 유리수이고, $\\ln 2$ 는 무리수이다.)",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-11-calc-q30",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 11,
+   "grade": "고3",
+   "no": 30,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-05]",
+   "[12미적Ⅱ-02-10]",
+   "[12미적Ⅱ-02-09]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 31,
+  "concepts": [
+   "합성함수의 미분",
+   "극대와 극소",
+   "방정식의 실근의 개수"
+  ],
+  "stem": "최고차항의 계수가 양수인 삼차함수 $f(x)$ 와 함수 $g(x)=e^{\\sin \\pi x}-1$ 에 대하여 실수 전체의 집합에서 정의된 합성함수 $h(x)=g(f(x))$ 가 다음 조건을 만족시킨다.\n(가) 함수 $h(x)$ 는 $x=0$ 에서 극댓값 $0$ 을 갖는다.\n(나) 열린구간 $(0, 3)$ 에서 방정식 $h(x)=1$ 의 서로 다른 실근의 개수는 $7$ 이다.\n$f(3)=\\frac{1}{2}$, $f'(3)=0$ 일 때, $f(2)=\\frac{q}{p}$ 이다. $p+q$ 의 값을 구하시오. (단, $p$ 와 $q$ 는 서로소인 자연수이다.)",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
