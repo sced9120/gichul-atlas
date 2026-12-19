@@ -70951,5 +70951,970 @@
   "figure": "images/edu-2022-11-g1-q30-fig.png",
   "figureWidthMm": 60,
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q1",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 1
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-03]",
+   "[12대수01-02]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "유리수 지수",
+   "지수법칙"
+  ],
+  "stem": "$2^{\\frac{7}{3}} \\times 16^{\\frac{2}{3}}$ 의 값은?",
+  "choices": [
+   "4",
+   "8",
+   "16",
+   "32",
+   "64"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q2",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 2
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-02]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "등차수열의 일반항"
+  ],
+  "stem": "공차가 3인 등차수열 $\\{a_n\\}$ 에 대하여 $a_7 - a_2$ 의 값은?",
+  "choices": [
+   "6",
+   "9",
+   "12",
+   "15",
+   "18"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q3",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 3
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-04]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "로그의 성질",
+   "밑의 변환"
+  ],
+  "stem": "$\\log_{81} 12 - \\log_{81} 4$ 의 값은?",
+  "choices": [
+   "$\\frac{1}{8}$",
+   "$\\frac{1}{4}$",
+   "$\\frac{3}{8}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{5}{8}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q4",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 4
+  },
+  "subject": "미적분I",
+  "unit": "함수의 극한과 연속",
+  "standards": [
+   "[12미적Ⅰ-01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "함수의 극한의 대소 관계",
+   "극한의 성질"
+  ],
+  "stem": "함수 $f(x)$ 가 모든 실수 $x$ 에 대하여\n$2x+1 \\le f(x) \\le (x+1)^2$\n을 만족시킬 때, $\\lim_{x \\to 0} (x+5)f(x)$ 의 값은?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q5",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 5
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "삼각방정식",
+   "코사인함수의 그래프"
+  ],
+  "stem": "$0 \\le x \\le 3\\pi$ 일 때, 방정식 $\\sqrt{2}\\cos x - 1 = 0$ 의 모든 해의 합은?",
+  "choices": [
+   "$\\frac{15}{4}\\pi$",
+   "$4\\pi$",
+   "$\\frac{17}{4}\\pi$",
+   "$\\frac{9}{2}\\pi$",
+   "$\\frac{19}{4}\\pi$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q6",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 6
+  },
+  "subject": "미적분I",
+  "unit": "함수의 극한과 연속",
+  "standards": [
+   "[12미적Ⅰ-01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "∞/∞ 꼴 극한",
+   "극한의 성질"
+  ],
+  "stem": "함수 $f(x)$ 에 대하여 $\\lim_{x \\to \\infty} \\frac{f(x)}{x} = 3$ 일 때, $\\lim_{x \\to \\infty} \\frac{2x^2-1}{\\{f(x)\\}^2+3x^2}$ 의 값은?",
+  "choices": [
+   "$\\frac{1}{6}$",
+   "$\\frac{1}{3}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{2}{3}$",
+   "$\\frac{5}{6}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q7",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 7
+  },
+  "subject": "미적분I",
+  "unit": "함수의 극한과 연속",
+  "standards": [
+   "[12미적Ⅰ-01-01]",
+   "[12미적Ⅰ-01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "좌극한과 우극한",
+   "극한값의 존재"
+  ],
+  "stem": "두 함수 $y=f(x)$, $y=g(x)$ 의 그래프가 그림과 같다.\n$\\lim_{x \\to 0} \\{f(x)+kg(x)\\}$ 의 값이 존재할 때, 상수 $k$ 의 값은?",
+  "choices": [
+   "$\\frac{1}{2}$",
+   "1",
+   "$\\frac{3}{2}$",
+   "2",
+   "$\\frac{5}{2}$"
+  ],
+  "figure": "images/edu-2022-11-g2-q7-fig.png",
+  "figureWidthMm": 70,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q8",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 8
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-07]",
+   "[12대수01-08]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "로그함수의 최대·최소",
+   "로그함수의 증가·감소"
+  ],
+  "stem": "함수 $f(x)=\\log_a(3x+1)+2$ 가 닫힌구간 $[0, 5]$ 에서 최솟값 $\\frac{2}{3}$ 를 가질 때, $a$ 의 값은? (단, $a$ 는 1이 아닌 양의 상수이다.)",
+  "choices": [
+   "$\\frac{1}{32}$",
+   "$\\frac{1}{8}$",
+   "$\\frac{1}{2}$",
+   "2",
+   "8"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q9",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 9
+  },
+  "subject": "미적분I",
+  "unit": "함수의 극한과 연속",
+  "standards": [
+   "[12미적Ⅰ-01-03]",
+   "[12미적Ⅰ-01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "함수의 연속",
+   "0/0 꼴 극한"
+  ],
+  "stem": "실수 전체의 집합에서 연속인 함수 $f(x)$ 가 모든 실수 $x$ 에 대하여\n$(x-1)f(x)=\\sqrt{x^2+3}+a$\n를 만족시킬 때, $f(1)$ 의 값은? (단, $a$ 는 상수이다.)",
+  "choices": [
+   "$\\frac{1}{4}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{3}{4}$",
+   "1",
+   "$\\frac{5}{4}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q10",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 10
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-01]",
+   "[12미적Ⅰ-02-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "평균변화율",
+   "미분계수"
+  ],
+  "stem": "최고차항의 계수가 1인 이차함수 $f(x)$ 에서 $x$ 의 값이 0에서 6까지 변할 때의 평균변화율이 0일 때, $f'(4)$ 의 값은?",
+  "choices": [
+   "2",
+   "4",
+   "6",
+   "8",
+   "10"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q11",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 11
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-01]",
+   "[12미적Ⅰ-01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "미분계수의 정의",
+   "극한의 성질"
+  ],
+  "stem": "다항함수 $f(x)$ 에 대하여 $\\lim_{h \\to 0} \\frac{f(1+h)-f(1-h)}{h} = 6$ 일 때,\n$\\lim_{x \\to 1} \\frac{f(x^3)-f(1)}{x-1}$ 의 값은?",
+  "choices": [
+   "9",
+   "11",
+   "13",
+   "15",
+   "17"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q12",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 12
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "합의 기호 Σ의 성질"
+  ],
+  "stem": "수열 $\\{a_n\\}$에 대하여 $a_1=1$, $a_{10}=4$이고\n$\\displaystyle\\sum_{k=1}^{9}(a_k+a_{k+1})=25$일 때, $\\displaystyle\\sum_{k=1}^{10}a_k$의 값은?",
+  "choices": [
+   "11",
+   "12",
+   "13",
+   "14",
+   "15"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q13",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 13
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]",
+   "[12대수02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "동경과 일반각",
+   "삼각함수의 정의"
+  ],
+  "stem": "좌표평면 위에 두 점 $\\mathrm{P}(a, b)$, $\\mathrm{Q}(a^2, -2b^2)$ $(a>0, b>0)$이 있다. 두 동경 $\\mathrm{OP}$, $\\mathrm{OQ}$가 나타내는 각의 크기를 각각 $\\theta_1$, $\\theta_2$라 하자. $\\tan\\theta_1+\\tan\\theta_2=0$일 때, $\\sin\\theta_1$의 값은? (단, $\\mathrm{O}$는 원점이고, $x$축의 양의 방향을 시초선으로 한다.)",
+  "choices": [
+   "$\\frac{2}{5}$",
+   "$\\frac{\\sqrt{5}}{5}$",
+   "$\\frac{\\sqrt{6}}{5}$",
+   "$\\frac{\\sqrt{7}}{5}$",
+   "$\\frac{2\\sqrt{2}}{5}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q14",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 14
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-06]",
+   "[12대수03-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "수열의 귀납적 정의",
+   "수열의 합"
+  ],
+  "stem": "첫째항이 $1$인 수열 $\\{a_n\\}$이 모든 자연수 $n$에 대하여\n$a_{n+1}=\\begin{cases} a_n-4 & (a_n\\geq 0) \\\\ a_n^{\\,2} & (a_n<0) \\end{cases}$\n일 때, $\\displaystyle\\sum_{k=1}^{22}a_k$의 값은?",
+  "choices": [
+   "50",
+   "54",
+   "58",
+   "62",
+   "66"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q15",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 15
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-03]",
+   "[12대수03-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "등비수열의 합",
+   "등비수열의 일반항"
+  ],
+  "stem": "모든 항이 실수인 등비수열 $\\{a_n\\}$에 대하여\n$\\displaystyle\\sum_{k=1}^{20}a_k+\\sum_{k=1}^{10}a_{2k}=0$\n이 성립한다. $a_3+a_4=3$일 때, $a_1$의 값은?",
+  "choices": [
+   "12",
+   "16",
+   "20",
+   "24",
+   "28"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q16",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 16
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "삼각함수의 성질",
+   "sin²+cos²=1"
+  ],
+  "stem": "$3\\sin^2\\left(\\theta+\\frac{2}{3}\\pi\\right)=8\\sin\\left(\\theta+\\frac{\\pi}{6}\\right)$일 때, $\\cos\\left(\\theta-\\frac{\\pi}{3}\\right)$의 값은?",
+  "choices": [
+   "$\\frac{1}{6}$",
+   "$\\frac{1}{5}$",
+   "$\\frac{1}{4}$",
+   "$\\frac{1}{3}$",
+   "$\\frac{1}{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q17",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 17
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-04]",
+   "[12미적Ⅰ-01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "곱의 미분법",
+   "극한의 성질"
+  ],
+  "stem": "다항함수 $f(x)$에 대하여 함수 $g(x)$를\n$g(x)=(x^2-2x+2)f(x)$\n라 하자. $\\displaystyle\\lim_{x\\to 2}\\frac{g(x)-1}{2f(x)-1}=-2$일 때, $g'(2)$의 값은?",
+  "choices": [
+   "$\\frac{1}{3}$",
+   "$\\frac{2}{3}$",
+   "$1$",
+   "$\\frac{4}{3}$",
+   "$\\frac{5}{3}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q18",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 18
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-04]",
+   "[12대수01-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "로그의 성질",
+   "지수법칙"
+  ],
+  "stem": "$1$이 아닌 양의 실수 전체의 집합에서 정의된 함수 $f(x)$를\n$f(x)=2^{\\frac{1}{\\log_2 x}}$ 이라 하자.\n다음은 방정식 $8\\times f(f(x))=f(x^2)$의 모든 해의 곱을 구하는 과정이다.\n\n$x\\neq 1$인 모든 양의 실수 $x$에 대하여\n$f(f(x))=2^{\\frac{1}{\\log_2 f(x)}}$ 에서\n$8\\times f(f(x))=2^{\\left(\\text{(가)}+\\frac{1}{\\log_2 f(x)}\\right)}$이고,\n$f(x)=2^{\\frac{1}{\\log_2 x}}$ 에서 $\\log_2 f(x)=\\dfrac{1}{\\text{(나)}}$ 이다.\n방정식 $8\\times f(f(x))=f(x^2)$에서\n$2^{\\left(\\text{(가)}+\\text{(나)}\\right)}=2^{\\frac{1}{2\\log_2 x}}$\n$\\text{(가)}+\\text{(나)}=\\dfrac{1}{2\\log_2 x}$\n그러므로 방정식 $8\\times f(f(x))=f(x^2)$의 모든 해는\n방정식 $\\left(\\text{(가)}+\\text{(나)}\\right)\\times 2\\log_2 x=1$의\n모든 해와 같다.\n따라서 방정식 $8\\times f(f(x))=f(x^2)$의 모든 해의 곱은\n(다) 이다.\n\n위의 (가), (다)에 알맞은 수를 각각 $p$, $q$라 하고, (나)에 알맞은 식을 $g(x)$라 할 때, $p\\times q\\times g(4)$의 값은?",
+  "choices": [
+   "$\\frac{1}{4}$",
+   "$\\frac{3}{8}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{5}{8}$",
+   "$\\frac{3}{4}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q19",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 19
+  },
+  "subject": "미적분I",
+  "unit": "함수의 극한과 연속",
+  "standards": [
+   "[12미적Ⅰ-01-03]",
+   "[10공수2-01-05]",
+   "[10공수2-01-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "함수의 불연속",
+   "원과 직선의 위치 관계",
+   "점과 직선 사이의 거리"
+  ],
+  "stem": "두 집합\n$A=\\{(x, y)\\mid x^2+y^2=5, y\\geq 0\\}$, $B=\\{(x, y)\\mid y=2|x|\\}$\n에 대하여 좌표평면에서 집합 $A\\cup B$가 나타내는 도형을 $S$라 하자. 양의 실수 $m$에 대하여 직선 $y=m(x+5)$가 도형 $S$와 만나는 점의 개수를 $f(m)$이라 할 때, 열린구간 $(0, \\infty)$에서 함수 $f(m)$은 $m=\\alpha_1$, $m=\\alpha_2$, $m=\\alpha_3$에서만 불연속이다. $\\alpha_1+\\alpha_2+\\alpha_3$의 값은?",
+  "choices": [
+   "$\\frac{17}{6}$",
+   "$3$",
+   "$\\frac{19}{6}$",
+   "$\\frac{10}{3}$",
+   "$\\frac{7}{2}$"
+  ],
+  "figure": "images/edu-2022-11-g2-q19-fig.png",
+  "figureWidthMm": 57,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q20",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 20
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "사인법칙",
+   "코사인법칙",
+   "원주각"
+  ],
+  "stem": "반지름의 길이가 $\\sqrt{3}$인 원 $C$에 내접하는 삼각형 $\\mathrm{ABC}$에 대하여 $\\angle \\mathrm{BAC}$의 이등분선이 원 $C$와 만나는 점 중 $\\mathrm{A}$가 아닌 점을 $\\mathrm{D}$라 하고, 두 선분 $\\mathrm{BC}$, $\\mathrm{AD}$의 교점을 $\\mathrm{E}$라 하자. $\\overline{\\mathrm{BD}}=\\sqrt{3}$일 때, <보기>에서 옳은 것만을 있는 대로 고른 것은?\n<보기>\nㄱ. $\\sin(\\angle \\mathrm{DBE})=\\dfrac{1}{2}$\nㄴ. $\\overline{\\mathrm{AB}}^{\\,2}+\\overline{\\mathrm{AC}}^{\\,2}=\\overline{\\mathrm{AB}}\\times\\overline{\\mathrm{AC}}+9$\nㄷ. 삼각형 $\\mathrm{ABC}$의 넓이가 삼각형 $\\mathrm{BDE}$의 넓이의 $4$배가 되도록 하는 모든 $\\overline{\\mathrm{BE}}$의 값의 합은 $\\dfrac{9}{4}$이다.",
+  "choices": [
+   "ㄱ",
+   "ㄷ",
+   "ㄱ, ㄴ",
+   "ㄴ, ㄷ",
+   "ㄱ, ㄴ, ㄷ"
+  ],
+  "figure": "images/edu-2022-11-g2-q20-fig.png",
+  "figureWidthMm": 47,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q21",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 21
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "등차수열의 합",
+   "등차수열의 일반항"
+  ],
+  "stem": "공차가 음수인 등차수열 $\\{a_n\\}$이 다음 조건을 만족시킬 때, 모든 $a_1$의 값의 합은?\n\n$|a_m|=2|a_{m+2}|$이면서\n$S_m$, $S_{m+1}$, $S_{m+2}$ 중에서 가장 큰 값이 $460$이고\n가장 작은 값이 $450$이 되도록 하는 자연수 $m$이 존재한다.\n(단, $S_n$은 수열 $\\{a_n\\}$의 첫째항부터 제 $n$항까지의 합이다.)",
+  "choices": [
+   "144",
+   "148",
+   "152",
+   "156",
+   "160"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q22",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 22
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-03]",
+   "[12미적Ⅰ-02-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 7,
+  "concepts": [
+   "다항함수의 도함수",
+   "미분계수"
+  ],
+  "stem": "함수 $f(x)=x^3-5x+8$에 대하여 $f'(2)$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 23
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 18,
+  "concepts": [
+   "등비수열의 일반항",
+   "등비중항의 성질"
+  ],
+  "stem": "등비수열 $\\{a_n\\}$에 대하여 $a_2=2$, $a_6=9$일 때, $a_3 \\times a_5$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 24
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-07]",
+   "[12대수01-06]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 14,
+  "concepts": [
+   "지수함수의 그래프의 평행이동",
+   "지수함수와 로그함수의 역함수 관계"
+  ],
+  "stem": "함수 $y=2^x$의 그래프를 $x$축의 방향으로 $a$만큼, $y$축의 방향으로 $3$만큼 평행이동한 그래프가 함수 $y=\\log_2 (4x-b)$의 그래프와 직선 $y=x$에 대하여 대칭일 때, $a+b$의 값을 구하시오. (단, $a$와 $b$는 상수이다.)",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 25
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 6,
+  "concepts": [
+   "호도법",
+   "부채꼴의 호의 길이와 넓이"
+  ],
+  "stem": "선분 AB를 지름으로 하는 반원의 호 AB 위에 점 C가 있다. 선분 AB의 중점을 O라 할 때, 호 AC의 길이가 $\\pi$이고 부채꼴 OBC의 넓이가 $15\\pi$이다. 선분 OA의 길이를 구하시오. (단, 점 C는 점 A도 아니고 점 B도 아니다.)",
+  "choices": [],
+  "figure": "images/edu-2022-11-g2-q25-fig.png",
+  "figureWidthMm": 48,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 26
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-04]",
+   "[12대수03-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 358,
+  "concepts": [
+   "수열의 합과 일반항의 관계",
+   "합의 기호 Σ의 성질",
+   "자연수의 거듭제곱의 합"
+  ],
+  "stem": "수열 $\\{a_n\\}$의 첫째항부터 제$n$항까지의 합을 $S_n$이라 하자. 모든 자연수 $n$에 대하여 $S_n=\\frac{n}{2n+1}$ 일 때, $\\sum_{k=1}^{6} \\frac{1}{a_k}$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 27
+  },
+  "subject": "미적분I",
+  "unit": "함수의 극한과 연속",
+  "standards": [
+   "[12미적Ⅰ-01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 25,
+  "concepts": [
+   "함수의 극한의 성질",
+   "미정계수의 결정"
+  ],
+  "stem": "일차함수 $f(x)$와 최고차항의 계수가 $1$인 이차함수 $g(x)$에 대하여\n$\\lim_{x \\to -3} \\frac{f(x)g(x)}{(x+3)^2}=4$, $\\lim_{x \\to -3} \\frac{f(x)+g(x)}{x+3}=-4$\n일 때, $g(2)-f(2)$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 28
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 13,
+  "concepts": [
+   "사인함수의 그래프",
+   "삼각함수의 주기와 최댓값·최솟값"
+  ],
+  "stem": "자연수 $n$에 대하여 닫힌구간 $[0, n]$에서 함수 $y=2\\sin \\left\\{\\frac{\\pi}{6}(x+1)\\right\\}$의 최댓값을 $f(n)$, 최솟값을 $g(n)$이라 할 때, 부등식 $2<f(n)-g(n)<4$를 만족시키는 모든 $n$의 값의 합을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 29
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-02]",
+   "[12미적Ⅰ-02-04]",
+   "[12미적Ⅰ-01-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 11,
+  "concepts": [
+   "함수의 미분가능성",
+   "곱의 미분법",
+   "절댓값을 포함한 함수"
+  ],
+  "stem": "두 자연수 $a$, $b$에 대하여 두 함수 $f(x)$, $g(x)$를\n$f(x)=\\begin{cases} x+5 & (x<5) \\\\ |2x-a| & (x \\geq 5) \\end{cases}$,\n$g(x)=(x-5)(x-b)$\n라 하자. 함수 $f(x)g(x)$가 실수 전체의 집합에서 미분가능하도록 하는 $a$, $b$의 모든 순서쌍 $(a, b)$의 개수를 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2022-11-g2-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 11,
+   "grade": "고2",
+   "no": 30
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-07]",
+   "[12대수01-08]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 4,
+  "concepts": [
+   "지수함수의 그래프",
+   "절댓값 함수의 그래프와 직선의 교점"
+  ],
+  "stem": "양의 실수 $a$에 대하여 함수 $f(x)$를\n$f(x)=\\begin{cases} 2^x+2^{-a}-2 & (x<a) \\\\ 2^{-x}+2^a-2 & (x \\geq a) \\end{cases}$\n라 할 때, 함수 $f(x)$가 다음 조건을 만족시키도록 하는 $a$의 최댓값을 $M$, 최솟값을 $m$이라 하자.\n\n함수 $y=|f(x)|$의 그래프와 직선 $y=k$가 서로 다른 두 점에서 만나도록 하는 양수 $k$는 오직 하나뿐이다.\n\n$2^{M+m}=p+\\sqrt{q}$일 때, $p+q$의 값을 구하시오. (단, $p$와 $q$는 자연수이다.)",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
