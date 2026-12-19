@@ -73458,5 +73458,918 @@
   "stem": "집합 $X=\\{x\\mid x$ 는 10 이하의 자연수$\\}$ 에 대하여 다음 조건을 만족시키는 함수 $f:X\\to X$ 의 개수를 구하시오.\n(가) 9 이하의 모든 자연수 $x$ 에 대하여 $f(x)\\leq f(x+1)$ 이다.\n(나) $1\\leq x\\leq 5$ 일 때 $f(x)\\leq x$ 이고, $6\\leq x\\leq 10$ 일 때 $f(x)\\geq x$ 이다.\n(다) $f(6)=f(5)+6$",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q1",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 1
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수01-10]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "근호를 포함한 식의 계산"
+  ],
+  "stem": "$\\sqrt{\\dfrac{12}{5}} \\times \\sqrt{\\dfrac{5}{3}}$ 의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q2",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 2
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수02-19]",
+   "[9수02-09]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "곱셈 공식",
+   "다항식의 덧셈과 뺄셈"
+  ],
+  "stem": "다항식 $(2x+1)^2-(2x^2+x-1)$ 의 일차항의 계수는?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q3",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 3
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-16]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "삼각비"
+  ],
+  "stem": "그림과 같이 $\\overline{\\mathrm{AC}}=8\\sqrt{3}$, $\\angle \\mathrm{A}=30^\\circ$, $\\angle \\mathrm{B}=90^\\circ$ 인 직각삼각형 ABC에서 선분 AB의 길이는?",
+  "choices": [
+   "$9$",
+   "$10$",
+   "$11$",
+   "$12$",
+   "$13$"
+  ],
+  "figure": "images/edu-2023-03-g1-q3-fig.png",
+  "figureWidthMm": 46,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q4",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 4
+  },
+  "subject": "중학교",
+  "unit": "함수",
+  "standards": [
+   "[9수02-16]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "일차함수의 그래프",
+   "y절편"
+  ],
+  "stem": "좌표평면 위의 두 점 $(1,\\,-1)$, $(2,\\,1)$ 을 지나는 직선의 $y$절편은?",
+  "choices": [
+   "$-3$",
+   "$-2$",
+   "$-1$",
+   "$0$",
+   "$1$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q5",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 5
+  },
+  "subject": "중학교",
+  "unit": "확률과 통계",
+  "standards": [
+   "[9수04-09]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "산점도",
+   "상관관계"
+  ],
+  "stem": "어느 회사가 위치한 지역의 일일 최저 기온($^\\circ$C)과 이 회사의 일일 난방비(원)를 $30$일 동안 조사한 결과, 일일 최저 기온이 높을수록 일일 난방비가 감소한다고 한다. 일일 최저 기온을 $x\\,^\\circ$C, 일일 난방비를 $y$원이라 할 때, $x$와 $y$ 사이의 상관관계를 나타낸 산점도로 가장 적절한 것은?",
+  "choices": [
+   "그림 (1)",
+   "그림 (2)",
+   "그림 (3)",
+   "그림 (4)",
+   "그림 (5)"
+  ],
+  "figure": "images/edu-2023-03-g1-q5-fig.png",
+  "figureWidthMm": 68,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q6",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 6
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-19]",
+   "[9수03-06]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "원주각",
+   "호의 길이와 중심각"
+  ],
+  "stem": "원 위의 두 점 A, B에 대하여 호 AB의 길이가 원의 둘레의 길이의 $\\dfrac{1}{5}$ 일 때, 호 AB에 대한 원주각의 크기는?",
+  "choices": [
+   "$36^\\circ$",
+   "$40^\\circ$",
+   "$44^\\circ$",
+   "$48^\\circ$",
+   "$52^\\circ$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q7",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 7
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-08]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "직육면체의 겉넓이와 부피"
+  ],
+  "stem": "한 변의 길이가 $2$인 정사각형을 밑면으로 하는 직육면체의 부피가 $12$일 때, 이 직육면체의 겉넓이는?",
+  "choices": [
+   "$24$",
+   "$26$",
+   "$28$",
+   "$30$",
+   "$32$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q8",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 8
+  },
+  "subject": "중학교",
+  "unit": "확률과 통계",
+  "standards": [
+   "[9수04-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "도수분포표"
+  ],
+  "stem": "다음은 어느 학급 학생 $25$명을 대상으로 키를 조사하여 나타낸 도수분포표이다.\n키($\\mathrm{cm}$) : 학생 수(명)\n$150$ 이상 ~ $160$ 미만 : $a$\n$160$ 이상 ~ $170$ 미만 : $8$\n$170$ 이상 ~ $180$ 미만 : $b$\n$180$ 이상 ~ $190$ 미만 : $6$\n합계 : $25$\n이 학생들 중에서 키가 $170\\mathrm{cm}$ 미만인 학생 수가 조사한 학생 수의 $40\\%$일 때, 키가 $170\\mathrm{cm}$ 이상 $180\\mathrm{cm}$ 미만인 학생 수는?",
+  "choices": [
+   "$7$",
+   "$8$",
+   "$9$",
+   "$10$",
+   "$11$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q9",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 9
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수02-13]",
+   "[9수02-18]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "연립일차방정식",
+   "일차방정식의 그래프"
+  ],
+  "stem": "두 일차방정식 $ax+2y-b=0$, $2ax+by-3=0$ 의 그래프의 교점의 좌표가 $(2,\\,1)$ 일 때, $a+b$ 의 값은? (단, $a$, $b$는 상수이다.)",
+  "choices": [
+   "$\\dfrac{3}{2}$",
+   "$2$",
+   "$\\dfrac{5}{2}$",
+   "$3$",
+   "$\\dfrac{7}{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q10",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 10
+  },
+  "subject": "중학교",
+  "unit": "함수",
+  "standards": [
+   "[9수02-22]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "이차함수의 그래프",
+   "삼각형의 넓이"
+  ],
+  "stem": "그림과 같이 제$1$사분면 위의 점 $\\mathrm{A}(a,\\,b)$ 는 이차함수 $y=x^2-3x+2$ 의 그래프 위에 있다. 이 이차함수의 그래프가 $y$축과 만나는 점 B에 대하여 삼각형 OAB의 넓이가 $4$일 때, $a+b$ 의 값은? (단, O는 원점이다.)",
+  "choices": [
+   "$7$",
+   "$8$",
+   "$9$",
+   "$10$",
+   "$11$"
+  ],
+  "figure": "images/edu-2023-03-g1-q10-fig.png",
+  "figureWidthMm": 35,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q11",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 11
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수02-12]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "일차부등식의 활용"
+  ],
+  "stem": "어느 학생이 집에서 출발하여 갈 때는 시속 $3\\mathrm{km}$로, 집으로 돌아올 때는 같은 경로를 시속 $4\\mathrm{km}$로 이동하려고 한다. 이동한 전체 시간이 $2$시간 이하가 되도록 할 때, 이 학생이 집에서 출발하여 집으로 돌아올 때까지 이동한 거리의 최댓값은?",
+  "choices": [
+   "$\\dfrac{45}{7}\\mathrm{km}$",
+   "$\\dfrac{48}{7}\\mathrm{km}$",
+   "$\\dfrac{51}{7}\\mathrm{km}$",
+   "$\\dfrac{54}{7}\\mathrm{km}$",
+   "$\\dfrac{57}{7}\\mathrm{km}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q12",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 12
+  },
+  "subject": "중학교",
+  "unit": "함수",
+  "standards": [
+   "[9수02-22]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "이차함수의 대칭축"
+  ],
+  "stem": "이차함수 $y=f(x)$의 그래프 위의 서로 다른 네 점 A$(1, 1)$, B$(8, 1)$, C$(6, 4)$, D$(a, b)$에 대하여 $\\overline{\\mathrm{AB}}$∥$\\overline{\\mathrm{CD}}$일 때, $a+b$의 값은?",
+  "choices": [
+   "$5$",
+   "$6$",
+   "$7$",
+   "$8$",
+   "$9$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q13",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 13
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수02-19]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "인수분해"
+  ],
+  "stem": "두 자연수 $a$, $b$에 대하여 다항식 $2x^2+9x+k$가 $(2x+a)(x+b)$로 인수분해되도록 하는 실수 $k$의 최솟값은?",
+  "choices": [
+   "$1$",
+   "$4$",
+   "$7$",
+   "$10$",
+   "$13$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q14",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 14
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수02-13]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "연립일차방정식의 활용"
+  ],
+  "stem": "수직선 위의 두 점 P, Q가 원점에 있다. 동전을 한 번 던질 때마다 두 점 P, Q가 다음 규칙에 따라 이동한다.\n(가) 동전의 앞면이 나오면 점 P가 양의 방향으로 $2$만큼 이동한다.\n(나) 동전의 뒷면이 나오면 점 Q가 음의 방향으로 $1$만큼 이동한다.\n동전을 $30$번 던진 후 두 점 P, Q 사이의 거리가 $46$일 때, 동전의 앞면이 나온 횟수는?",
+  "choices": [
+   "$12$",
+   "$13$",
+   "$14$",
+   "$15$",
+   "$16$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q15",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 15
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수02-20]",
+   "[9수02-19]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "이차방정식의 활용",
+   "도형의 넓이",
+   "원의 반지름"
+  ],
+  "stem": "그림과 같이 $\\overline{\\mathrm{AB}}=a$ $(4<a<8)$, $\\overline{\\mathrm{BC}}=8$인 직사각형 ABCD가 있다. 점 B를 중심으로 하고 점 A를 지나는 원이 선분 BC와 만나는 점을 P, 점 C를 중심으로 하고 점 P를 지나는 원이 선분 CD와 만나는 점을 Q라 하자. 사각형 APQD의 넓이가 $\\frac{79}{4}$일 때, $a$의 값은?",
+  "choices": [
+   "$\\frac{25}{6}$",
+   "$\\frac{13}{3}$",
+   "$\\frac{9}{2}$",
+   "$\\frac{14}{3}$",
+   "$\\frac{29}{6}$"
+  ],
+  "figure": "images/edu-2023-03-g1-q15-fig.png",
+  "figureWidthMm": 73,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q16",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 16
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-11]",
+   "[9수03-09]",
+   "[9수03-05]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "마름모의 성질",
+   "이등변삼각형",
+   "수직이등분선"
+  ],
+  "stem": "그림과 같이 마름모 ABCD와 이 마름모의 외부의 한 점 E에 대하여 $\\angle \\mathrm{ADE}=72^{\\circ}$이고 직선 CD가 선분 BE를 수직이등분할 때, 각 CEB의 크기는? (단, $0^{\\circ}<\\angle \\mathrm{ADC}<72^{\\circ}$)",
+  "choices": [
+   "$39^{\\circ}$",
+   "$40^{\\circ}$",
+   "$41^{\\circ}$",
+   "$42^{\\circ}$",
+   "$43^{\\circ}$"
+  ],
+  "figure": "images/edu-2023-03-g1-q16-fig.png",
+  "figureWidthMm": 45,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q17",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 17
+  },
+  "subject": "중학교",
+  "unit": "함수",
+  "standards": [
+   "[9수02-22]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "이차함수의 꼭짓점",
+   "사각형의 넓이"
+  ],
+  "stem": "두 이차함수 $f(x)=ax^2-4ax+5a+1$, $g(x)=-x^2-2ax$의 그래프의 꼭짓점을 각각 A, B라 하자. 이차함수 $y=f(x)$의 그래프가 $y$축과 만나는 점 C에 대하여 사각형 OACB의 넓이가 $7$일 때, 양수 $a$의 값은? (단, O는 원점이다.)",
+  "choices": [
+   "$\\frac{2}{5}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{3}{5}$",
+   "$\\frac{7}{10}$",
+   "$\\frac{4}{5}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q19",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 19
+  },
+  "subject": "중학교",
+  "unit": "함수",
+  "standards": [
+   "[9수02-07]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "정비례와 반비례의 그래프"
+  ],
+  "stem": "그림과 같이 반비례 관계 $y=\\frac{a}{x}$ $(a>0)$의 그래프가 두 정비례 관계 $y=mx$, $y=nx$의 그래프와 제$1$사분면에서 만나는 점을 각각 P, Q라 하자. 점 P를 지나고 $y$축과 평행한 직선이 정비례 관계 $y=nx$의 그래프와 만나는 점 R에 대하여 삼각형 PRQ의 넓이가 $\\frac{3}{2}$이다. 점 Q의 $x$좌표가 점 P의 $x$좌표의 $2$배일 때, 실수 $a$의 값은? (단, $m>n>0$)",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "figure": "images/edu-2023-03-g1-q19-fig.png",
+  "figureWidthMm": 59,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q20",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 20
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-16]",
+   "[9수03-09]",
+   "[9수03-15]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "특수각의 삼각비",
+   "이등변삼각형",
+   "부채꼴"
+  ],
+  "stem": "그림과 같이 중심이 O이고 중심각의 크기가 $120^{\\circ}$인 부채꼴 OAB가 있다. $\\angle \\mathrm{AOC}=\\angle \\mathrm{DOB}=30^{\\circ}$인 호 AB 위의 두 점 C, D에 대하여 선분 OC와 선분 AD가 만나는 점을 E라 하자. 선분 OD의 수직이등분선과 선분 OB가 만나는 점 F에 대하여 $\\overline{\\mathrm{BF}}=\\frac{2\\sqrt{3}}{3}$일 때, 삼각형 ODE의 넓이는?",
+  "choices": [
+   "$\\frac{3+\\sqrt{3}}{2}$",
+   "$\\frac{4+\\sqrt{3}}{2}$",
+   "$\\frac{3+2\\sqrt{3}}{2}$",
+   "$2+\\sqrt{3}$",
+   "$\\frac{3+3\\sqrt{3}}{2}$"
+  ],
+  "figure": "images/edu-2023-03-g1-q20-fig.png",
+  "figureWidthMm": 54,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q21",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 21
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-10]",
+   "[9수03-09]",
+   "[9수03-12]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "삼각형의 내심",
+   "평행선과 엇각",
+   "닮음"
+  ],
+  "stem": "그림과 같이 삼각형 ABC의 내심 I를 지나고 선분 BC에 평행한 직선이 두 선분 AB, AC와 만나는 점을 각각 D, E라 하자. $\\overline{\\mathrm{AI}}=3$이고, 삼각형 ABC의 내접원의 반지름의 길이가 $1$이다. 삼각형 ABC의 넓이가 $5\\sqrt{2}$일 때, <보기>에서 옳은 것만을 있는 대로 고른 것은?\n<보기>\nㄱ. $\\angle \\mathrm{BID}=\\angle \\mathrm{IBD}$\nㄴ. 삼각형 ADE의 둘레의 길이는 $7\\sqrt{2}$이다.\nㄷ. $\\overline{\\mathrm{DE}}=2\\sqrt{2}$",
+  "choices": [
+   "ㄱ",
+   "ㄱ, ㄴ",
+   "ㄱ, ㄷ",
+   "ㄴ, ㄷ",
+   "ㄱ, ㄴ, ㄷ"
+  ],
+  "figure": "images/edu-2023-03-g1-q21-fig.png",
+  "figureWidthMm": 55,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q22",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 22
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수02-20]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 9,
+  "concepts": [
+   "이차방정식의 근"
+  ],
+  "stem": "이차방정식 $x^2-2ax+5a=0$의 한 근이 $x=3$일 때, 상수 $a$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 23
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수02-13]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 6,
+  "concepts": [
+   "연립일차방정식의 풀이"
+  ],
+  "stem": "연립일차방정식 $\\begin{cases}x-y=4\\\\2x+y=11\\end{cases}$ 의 해가 $x=a$, $y=b$ 일 때, $a+b$ 의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 24
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-02]",
+   "[9수03-05]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 112,
+  "concepts": [
+   "평행선의 엇각",
+   "삼각형의 내각과 외각"
+  ],
+  "stem": "그림과 같이 $\\angle B=72^\\circ$, $\\angle C=48^\\circ$ 인 삼각형 ABC가 있다. 점 C를 지나고 직선 AB에 평행한 직선 위의 점 D와 선분 AB 위의 점 E에 대하여 $\\angle CDE=52^\\circ$ 이다. 선분 DE와 선분 AC의 교점을 F라 할 때, $\\angle EFC=x^\\circ$ 이다. $x$ 의 값을 구하시오.\n(단, $\\angle BCD>90^\\circ$ 이고, 점 E는 점 A가 아니다.)",
+  "choices": [],
+  "figure": "images/edu-2023-03-g1-q24-fig.png",
+  "figureWidthMm": 49,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 25
+  },
+  "subject": "중학교",
+  "unit": "확률과 통계",
+  "standards": [
+   "[9수04-05]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 7,
+  "concepts": [
+   "경우의 수",
+   "약수"
+  ],
+  "stem": "한 개의 주사위를 두 번 던져서 나오는 눈의 수를 차례로 $a$, $b$ 라 할 때, $a+b$ 가 14의 약수가 되도록 하는 모든 순서쌍 $(a, b)$ 의 개수를 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 26
+  },
+  "subject": "중학교",
+  "unit": "확률과 통계",
+  "standards": [
+   "[9수04-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 23,
+  "concepts": [
+   "중앙값",
+   "평균",
+   "최빈값"
+  ],
+  "stem": "세 실수 $a$, $b$, $c$ 에 대하여 다음 자료의 중앙값이 6.5, 평균이 6, 최빈값이 $c$ 일 때, $a+b+c$ 의 값을 구하시오.\n$9, 5, 6, 4, 8, 1, a, b$",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 28
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수01-01]",
+   "[9수02-19]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 18,
+  "concepts": [
+   "소인수분해",
+   "소수",
+   "인수분해"
+  ],
+  "stem": "$p<q$ 인 두 소수 $p$, $q$ 에 대하여 $p^2q<n\\le pq^2$ 을 만족시키는 자연수 $n$ 의 개수가 308일 때, $p+q$ 의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-03-g1-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 29
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-13]",
+   "[9수03-14]",
+   "[9수03-12]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 25,
+  "concepts": [
+   "삼각형의 닮음",
+   "평행선과 선분의 길이의 비",
+   "닮음비와 넓이의 비"
+  ],
+  "stem": "그림과 같이 삼각형 ABC의 선분 AC 위의 점 D와 직선 BD 위의 점 E에 대하여 $\\overline{DE}:\\overline{DA}:\\overline{DB}=1:2:4$ 이다. 점 D를 지나고 직선 BC와 평행한 직선이 두 선분 AB, EC와 만나는 점을 각각 F, G라 할 때, $\\overline{FD}=2$, $\\overline{DG}=1$ 이고 삼각형 AFD의 넓이가 3이다. 삼각형 EDG의 넓이가 $\\frac{q}{p}$ 일 때, $p+q$ 의 값을 구하시오.\n(단, 점 E는 삼각형 ABC의 외부에 있고, $p$ 와 $q$ 는 서로소인 자연수이다.)",
+  "choices": [],
+  "outOfCurriculum": false,
+  "figure": "images/edu-2023-03-g1-q29-fig.png",
+  "figureWidthMm": 44
+ },
+ {
+  "id": "edu-2023-03-g1-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 3,
+   "grade": "고1",
+   "no": 30
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-18]",
+   "[9수03-19]",
+   "[9수03-15]",
+   "[9수02-20]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 2,
+  "concepts": [
+   "원의 접선의 성질",
+   "원주각과 현",
+   "피타고라스 정리",
+   "이차방정식"
+  ],
+  "stem": "그림과 같이 $\\overline{AB}=\\overline{BC}=2$ 인 삼각형 ABC에 외접하는 원 $O$ 가 있다. 점 B를 지나고 직선 AC에 수직인 직선이 원 $O$ 와 만나는 점 중 B가 아닌 점을 D, 선분 AC와 선분 BD가 만나는 점을 E라 하자. 원 $O$ 위의 점 C에서의 접선과 점 D에서의 접선이 만나는 점을 F라 할 때, $\\overline{FD}=2$ 이다.\n$\\overline{AE}=\\dfrac{a+b\\sqrt{17}}{2}$ 일 때, $a^2+b^2$ 의 값을 구하시오. (단, $a$, $b$ 는 정수이다.)",
+  "choices": [],
+  "figure": "images/edu-2023-03-g1-q30-fig.png",
+  "figureWidthMm": 57,
+  "outOfCurriculum": false
  }
 ]

@@ -174,3 +174,5 @@
 - 2026-12-20T04:15+09:00 · kice-2023-11-calc 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium (q27 줄바꿈 FIX 1건 수정 후 재검수 PASS) · cloud
 - 2026-12-20T04:20+09:00 · kice-2023-11-geom 23–30 · 추가 8 · 확인 필요 0 (기하 발췌 2차 자료) · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
 - 2026-12-20T04:25+09:00 · kice-2023-11-stat 23–30 · 추가 8 · 확인 필요 0 (q26 그림 불필요 여부는 선생님 선택 사항) · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
+- 2026-12-20T04:40+09:00 · edu-2023-03-g1 1–30 · 추가 28 · 확인 필요 2 (q18 아이콘 표기, q27 최대공약수 활용·ㄱ자 표기) · 수준: 전사 sonnet-low/sonnet-medium→sonnet-high(q29), 분류 opus-low/opus-medium→opus-medium(q15), 오르빗 opus-low/opus-medium · cloud
+- 2026-12-20T04:40+09:00 · 실행 요약 · 시험지 6개 · 추가 104 · 확인 필요 2 · 걸린 시간 약 50분

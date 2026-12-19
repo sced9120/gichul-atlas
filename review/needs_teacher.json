@@ -305,5 +305,82 @@
    ],
    "outOfCurriculum": false
   }
+ },
+ {
+  "id": "edu-2023-03-g1-q18",
+  "reason": "오르빗 NEEDS_TEACHER: 원본 발문 '만들어지는 [아이콘] 모양 도형' 의 아이콘(그림2의 축소 모양)이 글로 옮길 수 없어 '모양 도형' 만 남음. 그대로 둘지·문구를 보완할지(원본에 없는 말) 선생님이 표기 방식을 정해야 함. 정답 ①, 분류 [9수03-14][9수03-15][9수03-12], 그림1·2 합친 조각 이상 없음.",
+  "draft": {
+   "id": "edu-2023-03-g1-q18",
+   "area": "math",
+   "src": {
+    "org": "edu",
+    "year": 2023,
+    "month": 3,
+    "grade": "고1",
+    "no": 18
+   },
+   "subject": "중학교",
+   "unit": "기하",
+   "standards": [
+    "[9수03-14]",
+    "[9수03-15]",
+    "[9수03-12]"
+   ],
+   "points": 4,
+   "rate": null,
+   "type": "선택형",
+   "answer": 1,
+   "concepts": [
+    "무게중심",
+    "닮음",
+    "피타고라스 정리"
+   ],
+   "stem": "[그림1]과 같이 $\\overline{\\mathrm{AB}}=\\overline{\\mathrm{AC}}=\\sqrt{2}$, $\\angle \\mathrm{CAB}=90^{\\circ}$인 삼각형 ABC의 무게중심 D에 대하여 $\\overline{\\mathrm{DE}}=\\overline{\\mathrm{DF}}=2\\sqrt{2}$, $\\angle \\mathrm{FDE}=90^{\\circ}$이고 $\\overline{\\mathrm{BC}}$∥$\\overline{\\mathrm{EF}}$인 삼각형 DEF가 있다.\n[그림2]와 같이 두 삼각형 ABC와 DEF로 만들어지는 모양 도형의 둘레의 길이는? (단, 점 A는 삼각형 DEF의 외부에 있다.)",
+   "choices": [
+    "$\\frac{16+16\\sqrt{2}}{3}$",
+    "$\\frac{17+16\\sqrt{2}}{3}$",
+    "$\\frac{16+17\\sqrt{2}}{3}$",
+    "$\\frac{17+17\\sqrt{2}}{3}$",
+    "$\\frac{18+17\\sqrt{2}}{3}$"
+   ],
+   "figure": "images/edu-2023-03-g1-q18-fig.png",
+   "figureWidthMm": 53,
+   "outOfCurriculum": false
+  }
+ },
+ {
+  "id": "edu-2023-03-g1-q27",
+  "reason": "오르빗 NEEDS_TEACHER: (1) 최대공약수 활용 문제 — [9수01-02] 유의 '최대공약수·최소공배수의 활용 문제는 다루지 않는다' 때문에 outOfCurriculum true 가 맞아 보이나 standards-2022-middle 규칙 3 은 중학교 문항 outOfCurriculum false 라 충돌. (2) 발문의 도형 기호(Γ 모양, 세로 막대가 왼쪽)를 글자 'ㄱ자'로 적었는데 원본 모양과 좌우가 반대라 표기 결정 필요. 정답 420 직접 확인, 그림 조각(그림1·2 합친 것) 이상 없음.",
+  "draft": {
+   "id": "edu-2023-03-g1-q27",
+   "area": "math",
+   "src": {
+    "org": "edu",
+    "year": 2023,
+    "month": 3,
+    "grade": "고1",
+    "no": 27
+   },
+   "subject": "중학교",
+   "unit": "대수",
+   "standards": [
+    "[9수01-02]",
+    "[9수01-01]"
+   ],
+   "points": 4,
+   "rate": null,
+   "type": "단답형",
+   "answer": 420,
+   "concepts": [
+    "최대공약수",
+    "소인수분해",
+    "도형의 넓이"
+   ],
+   "stem": "가로의 길이가 150cm, 세로의 길이가 120cm인 직사각형 ABCD 모양의 종이가 있다. [그림1]과 같이 $\\overline{CE}=60$cm인 선분 BC 위의 점 E와 $\\overline{CF}=48$cm인 선분 CD 위의 점 F에 대하여 두 선분 CE, CF를 변으로 하는 직사각형 모양의 종이를 잘라내고 남은 ㄱ자 모양의 종이를 만들었다. [그림2]와 같이 ㄱ자 모양의 종이의 내부에 한 변의 길이가 자연수이고 모두 합동인 정사각형 모양의 종이를 서로 겹치지 않고 빈틈없이 붙이려고 할 때, 붙일 수 있는 종이의 개수의 최솟값을 구하시오.",
+   "choices": [],
+   "figure": "images/edu-2023-03-g1-q27-fig.png",
+   "figureWidthMm": 54,
+   "outOfCurriculum": false
+  }
  }
 ]
