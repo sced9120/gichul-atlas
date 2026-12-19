@@ -72908,5 +72908,280 @@
   "stem": "최고차항의 계수가 양수인 삼차함수 $f(x)$ 와 함수 $g(x)=e^{\\sin \\pi x}-1$ 에 대하여 실수 전체의 집합에서 정의된 합성함수 $h(x)=g(f(x))$ 가 다음 조건을 만족시킨다.\n(가) 함수 $h(x)$ 는 $x=0$ 에서 극댓값 $0$ 을 갖는다.\n(나) 열린구간 $(0, 3)$ 에서 방정식 $h(x)=1$ 의 서로 다른 실근의 개수는 $7$ 이다.\n$f(3)=\\frac{1}{2}$, $f'(3)=0$ 일 때, $f(2)=\\frac{q}{p}$ 이다. $p+q$ 의 값을 구하시오. (단, $p$ 와 $q$ 는 서로소인 자연수이다.)",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-11-geom-q23",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 11,
+   "grade": "고3",
+   "no": 23,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "공간도형과 공간좌표",
+  "standards": [
+   "[12기하02-04]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "좌표공간의 대칭이동",
+   "좌표공간의 두 점 사이의 거리"
+  ],
+  "stem": "좌표공간의 점 $\\mathrm{A}(2, 2, -1)$을 $x$축에 대하여 대칭이동한 점을 $\\mathrm{B}$라 하자. 점 $\\mathrm{C}(-2, 1, 1)$에 대하여 선분 $\\mathrm{BC}$의 길이는?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-11-geom-q24",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 11,
+   "grade": "고3",
+   "no": 24,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "포물선의 정의",
+   "포물선의 방정식"
+  ],
+  "stem": "초점이 $\\mathrm{F}\\left(\\frac{1}{3}, 0\\right)$이고 준선이 $x=-\\frac{1}{3}$인 포물선이 점 $(a, 2)$를 지날 때, $a$의 값은?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-11-geom-q25",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 11,
+   "grade": "고3",
+   "no": 25,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-04]",
+   "[12기하01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "타원의 접선의 방정식",
+   "타원의 초점"
+  ],
+  "stem": "타원 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ 위의 점 $(2, 1)$에서의 접선의 기울기가 $-\\frac{1}{2}$일 때, 이 타원의 두 초점 사이의 거리는? (단, $a$, $b$는 양수이다.)",
+  "choices": [
+   "$2\\sqrt{3}$",
+   "$4$",
+   "$2\\sqrt{5}$",
+   "$2\\sqrt{6}$",
+   "$2\\sqrt{7}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-11-geom-q26",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 11,
+   "grade": "고3",
+   "no": 26,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-03]",
+   "[12기하03-02]",
+   "[12기하03-04]",
+   "[10공수2-01-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "위치벡터와 성분",
+   "벡터의 내적",
+   "벡터로 나타낸 직선과 원"
+  ],
+  "stem": "좌표평면에서 세 벡터\n$\\overrightarrow{a}=(2, 4)$, $\\overrightarrow{b}=(2, 8)$, $\\overrightarrow{c}=(1, 0)$\n에 대하여 두 벡터 $\\overrightarrow{p}$, $\\overrightarrow{q}$가\n$(\\overrightarrow{p}-\\overrightarrow{a})\\cdot(\\overrightarrow{p}-\\overrightarrow{b})=0$, $\\overrightarrow{q}=\\frac{1}{2}\\overrightarrow{a}+t\\overrightarrow{c}$ ($t$는 실수)\n를 만족시킬 때, $|\\overrightarrow{p}-\\overrightarrow{q}|$의 최솟값은?",
+  "choices": [
+   "$\\frac{3}{2}$",
+   "$2$",
+   "$\\frac{5}{2}$",
+   "$3$",
+   "$\\frac{7}{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-11-geom-q27",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 11,
+   "grade": "고3",
+   "no": 27,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "공간도형과 공간좌표",
+  "standards": [
+   "[12기하02-02]",
+   "[12기하02-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "삼수선 정리",
+   "직선과 평면이 이루는 각",
+   "두 평면이 이루는 각"
+  ],
+  "stem": "좌표공간에 직선 $\\mathrm{AB}$를 포함하는 평면 $\\alpha$가 있다. 평면 $\\alpha$ 위에 있지 않은 점 $\\mathrm{C}$에 대하여 직선 $\\mathrm{AB}$와 직선 $\\mathrm{AC}$가 이루는 예각의 크기를 $\\theta_1$이라 할 때 $\\sin\\theta_1=\\frac{4}{5}$이고, 직선 $\\mathrm{AC}$와 평면 $\\alpha$가 이루는 예각의 크기는 $\\frac{\\pi}{2}-\\theta_1$이다. 평면 $\\mathrm{ABC}$와 평면 $\\alpha$가 이루는 예각의 크기를 $\\theta_2$라 할 때, $\\cos\\theta_2$의 값은?",
+  "choices": [
+   "$\\frac{\\sqrt{7}}{4}$",
+   "$\\frac{\\sqrt{7}}{5}$",
+   "$\\frac{\\sqrt{7}}{6}$",
+   "$\\frac{\\sqrt{7}}{7}$",
+   "$\\frac{\\sqrt{7}}{8}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-11-geom-q28",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 11,
+   "grade": "고3",
+   "no": 28,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "쌍곡선의 정의",
+   "쌍곡선의 점근선",
+   "주축의 길이"
+  ],
+  "stem": "두 초점이 $\\mathrm{F}(c, 0)$, $\\mathrm{F}'(-c, 0)$ $(c>0)$인 쌍곡선 $C$와 $y$축 위의 점 $\\mathrm{A}$가 있다. 쌍곡선 $C$가 선분 $\\mathrm{AF}$와 만나는 점을 $\\mathrm{P}$, 선분 $\\mathrm{AF}'$과 만나는 점을 $\\mathrm{P}'$이라 하자.\n직선 $\\mathrm{AF}$는 쌍곡선 $C$의 한 점근선과 평행하고\n$\\overline{\\mathrm{AP}}:\\overline{\\mathrm{PP}'}=5:6$, $\\overline{\\mathrm{PF}}=1$\n일 때, 쌍곡선 $C$의 주축의 길이는?",
+  "choices": [
+   "$\\frac{13}{6}$",
+   "$\\frac{9}{4}$",
+   "$\\frac{7}{3}$",
+   "$\\frac{29}{12}$",
+   "$\\frac{5}{2}$"
+  ],
+  "figure": "images/kice-2023-11-geom-q28-fig.png",
+  "figureWidthMm": 57,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-11-geom-q29",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 11,
+   "grade": "고3",
+   "no": 29,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-01]",
+   "[12기하03-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 12,
+  "concepts": [
+   "벡터의 연산",
+   "벡터의 내적"
+  ],
+  "stem": "평면 $\\alpha$ 위에 $\\overline{\\mathrm{AB}}=\\overline{\\mathrm{CD}}=\\overline{\\mathrm{AD}}=2$, $\\angle \\mathrm{ABC}=\\angle \\mathrm{BCD}=\\frac{\\pi}{3}$인 사다리꼴 $\\mathrm{ABCD}$가 있다. 다음 조건을 만족시키는 평면 $\\alpha$ 위의 두 점 $\\mathrm{P}$, $\\mathrm{Q}$에 대하여 $\\overrightarrow{\\mathrm{CP}}\\cdot\\overrightarrow{\\mathrm{DQ}}$의 값을 구하시오.\n(가) $\\overrightarrow{\\mathrm{AC}}=2\\left(\\overrightarrow{\\mathrm{AD}}+\\overrightarrow{\\mathrm{BP}}\\right)$\n(나) $\\overrightarrow{\\mathrm{AC}}\\cdot\\overrightarrow{\\mathrm{PQ}}=6$\n(다) $2\\times\\angle \\mathrm{BQA}=\\angle \\mathrm{PBQ}<\\frac{\\pi}{2}$",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-11-geom-q30",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 11,
+   "grade": "고3",
+   "no": 30,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "공간도형과 공간좌표",
+  "standards": [
+   "[12기하02-03]",
+   "[12기하02-05]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 24,
+  "concepts": [
+   "정사영의 넓이",
+   "두 평면이 이루는 각",
+   "구"
+  ],
+  "stem": "좌표공간에 정사면체 $\\mathrm{ABCD}$가 있다. 정삼각형 $\\mathrm{BCD}$의 외심을 중심으로 하고 점 $\\mathrm{B}$를 지나는 구를 $S$라 하자. 구 $S$와 선분 $\\mathrm{AB}$가 만나는 점 중 $\\mathrm{B}$가 아닌 점을 $\\mathrm{P}$, 구 $S$와 선분 $\\mathrm{AC}$가 만나는 점 중 $\\mathrm{C}$가 아닌 점을 $\\mathrm{Q}$, 구 $S$와 선분 $\\mathrm{AD}$가 만나는 점 중 $\\mathrm{D}$가 아닌 점을 $\\mathrm{R}$라 하고, 점 $\\mathrm{P}$에서 구 $S$에 접하는 평면을 $\\alpha$라 하자.\n구 $S$의 반지름의 길이가 $6$일 때, 삼각형 $\\mathrm{PQR}$의 평면 $\\alpha$ 위로의 정사영의 넓이는 $k$이다. $k^2$의 값을 구하시오.",
+  "choices": [],
+  "figure": "images/kice-2023-11-geom-q30-fig.png",
+  "figureWidthMm": 47,
+  "outOfCurriculum": false
  }
 ]
