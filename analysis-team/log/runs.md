@@ -179,3 +179,7 @@
 - 2026-12-20 · 선생님 결정 · 12/17 확인 필요 5문항 추가: edu-2022-09-g1-q4 [10공수2-01-01] 그대로, kice-2023-09-common-q11 보조 코드 [10공수1-02-06] 빼고 [12대수01-01]만, kice-2023-09-geom-q26·q30 벡터로 나타낸 원은 교육과정 안(outOfCurriculum false)·벡터 코드 그대로, kice-2023-09-stat-q26 원순열 기준(12/05)대로 outOfCurriculum true 그대로
 - 2026-12-20 · 선생님 결정 · 경계 유형 3가지(두 점 사이의 거리만, 벡터로 나타낸 원, 원탁 배치)를 classifier.md·legacy-map.md 규칙에 적음
 - 2026-12-21T04:20+09:00 · edu-2023-03-g2 1–30 · 추가 30 · 확인 필요 0 (q21 무게중심 코드, q4 외분점 outOfCurriculum true 는 참고) · 수준: 전사 sonnet-low/sonnet-medium, 분류 opus-low/opus-medium, 오르빗 opus-low/opus-medium · cloud
+- 2026-12-21T04:45+09:00 · edu-2023-03-g3-common 1–22 · 추가 22 · 확인 필요 0 · 수준: 전사 sonnet-low/sonnet-medium, 분류 opus-low, 오르빗 opus-low · cloud
+- 2026-12-21T04:45+09:00 · edu-2023-03-g3-calc 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
+- 2026-12-21T04:45+09:00 · edu-2023-03-g3-geom 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud
+- 2026-12-21T04:45+09:00 · edu-2023-03-g3-stat 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · cloud

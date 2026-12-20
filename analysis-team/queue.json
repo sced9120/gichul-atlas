@@ -2744,8 +2744,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/230303_미적분-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/230303_미적분.pdf"
+   "status": "done",
+   "pdf": "inbox/230303_미적분.pdf",
+   "finished_at": "2026-12-21T04:45+09:00"
   },
   {
    "id": "edu-2023-03-g3-calc",
@@ -2762,8 +2763,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/230303_미적분-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/230303_미적분.pdf"
+   "status": "done",
+   "pdf": "inbox/230303_미적분.pdf",
+   "finished_at": "2026-12-21T04:45+09:00"
   },
   {
    "id": "edu-2023-03-g3-geom",
@@ -2780,8 +2782,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/230303_기하-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/230303_기하.pdf"
+   "status": "done",
+   "pdf": "inbox/230303_기하.pdf",
+   "finished_at": "2026-12-21T04:45+09:00"
   },
   {
    "id": "edu-2023-03-g3-stat",
@@ -2798,8 +2801,9 @@
    "grade": "고3",
    "curriculum": "2015",
    "answer_key": "inbox/230303_확률과통계-1.pdf",
-   "status": "todo",
-   "pdf": "inbox/230303_확률과통계.pdf"
+   "status": "done",
+   "pdf": "inbox/230303_확률과통계.pdf",
+   "finished_at": "2026-12-21T04:45+09:00"
   },
   {
    "id": "edu-2023-04-g3-common",
