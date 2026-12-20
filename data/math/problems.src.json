@@ -65284,6 +65284,38 @@
   "outOfCurriculum": false
  },
  {
+  "id": "edu-2022-09-g1-q4",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2022,
+   "month": 9,
+   "grade": "고1",
+   "no": 4
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "두 점 사이의 거리"
+  ],
+  "stem": "좌표평면 위의 원점 O와 두 점 A$(5, -5)$, B$(1, a)$에 대하여 $\\overline{\\mathrm{OA}}=\\overline{\\mathrm{OB}}$를 만족시킬 때, 양수 $a$의 값은?",
+  "choices": [
+   "$6$",
+   "$7$",
+   "$8$",
+   "$9$",
+   "$10$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
   "id": "edu-2022-09-g1-q5",
   "area": "math",
   "src": {
@@ -67423,6 +67455,39 @@
   "outOfCurriculum": false
  },
  {
+  "id": "kice-2023-09-common-q11",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 9,
+   "grade": "고3",
+   "no": 11
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "거듭제곱근",
+   "이차함수의 값"
+  ],
+  "stem": "함수 $f(x)=-(x-2)^2+k$ 에 대하여 다음 조건을 만족시키는 자연수 $n$ 의 개수가 $2$ 일 때, 상수 $k$ 의 값은?\n${\\sqrt{3}}^{f(n)}$ 의 네제곱근 중 실수인 것을 모두 곱한 값이 $-9$ 이다.",
+  "choices": [
+   "$8$",
+   "$9$",
+   "$10$",
+   "$11$",
+   "$12$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
   "id": "kice-2023-09-common-q12",
   "area": "math",
   "src": {
@@ -68138,6 +68203,43 @@
   "outOfCurriculum": false
  },
  {
+  "id": "kice-2023-09-geom-q26",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 9,
+   "grade": "고3",
+   "no": 26,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-03]",
+   "[12기하03-02]",
+   "[10공수2-01-05]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "벡터의 내적",
+   "벡터로 나타낸 원",
+   "원과 직선의 위치 관계"
+  ],
+  "stem": "좌표평면 위의 점 $\\mathrm{A}(3, 0)$에 대하여\n$(\\overrightarrow{\\mathrm{OP}}-\\overrightarrow{\\mathrm{OA}})\\cdot(\\overrightarrow{\\mathrm{OP}}-\\overrightarrow{\\mathrm{OA}})=5$\n를 만족시키는 점 $\\mathrm{P}$가 나타내는 도형과 직선 $y=\\frac{1}{2}x+k$가 오직 한 점에서 만날 때, 양수 $k$의 값은? (단, $\\mathrm{O}$는 원점이다.)",
+  "choices": [
+   "$\\frac{3}{5}$",
+   "$\\frac{4}{5}$",
+   "1",
+   "$\\frac{6}{5}$",
+   "$\\frac{7}{5}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
   "id": "kice-2023-09-geom-q27",
   "area": "math",
   "src": {
@@ -68243,6 +68345,38 @@
   "outOfCurriculum": false
  },
  {
+  "id": "kice-2023-09-geom-q30",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 9,
+   "grade": "고3",
+   "no": 30,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-01]",
+   "[12기하03-03]",
+   "[12기하03-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 17,
+  "concepts": [
+   "벡터의 크기",
+   "벡터의 덧셈",
+   "벡터의 내적",
+   "점이 나타내는 도형"
+  ],
+  "stem": "좌표평면 위에 두 점 $\\mathrm{A}(-2, 2)$, $\\mathrm{B}(2, 2)$가 있다.\n$(|\\overrightarrow{\\mathrm{AX}}|-2)(|\\overrightarrow{\\mathrm{BX}}|-2)=0$, $|\\overrightarrow{\\mathrm{OX}}|\\ge 2$\n를 만족시키는 점 $\\mathrm{X}$가 나타내는 도형 위를 움직이는 두 점 $\\mathrm{P}$, $\\mathrm{Q}$가 다음 조건을 만족시킨다.\n(가) $\\overrightarrow{u}=(1, 0)$에 대하여 $(\\overrightarrow{\\mathrm{OP}}\\cdot\\overrightarrow{u})(\\overrightarrow{\\mathrm{OQ}}\\cdot\\overrightarrow{u})\\ge 0$이다.\n(나) $|\\overrightarrow{\\mathrm{PQ}}|=2$\n$\\overrightarrow{\\mathrm{OY}}=\\overrightarrow{\\mathrm{OP}}+\\overrightarrow{\\mathrm{OQ}}$를 만족시키는 점 $\\mathrm{Y}$의 집합이 나타내는 도형의 길이가 $\\frac{q}{p}\\sqrt{3}\\pi$일 때, $p+q$의 값을 구하시오. (단, $\\mathrm{O}$는 원점이고, $p$와 $q$는 서로소인 자연수이다.)",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
   "id": "kice-2023-09-stat-q23",
   "area": "math",
   "src": {
@@ -68344,6 +68478,45 @@
    "$20.5$"
   ],
   "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2023-09-stat-q26",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2023,
+   "month": 9,
+   "grade": "고3",
+   "no": 26,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-02]",
+   "[12확통02-03]",
+   "[12확통01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "원순열",
+   "확률의 덧셈정리",
+   "여사건의 확률"
+  ],
+  "stem": "세 학생 A, B, C를 포함한 7명의 학생이 원 모양의 탁자에 일정한 간격을 두고 임의로 모두 둘러앉을 때, A가 B 또는 C와 이웃하게 될 확률은?",
+  "choices": [
+   "$\\frac{1}{2}$",
+   "$\\frac{3}{5}$",
+   "$\\frac{7}{10}$",
+   "$\\frac{4}{5}$",
+   "$\\frac{9}{10}$"
+  ],
+  "figure": "images/kice-2023-09-stat-q26-fig.png",
+  "figureWidthMm": 31,
+  "outOfCurriculum": true
  },
  {
   "id": "kice-2023-09-stat-q27",
