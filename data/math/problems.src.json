@@ -77031,5 +77031,719 @@
   "stem": "집합 $X=\\{1, 2, 3, 4, 5\\}$ 에 대하여 다음 조건을 만족시키는 함수 $f : X \\rightarrow X$ 의 개수를 구하시오.\n(가) 집합 $X$ 의 임의의 두 원소 $x_1$, $x_2$ 에 대하여 $x_1 < x_2$ 이면 $f(x_1) \\leq f(x_2)$ 이다.\n(나) $f(2) \\neq 1$ 이고 $f(4) \\times f(5) < 20$ 이다.",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q1",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 1
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-04]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "로그의 성질",
+   "로그의 밑 변환"
+  ],
+  "stem": "$\\log_6 4+\\dfrac{2}{\\log_3 6}$ 의 값은?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q2",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 2
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-03]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "등비수열의 일반항"
+  ],
+  "stem": "모든 항이 양수인 등비수열 $\\{a_n\\}$ 에 대하여 $a_1=3$, $\\dfrac{a_5}{a_3}=4$ 일 때, $a_4$ 의 값은?",
+  "choices": [
+   "15",
+   "18",
+   "21",
+   "24",
+   "27"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q3",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 3
+  },
+  "subject": "미적분I",
+  "unit": "함수의 극한과 연속",
+  "standards": [
+   "[12미적Ⅰ-01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "우극한과 좌극한",
+   "그래프와 극한"
+  ],
+  "stem": "함수 $y=f(x)$ 의 그래프가 그림과 같다.\n$\\lim_{x\\to -1+} f(x)+\\lim_{x\\to 2-} f(x)$ 의 값은?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "figure": "images/edu-2023-04-g3-common-q3-fig.png",
+  "figureWidthMm": 57,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q4",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 4
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-07]",
+   "[12미적Ⅰ-02-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "극대와 극소",
+   "도함수"
+  ],
+  "stem": "함수 $f(x)=2x^3-6x+a$ 의 극솟값이 2일 때, 상수 $a$ 의 값은?",
+  "choices": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q5",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 5
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "평균변화율",
+   "미분계수"
+  ],
+  "stem": "0이 아닌 모든 실수 $h$ 에 대하여 다항함수 $f(x)$ 에서 $x$ 의 값이 1에서 $1+h$ 까지 변할 때의 평균변화율이 $h^2+2h+3$ 일 때, $f'(1)$ 의 값은?",
+  "choices": [
+   "1",
+   "$\\dfrac{3}{2}$",
+   "2",
+   "$\\dfrac{5}{2}$",
+   "3"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q6",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 6
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-07]",
+   "[12대수01-06]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "로그함수의 그래프",
+   "로그함수의 최대·최소"
+  ],
+  "stem": "함수 $y=\\log_{\\frac{1}{2}}(x-a)+b$ 가 닫힌구간 $[2, 5]$ 에서 최댓값 3, 최솟값 1을 갖는다. $a+b$ 의 값은? (단, $a$, $b$ 는 상수이다.)",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q7",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 7
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-04]",
+   "[12미적Ⅰ-02-05]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "곱의 미분법",
+   "접선의 기울기"
+  ],
+  "stem": "다항함수 $f(x)$ 에 대하여 곡선 $y=f(x)$ 위의 점 $(0, f(0))$ 에서의 접선의 방정식이 $y=3x-1$ 이다. 함수 $g(x)=(x+2)f(x)$ 에 대하여 $g'(0)$ 의 값은?",
+  "choices": [
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q8",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 8
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "탄젠트함수의 그래프",
+   "주기"
+  ],
+  "stem": "그림과 같이 함수 $y=a\\tan b\\pi x$ 의 그래프가 두 점 $(2, 3)$, $(8, 3)$ 을 지날 때, $a^2\\times b$ 의 값은? (단, $a$, $b$ 는 양수이다.)",
+  "choices": [
+   "$\\dfrac{1}{6}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{5}{6}$"
+  ],
+  "figure": "images/edu-2023-04-g3-common-q8-fig.png",
+  "figureWidthMm": 67,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q9",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 9
+  },
+  "subject": "미적분I",
+  "unit": "적분",
+  "standards": [
+   "[12미적Ⅰ-03-01]",
+   "[12미적Ⅰ-03-04]",
+   "[12미적Ⅰ-01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "부정적분",
+   "정적분으로 정의된 함수",
+   "함수의 극한"
+  ],
+  "stem": "함수 $f(x)$ 에 대하여 $f'(x)=3x^2-4x+1$ 이고 $\\lim_{x\\to 0}\\dfrac{1}{x}\\int_0^x f(t)\\,dt=1$ 일 때, $f(2)$ 의 값은?",
+  "choices": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q10",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 10
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-08]",
+   "[12대수01-07]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "지수함수와 로그함수의 그래프",
+   "역함수 관계"
+  ],
+  "stem": "상수 $a$ $(a>1)$ 에 대하여 곡선 $y=a^x-1$ 과 곡선 $y=\\log_a(x+1)$ 이 원점 O를 포함한 서로 다른 두 점에서 만난다. 이 두 점 중 O가 아닌 점을 P라 하고, 점 P에서 $x$ 축에 내린 수선의 발을 H라 하자. 삼각형 OHP의 넓이가 2일 때, $a$ 의 값은?",
+  "choices": [
+   "$\\sqrt{2}$",
+   "$\\sqrt{3}$",
+   "2",
+   "$\\sqrt{5}$",
+   "$\\sqrt{6}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q11",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 11
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "삼각함수의 그래프",
+   "방정식의 실근의 개수"
+  ],
+  "stem": "$0\\le x\\le 2\\pi$ 일 때, 방정식 $2\\sin^2 x-3\\cos x=k$ 의 서로 다른 실근의 개수가 3이다. 이 세 실근 중 가장 큰 실근을 $\\alpha$ 라 할 때, $k\\times\\alpha$ 의 값은? (단, $k$ 는 상수이다.)",
+  "choices": [
+   "$\\dfrac{7}{2}\\pi$",
+   "$4\\pi$",
+   "$\\dfrac{9}{2}\\pi$",
+   "$5\\pi$",
+   "$\\dfrac{11}{2}\\pi$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q12",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 12
+  },
+  "subject": "미적분I",
+  "unit": "적분",
+  "standards": [
+   "[12미적Ⅰ-03-05]",
+   "[12미적Ⅰ-02-05]",
+   "[12미적Ⅰ-03-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "곡선과 직선 사이의 넓이",
+   "접선의 방정식",
+   "정적분"
+  ],
+  "stem": "그림과 같이 삼차함수 $f(x)=x^3-6x^2+8x+1$ 의 그래프와 최고차항의 계수가 양수인 이차함수 $y=g(x)$ 의 그래프가 점 $\\mathrm{A}(0, 1)$, 점 $\\mathrm{B}(k, f(k))$ 에서 만나고, 곡선 $y=f(x)$ 위의 점 $\\mathrm{B}$ 에서의 접선이 점 $\\mathrm{A}$ 를 지난다. 곡선 $y=f(x)$ 와 직선 $\\mathrm{AB}$ 로 둘러싸인 부분의 넓이를 $S_1$, 곡선 $y=g(x)$ 와 직선 $\\mathrm{AB}$ 로 둘러싸인 부분의 넓이를 $S_2$ 라 하자. $S_1=S_2$ 일 때, $\\displaystyle\\int_0^k g(x)dx$ 의 값은? (단, $k$ 는 양수이다.)",
+  "choices": [
+   "$-\\frac{17}{2}$",
+   "$-\\frac{33}{4}$",
+   "$-8$",
+   "$-\\frac{31}{4}$",
+   "$-\\frac{15}{2}$"
+  ],
+  "figure": "images/edu-2023-04-g3-common-q12-fig.png",
+  "figureWidthMm": 39,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q13",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 13
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]",
+   "[10공수2-01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "삼각함수의 그래프",
+   "선분의 외분점",
+   "삼각형의 넓이"
+  ],
+  "stem": "그림과 같이 닫힌구간 $[0, 2\\pi]$ 에서 정의된 두 함수 $f(x)=k\\sin x$, $g(x)=\\cos x$ 에 대하여 곡선 $y=f(x)$ 와 곡선 $y=g(x)$ 가 만나는 서로 다른 두 점을 $\\mathrm{A}$, $\\mathrm{B}$ 라 하자. 선분 $\\mathrm{AB}$ 를 $3:1$ 로 외분하는 점을 $\\mathrm{C}$ 라 할 때, 점 $\\mathrm{C}$ 는 곡선 $y=f(x)$ 위에 있다. 점 $\\mathrm{C}$ 를 지나고 $y$ 축에 평행한 직선이 곡선 $y=g(x)$ 와 만나는 점을 $\\mathrm{D}$ 라 할 때, 삼각형 $\\mathrm{BCD}$ 의 넓이는? (단, $k$ 는 양수이고, 점 $\\mathrm{B}$ 의 $x$ 좌표는 점 $\\mathrm{A}$ 의 $x$ 좌표보다 크다.)",
+  "choices": [
+   "$\\frac{\\sqrt{15}}{8}\\pi$",
+   "$\\frac{9\\sqrt{5}}{40}\\pi$",
+   "$\\frac{\\sqrt{5}}{4}\\pi$",
+   "$\\frac{3\\sqrt{10}}{16}\\pi$",
+   "$\\frac{3\\sqrt{5}}{10}\\pi$"
+  ],
+  "figure": "images/edu-2023-04-g3-common-q13-fig.png",
+  "figureWidthMm": 57,
+  "outOfCurriculum": true
+ },
+ {
+  "id": "edu-2023-04-g3-common-q14",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 14
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-08]",
+   "[12미적Ⅰ-02-07]",
+   "[12미적Ⅰ-02-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "함수의 최댓값",
+   "절댓값 함수",
+   "좌·우 미분계수"
+  ],
+  "stem": "양의 실수 $t$ 에 대하여 함수 $f(x)$ 를\n$f(x)=x^3-3t^2x$\n라 할 때, 닫힌구간 $[-2, 1]$ 에서 두 함수 $f(x)$, $|f(x)|$ 의 최댓값을 각각 $M_1(t)$, $M_2(t)$ 라 하자. 함수\n$g(t)=M_1(t)+M_2(t)$\n에 대하여 <보기>에서 옳은 것만을 있는 대로 고른 것은?\n<보기>\nㄱ. $g(2)=32$\nㄴ. $g(t)=2f(-t)$ 를 만족시키는 $t$ 의 최댓값과 최솟값의 합은 $3$ 이다.\nㄷ. $\\displaystyle\\lim_{h \\to 0+} \\frac{g\\left(\\frac{1}{2}+h\\right)-g\\left(\\frac{1}{2}\\right)}{h}-\\lim_{h \\to 0-} \\frac{g\\left(\\frac{1}{2}+h\\right)-g\\left(\\frac{1}{2}\\right)}{h}=5$",
+  "choices": [
+   "ㄱ",
+   "ㄷ",
+   "ㄱ, ㄴ",
+   "ㄴ, ㄷ",
+   "ㄱ, ㄴ, ㄷ"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q15",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 15
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-06]",
+   "[12대수01-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "수열의 귀납적 정의",
+   "로그"
+  ],
+  "stem": "다음 조건을 만족시키는 모든 수열 $\\{a_n\\}$ 에 대하여 $a_1$ 의 최댓값을 $M$, 최솟값을 $m$ 이라 할 때, $\\log_2 \\frac{M}{m}$ 의 값은?\n(가) 모든 자연수 $n$ 에 대하여\n$a_{n+1}=\\begin{cases} 2^{n-2} & (a_n<1) \\\\ \\log_2 a_n & (a_n \\geq 1) \\end{cases}$\n이다.\n(나) $a_5+a_6=1$",
+  "choices": [
+   "$12$",
+   "$13$",
+   "$14$",
+   "$15$",
+   "$16$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q16",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 16
+  },
+  "subject": "미적분I",
+  "unit": "함수의 극한과 연속",
+  "standards": [
+   "[12미적Ⅰ-01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 5,
+  "concepts": [
+   "함수의 극한의 성질",
+   "0/0 꼴 극한"
+  ],
+  "stem": "$\\displaystyle\\lim_{x \\to 2} \\frac{x^2+x-6}{x-2}$ 의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q17",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 17
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-07]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 3,
+  "concepts": [
+   "지수함수의 그래프",
+   "평행이동"
+  ],
+  "stem": "함수 $y=4^x$ 의 그래프를 $x$ 축의 방향으로 $1$ 만큼, $y$ 축의 방향으로 $a$ 만큼 평행이동한 그래프가 점 $\\left(\\frac{3}{2}, 5\\right)$ 를 지날 때, 상수 $a$ 의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q18",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 18
+  },
+  "subject": "미적분I",
+  "unit": "함수의 극한과 연속",
+  "standards": [
+   "[12미적Ⅰ-01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 8,
+  "concepts": [
+   "함수의 극한의 성질",
+   "다항함수의 결정"
+  ],
+  "stem": "다항함수 $f(x)$ 가\n$\\displaystyle\\lim_{x \\to \\infty} \\frac{xf(x)-2x^3+1}{x^2}=5$, $f(0)=1$\n을 만족시킬 때, $f(1)$ 의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q19",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 19
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-10]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 6,
+  "concepts": [
+   "속도와 가속도",
+   "운동 방향의 변화"
+  ],
+  "stem": "수직선 위를 움직이는 점 $\\mathrm{P}$ 의 시각 $t$ $(t>0)$ 에서의 위치 $x(t)$ 가\n$x(t)=\\frac{3}{2}t^4-8t^3+15t^2-12t$\n이다. 점 $\\mathrm{P}$ 의 운동 방향이 바뀌는 순간 점 $\\mathrm{P}$ 의 가속도를 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q20",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 20
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 30,
+  "concepts": [
+   "등차수열의 합",
+   "합의 최솟값"
+  ],
+  "stem": "등차수열 $\\{a_n\\}$ 의 첫째항부터 제 $n$ 항까지의 합을 $S_n$ 이라 하자. $S_n$ 이 다음 조건을 만족시킬 때, $a_{13}$ 의 값을 구하시오.\n(가) $S_n$ 은 $n=7$, $n=8$ 에서 최솟값을 갖는다.\n(나) $|S_m|=|S_{2m}|=162$ 인 자연수 $m$ $(m>8)$ 이 존재한다.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q21",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 21
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 22,
+  "concepts": [
+   "사인법칙",
+   "코사인법칙",
+   "사각형의 넓이"
+  ],
+  "stem": "좌표평면 위의 두 점 $\\mathrm{O}(0, 0)$, $\\mathrm{A}(2, 0)$ 과 $y$ 좌표가 양수인 서로 다른 두 점 $\\mathrm{P}$, $\\mathrm{Q}$ 가 다음 조건을 만족시킨다.\n(가) $\\overline{\\mathrm{AP}}=\\overline{\\mathrm{AQ}}=2\\sqrt{15}$ 이고 $\\overline{\\mathrm{OP}}>\\overline{\\mathrm{OQ}}$ 이다.\n(나) $\\cos(\\angle \\mathrm{OPA})=\\cos(\\angle \\mathrm{OQA})=\\frac{\\sqrt{15}}{4}$\n사각형 $\\mathrm{OAPQ}$ 의 넓이가 $\\frac{q}{p}\\sqrt{15}$ 일 때, $p \\times q$ 의 값을 구하시오. (단, $p$ 와 $q$ 는 서로소인 자연수이다.)",
+  "choices": [],
+  "figure": "images/edu-2023-04-g3-common-q21-fig.png",
+  "figureWidthMm": 41,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-common-q22",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 22
+  },
+  "subject": "미적분I",
+  "unit": "적분",
+  "standards": [
+   "[12미적Ⅰ-03-04]",
+   "[12미적Ⅰ-03-01]",
+   "[12미적Ⅰ-02-07]",
+   "[12미적Ⅰ-02-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 32,
+  "concepts": [
+   "정적분으로 정의된 함수",
+   "미분가능성",
+   "극값"
+  ],
+  "stem": "두 상수 $a$, $b$ $(b \\neq 1)$ 과 이차함수 $f(x)$ 에 대하여 함수 $g(x)$ 가 다음 조건을 만족시킨다.\n(가) 함수 $g(x)$ 는 실수 전체의 집합에서 미분가능하고, 도함수 $g'(x)$ 는 실수 전체의 집합에서 연속이다.\n(나) $|x|<2$ 일 때, $g(x)=\\displaystyle\\int_0^x (-t+a)dt$ 이고\n$|x|\\geq 2$ 일 때, $|g'(x)|=f(x)$ 이다.\n(다) 함수 $g(x)$ 는 $x=1$, $x=b$ 에서 극값을 갖는다.\n$g(k)=0$ 을 만족시키는 모든 실수 $k$ 의 값의 합이 $p+q\\sqrt{3}$ 일 때, $p \\times q$ 의 값을 구하시오. (단, $p$ 와 $q$ 는 유리수이다.)",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
