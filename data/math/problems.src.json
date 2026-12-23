@@ -89956,5 +89956,283 @@
   "stem": "좌표평면에 한 변의 길이가 $4$인 정삼각형 $\\mathrm{ABC}$가 있다. 선분 $\\mathrm{AB}$를 $1:3$으로 내분하는 점을 $\\mathrm{D}$, 선분 $\\mathrm{BC}$를 $1:3$으로 내분하는 점을 $\\mathrm{E}$, 선분 $\\mathrm{CA}$를 $1:3$으로 내분하는 점을 $\\mathrm{F}$라 하자. 네 점 $\\mathrm{P}$, $\\mathrm{Q}$, $\\mathrm{R}$, $\\mathrm{X}$가 다음 조건을 만족시킨다.\n(가) $|\\overrightarrow{\\mathrm{DP}}|=|\\overrightarrow{\\mathrm{EQ}}|=|\\overrightarrow{\\mathrm{FR}}|=1$\n(나) $\\overrightarrow{\\mathrm{AX}}=\\overrightarrow{\\mathrm{PB}}+\\overrightarrow{\\mathrm{QC}}+\\overrightarrow{\\mathrm{RA}}$\n$|\\overrightarrow{\\mathrm{AX}}|$의 값이 최대일 때, 삼각형 $\\mathrm{PQR}$의 넓이를 $S$라 하자. $16S^2$의 값을 구하시오.",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-stat-q23",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 23,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "같은 것이 있는 순열",
+   "순열의 수"
+  ],
+  "stem": "$5$개의 문자 $x$, $x$, $y$, $y$, $z$를 모두 일렬로 나열하는 경우의 수는?",
+  "choices": [
+   "$10$",
+   "$20$",
+   "$30$",
+   "$40$",
+   "$50$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-stat-q24",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 24,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-05]",
+   "[12확통02-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "사건의 독립",
+   "여사건의 확률"
+  ],
+  "stem": "두 사건 $A$, $B$는 서로 독립이고\n$\\mathrm{P}(A \\cap B)=\\frac{1}{4}$, $\\mathrm{P}\\left(A^C\\right)=2\\mathrm{P}(A)$\n일 때, $\\mathrm{P}(B)$의 값은? (단, $A^C$은 $A$의 여사건이다.)",
+  "choices": [
+   "$\\frac{3}{8}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{5}{8}$",
+   "$\\frac{3}{4}$",
+   "$\\frac{7}{8}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-stat-q25",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 25,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-03]",
+   "[12확통02-01]",
+   "[10공수1-03-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "여사건의 확률",
+   "수학적 확률",
+   "순열"
+  ],
+  "stem": "숫자 $1$, $2$, $3$, $4$, $5$, $6$이 하나씩 적혀 있는 $6$장의 카드가 있다. 이 $6$장의 카드를 모두 한 번씩 사용하여 일렬로 임의로 나열할 때, 양 끝에 놓인 카드에 적힌 두 수의 합이 $10$ 이하가 되도록 카드가 놓일 확률은?",
+  "choices": [
+   "$\\frac{8}{15}$",
+   "$\\frac{19}{30}$",
+   "$\\frac{11}{15}$",
+   "$\\frac{5}{6}$",
+   "$\\frac{14}{15}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-stat-q26",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 26,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-02]",
+   "[12확통03-01]",
+   "[12확통03-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "이산확률변수의 기댓값",
+   "확률분포",
+   "이항분포"
+  ],
+  "stem": "$4$개의 동전을 동시에 던져서 앞면이 나오는 동전의 개수를 확률변수 $X$라 하고, 이산확률변수 $Y$를\n$Y=\\begin{cases} X & (X\\text{가 } 0 \\text{ 또는 } 1\\text{의 값을 가지는 경우}) \\\\ 2 & (X\\text{가 } 2 \\text{ 이상의 값을 가지는 경우}) \\end{cases}$\n라 하자. $\\mathrm{E}(Y)$의 값은?",
+  "choices": [
+   "$\\frac{25}{16}$",
+   "$\\frac{13}{8}$",
+   "$\\frac{27}{16}$",
+   "$\\frac{7}{4}$",
+   "$\\frac{29}{16}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-stat-q27",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 27,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-07]",
+   "[12확통03-06]",
+   "[12확통03-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "모평균의 신뢰구간",
+   "표본평균",
+   "정규분포"
+  ],
+  "stem": "정규분포 $\\mathrm{N}\\left(m, 5^2\\right)$을 따르는 모집단에서 크기가 $49$인 표본을 임의추출하여 얻은 표본평균이 $\\overline{x}$일 때, 모평균 $m$에 대한 신뢰도 $95\\%$의 신뢰구간이 $a \\le m \\le \\frac{6}{5}a$이다. $\\overline{x}$의 값은? (단, $Z$가 표준정규분포를 따르는 확률변수일 때, $\\mathrm{P}(|Z| \\le 1.96)=0.95$로 계산한다.)",
+  "choices": [
+   "$15.2$",
+   "$15.4$",
+   "$15.6$",
+   "$15.8$",
+   "$16.0$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-stat-q28",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 28,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-04]",
+   "[12확통02-06]",
+   "[12확통01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "조건부확률",
+   "확률의 곱셈정리",
+   "같은 것이 있는 순열"
+  ],
+  "stem": "하나의 주머니와 두 상자 $\\mathrm{A}$, $\\mathrm{B}$가 있다. 주머니에는 숫자 $1$, $2$, $3$, $4$가 하나씩 적힌 $4$장의 카드가 들어 있고, 상자 $\\mathrm{A}$에는 흰 공과 검은 공이 각각 $8$개 이상 들어 있고, 상자 $\\mathrm{B}$는 비어 있다. 이 주머니와 두 상자 $\\mathrm{A}$, $\\mathrm{B}$를 사용하여 다음 시행을 한다.\n주머니에서 임의로 한 장의 카드를 꺼내어 카드에 적힌 수를 확인한 후 다시 주머니에 넣는다.\n확인한 수가 $1$이면 상자 $\\mathrm{A}$에 있는 흰 공 $1$개를 상자 $\\mathrm{B}$에 넣고,\n확인한 수가 $2$ 또는 $3$이면 상자 $\\mathrm{A}$에 있는 흰 공 $1$개와 검은 공 $1$개를 상자 $\\mathrm{B}$에 넣고,\n확인한 수가 $4$이면 상자 $\\mathrm{A}$에 있는 흰 공 $2$개와 검은 공 $1$개를 상자 $\\mathrm{B}$에 넣는다.\n이 시행을 $4$번 반복한 후 상자 $\\mathrm{B}$에 들어 있는 공의 개수가 $8$일 때, 상자 $\\mathrm{B}$에 들어 있는 검은 공의 개수가 $2$일 확률은?",
+  "choices": [
+   "$\\frac{3}{70}$",
+   "$\\frac{2}{35}$",
+   "$\\frac{1}{14}$",
+   "$\\frac{3}{35}$",
+   "$\\frac{1}{10}$"
+  ],
+  "figure": "images/kice-2024-11-stat-q28-fig.png",
+  "figureWidthMm": 67,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-stat-q29",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 29,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-02]",
+   "[10공수1-03-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 196,
+  "concepts": [
+   "중복조합",
+   "경우 나누기",
+   "순서쌍의 개수"
+  ],
+  "stem": "다음 조건을 만족시키는 $6$ 이하의 자연수 $a$, $b$, $c$, $d$의 모든 순서쌍 $(a, b, c, d)$의 개수를 구하시오.\n$a \\le c \\le d$이고 $b \\le c \\le d$이다.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-stat-q30",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 30,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 673,
+  "concepts": [
+   "정규분포",
+   "정규분포의 표준화",
+   "확률의 최댓값"
+  ],
+  "stem": "양수 $t$에 대하여 확률변수 $X$가 정규분포 $\\mathrm{N}\\left(1, t^2\\right)$을 따른다.\n$\\mathrm{P}(X \\le 5t) \\ge \\frac{1}{2}$\n이 되도록 하는 모든 양수 $t$에 대하여 $\\mathrm{P}\\left(t^2-t+1 \\le X \\le t^2+t+1\\right)$의 최댓값을 오른쪽 표준정규분포표를 이용하여 구한 값을 $k$라 하자. $1000 \\times k$의 값을 구하시오.\n$z$ : $\\mathrm{P}(0 \\le Z \\le z)$\n$0.6$ : $0.226$\n$0.8$ : $0.288$\n$1.0$ : $0.341$\n$1.2$ : $0.385$\n$1.4$ : $0.419$",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
