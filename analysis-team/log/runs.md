@@ -186,3 +186,4 @@
 - 2026-12-21T05:05+09:00 · edu-2023-04-g3-common 1–22 · 추가 22 · 확인 필요 0 · 수준: 전사 sonnet-low/sonnet-medium, 분류 opus-low, 오르빗 opus-low · cloud
 - 2026-12-21T05:05+09:00 · 실행 요약 · 시험지 6개 · 추가 98 · 확인 필요 0 · 걸린 시간 약 75분 (상한 도달, 4월 선택과목 3개는 다음 실행)
 - 2026-12-23T09:08+09:00 · edu-2023-04-g3-calc 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · 대화 실행
+- 2026-12-23T09:08+09:00 · edu-2023-04-g3-geom 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · 대화 실행

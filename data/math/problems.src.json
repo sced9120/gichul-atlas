@@ -78023,5 +78023,286 @@
   "stem": "$x\\ge 0$에서 정의된 함수 $f(x)$가 다음 조건을 만족시킨다.\n(가) $f(x)=\\begin{cases}2^x-1 & (0\\le x\\le 1)\\\\ 4\\times\\left(\\frac{1}{2}\\right)^x-1 & (1<x\\le 2)\\end{cases}$\n(나) 모든 양의 실수 $x$에 대하여 $f(x+2)=-\\frac{1}{2}f(x)$이다.\n$x>0$에서 정의된 함수 $g(x)$를\n$g(x)=\\lim_{h\\to 0+}\\frac{f(x+h)-f(x-h)}{h}$\n라 할 때,\n$\\lim_{t\\to 0+}\\{g(n+t)-g(n-t)\\}+2g(n)=\\frac{\\ln 2}{2^{24}}$\n를 만족시키는 모든 자연수 $n$의 값의 합을 구하시오.",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-geom-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 23,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "벡터의 덧셈",
+   "벡터의 크기"
+  ],
+  "stem": "그림과 같이 한 변의 길이가 $2$인 정사각형 $\\mathrm{ABCD}$에서 두 선분 $\\mathrm{AD}$, $\\mathrm{CD}$의 중점을 각각 $\\mathrm{M}$, $\\mathrm{N}$이라 할 때, $\\left|\\overrightarrow{\\mathrm{BM}}+\\overrightarrow{\\mathrm{DN}}\\right|$의 값은?",
+  "choices": [
+   "$\\frac{\\sqrt{2}}{2}$",
+   "$1$",
+   "$\\sqrt{2}$",
+   "$2$",
+   "$2\\sqrt{2}$"
+  ],
+  "figure": "images/edu-2023-04-g3-geom-q23-fig.png",
+  "figureWidthMm": 41,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-geom-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 24,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "쌍곡선의 점근선",
+   "쌍곡선의 초점"
+  ],
+  "stem": "쌍곡선 $\\frac{x^2}{a^2}-\\frac{y^2}{8}=1$의 한 점근선의 방정식이 $y=\\sqrt{2}x$일 때, 이 쌍곡선의 두 초점 사이의 거리는? (단, $a$는 양수이다.)",
+  "choices": [
+   "$4\\sqrt{2}$",
+   "$6$",
+   "$2\\sqrt{10}$",
+   "$2\\sqrt{11}$",
+   "$4\\sqrt{3}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-geom-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 25,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-04]",
+   "[12기하01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "타원의 접선의 방정식",
+   "타원의 초점"
+  ],
+  "stem": "그림과 같이 타원 $\\frac{x^2}{40}+\\frac{y^2}{15}=1$의 두 초점 중 $x$좌표가 양수인 점을 $\\mathrm{F}$라 하고, 타원 위의 점 중 제$1$사분면에 있는 점 $\\mathrm{P}$에서의 접선이 $x$축과 만나는 점을 $\\mathrm{Q}$라 하자. $\\overline{\\mathrm{OF}}=\\overline{\\mathrm{FQ}}$일 때, 삼각형 $\\mathrm{POQ}$의 넓이는? (단, $\\mathrm{O}$는 원점이다.)",
+  "choices": [
+   "$11$",
+   "$12$",
+   "$13$",
+   "$14$",
+   "$15$"
+  ],
+  "figure": "images/edu-2023-04-g3-geom-q25-fig.png",
+  "figureWidthMm": 57,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-geom-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 26,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "쌍곡선의 정의",
+   "정삼각형"
+  ],
+  "stem": "두 초점이 $\\mathrm{F}(3\\sqrt{3}, 0)$, $\\mathrm{F'}(-3\\sqrt{3}, 0)$인 쌍곡선 위의 점 중 제$1$사분면에 있는 점 $\\mathrm{P}$에 대하여 직선 $\\mathrm{PF'}$이 $y$축과 만나는 점을 $\\mathrm{Q}$라 하자. 삼각형 $\\mathrm{PQF}$가 정삼각형일 때, 이 쌍곡선의 주축의 길이는?",
+  "choices": [
+   "$6$",
+   "$7$",
+   "$8$",
+   "$9$",
+   "$10$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-geom-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 27,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "타원의 정의",
+   "원의 접선",
+   "피타고라스 정리"
+  ],
+  "stem": "그림과 같이 두 점 $\\mathrm{F}(5, 0)$, $\\mathrm{F'}(-5, 0)$을 초점으로 하는 타원이 $x$축과 만나는 점 중 $x$좌표가 양수인 점을 $\\mathrm{A}$라 하자. 점 $\\mathrm{F}$를 중심으로 하고 점 $\\mathrm{A}$를 지나는 원을 $C$라 할 때, 원 $C$ 위의 점 중 $y$좌표가 양수인 점 $\\mathrm{P}$와 타원 위의 점 중 제$2$사분면에 있는 점 $\\mathrm{Q}$가 다음 조건을 만족시킨다.\n(가) 직선 $\\mathrm{PF'}$은 원 $C$에 접한다.\n(나) 두 직선 $\\mathrm{PF'}$, $\\mathrm{QF'}$은 서로 수직이다.\n$\\overline{\\mathrm{QF'}}=\\frac{3}{2}\\overline{\\mathrm{PF}}$일 때, 이 타원의 장축의 길이는? (단, $\\overline{\\mathrm{AF}}<\\overline{\\mathrm{FF'}}$)",
+  "choices": [
+   "$\\frac{25}{2}$",
+   "$13$",
+   "$\\frac{27}{2}$",
+   "$14$",
+   "$\\frac{29}{2}$"
+  ],
+  "figure": "images/edu-2023-04-g3-geom-q27-fig.png",
+  "figureWidthMm": 57,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-geom-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 28,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "포물선의 정의",
+   "원주각",
+   "삼각비"
+  ],
+  "stem": "초점이 $\\mathrm{F}$인 포물선 $C : y^2=4x$ 위의 점 중 제$1$사분면에 있는 점 $\\mathrm{P}$가 있다. 선분 $\\mathrm{PF}$를 지름으로 하는 원을 $O$라 할 때, 원 $O$는 포물선 $C$와 서로 다른 두 점에서 만난다. 원 $O$가 포물선 $C$와 만나는 점 중 $\\mathrm{P}$가 아닌 점을 $\\mathrm{Q}$, 점 $\\mathrm{P}$에서 포물선 $C$의 준선에 내린 수선의 발을 $\\mathrm{H}$라 하자. $\\angle \\mathrm{QHP}=\\alpha$, $\\angle \\mathrm{HPQ}=\\beta$라 할 때, $\\frac{\\tan \\beta}{\\tan \\alpha}=3$이다. $\\frac{\\overline{\\mathrm{QH}}}{\\overline{\\mathrm{PQ}}}$의 값은?",
+  "choices": [
+   "$\\frac{4\\sqrt{6}}{7}$",
+   "$\\frac{3\\sqrt{11}}{7}$",
+   "$\\frac{\\sqrt{102}}{7}$",
+   "$\\frac{\\sqrt{105}}{7}$",
+   "$\\frac{6\\sqrt{3}}{7}$"
+  ],
+  "figure": "images/edu-2023-04-g3-geom-q28-fig.png",
+  "figureWidthMm": 57,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-geom-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 29,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-04]",
+   "[12기하01-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 171,
+  "concepts": [
+   "쌍곡선의 접선의 방정식",
+   "쌍곡선의 정의"
+  ],
+  "stem": "그림과 같이 두 초점이 $\\mathrm{F}(c, 0)$, $\\mathrm{F'}(-c, 0)$ $(c>0)$인 쌍곡선 $\\frac{x^2}{a^2}-\\frac{y^2}{27}=1$ 위의 점 $\\mathrm{P}\\left(\\frac{9}{2}, k\\right)$ $(k>0)$에서의 접선이 $x$축과 만나는 점을 $\\mathrm{Q}$라 하자. 두 점 $\\mathrm{F}$, $\\mathrm{F'}$을 초점으로 하고 점 $\\mathrm{Q}$를 한 꼭짓점으로 하는 쌍곡선이 선분 $\\mathrm{PF'}$과 만나는 두 점을 $\\mathrm{R}$, $\\mathrm{S}$라 하자. $\\overline{\\mathrm{RS}}+\\overline{\\mathrm{SF}}=\\overline{\\mathrm{RF}}+8$일 때, $4\\times\\left(a^2+k^2\\right)$의 값을 구하시오. (단, $a$는 양수이고, 점 $\\mathrm{R}$의 $x$좌표는 점 $\\mathrm{S}$의 $x$좌표보다 크다.)",
+  "choices": [],
+  "figure": "images/edu-2023-04-g3-geom-q29-fig.png",
+  "figureWidthMm": 64,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-geom-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 30,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-01]",
+   "[12기하03-02]",
+   "[12기하01-01]",
+   "[10공수2-01-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 24,
+  "concepts": [
+   "단위벡터",
+   "위치벡터",
+   "포물선",
+   "원의 방정식"
+  ],
+  "stem": "좌표평면에서 포물선 $y^2=2x-2$의 꼭짓점을 $\\mathrm{A}$라 하자. 이 포물선 위를 움직이는 점 $\\mathrm{P}$와 양의 실수 $k$에 대하여\n$\\overrightarrow{\\mathrm{OX}}=\\overrightarrow{\\mathrm{OA}}+\\frac{k}{\\left|\\overrightarrow{\\mathrm{OP}}\\right|}\\overrightarrow{\\mathrm{OP}}$\n를 만족시키는 점 $\\mathrm{X}$가 나타내는 도형을 $C$라 하자. 도형 $C$가 포물선 $y^2=2x-2$와 서로 다른 두 점에서 만나도록 하는 실수 $k$의 최솟값을 $m$이라 할 때, $m^2$의 값을 구하시오. (단, $\\mathrm{O}$는 원점이다.)",
+  "choices": [],
+  "figure": "images/edu-2023-04-g3-geom-q30-fig.png",
+  "figureWidthMm": 52,
+  "outOfCurriculum": false
  }
 ]
