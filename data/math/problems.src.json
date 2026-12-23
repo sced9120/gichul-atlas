@@ -86845,5 +86845,281 @@
   "stem": "좌표평면에서 $\\overline{\\mathrm{AB}}=\\overline{\\mathrm{AC}}$이고 $\\angle\\mathrm{BAC}=\\frac{\\pi}{2}$인 직각삼각형 $\\mathrm{ABC}$에 대하여 두 점 $\\mathrm{P}$, $\\mathrm{Q}$가 다음 조건을 만족시킨다.\n(가) 삼각형 $\\mathrm{APQ}$는 정삼각형이고, $9\\left|\\overrightarrow{\\mathrm{PQ}}\\right|\\overrightarrow{\\mathrm{PQ}}=4\\left|\\overrightarrow{\\mathrm{AB}}\\right|\\overrightarrow{\\mathrm{AB}}$이다.\n(나) $\\overrightarrow{\\mathrm{AC}}\\cdot\\overrightarrow{\\mathrm{AQ}}<0$\n(다) $\\overrightarrow{\\mathrm{PQ}}\\cdot\\overrightarrow{\\mathrm{CB}}=24$\n선분 $\\mathrm{AQ}$ 위의 점 $\\mathrm{X}$에 대하여 $\\left|\\overrightarrow{\\mathrm{XA}}+\\overrightarrow{\\mathrm{XB}}\\right|$의 최솟값을 $m$이라 할 때, $m^2$의 값을 구하시오.",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-09-stat-q23",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 9,
+   "grade": "고3",
+   "no": 23,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-03]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "이항분포",
+   "이항분포의 평균"
+  ],
+  "stem": "확률변수 $X$가 이항분포 $\\mathrm{B}\\left(30, \\frac{1}{5}\\right)$을 따를 때, $\\mathrm{E}(X)$의 값은?",
+  "choices": [
+   "$6$",
+   "$7$",
+   "$8$",
+   "$9$",
+   "$10$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-09-stat-q24",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 9,
+   "grade": "고3",
+   "no": 24,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]",
+   "[10공수1-03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "같은 것이 있는 순열",
+   "최단 거리로 가는 경우의 수"
+  ],
+  "stem": "그림과 같이 직사각형 모양으로 연결된 도로망이 있다. 이 도로망을 따라 $\\mathrm{A}$ 지점에서 출발하여 $\\mathrm{P}$ 지점을 거쳐 $\\mathrm{B}$지점까지 최단 거리로 가는 경우의 수는?",
+  "choices": [
+   "$6$",
+   "$7$",
+   "$8$",
+   "$9$",
+   "$10$"
+  ],
+  "figure": "images/kice-2024-09-stat-q24-fig.png",
+  "figureWidthMm": 50,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-09-stat-q25",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 9,
+   "grade": "고3",
+   "no": 25,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-02]",
+   "[12확통02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "배반사건",
+   "확률의 덧셈정리"
+  ],
+  "stem": "두 사건 $A$, $B$에 대하여 $A$와 $B^{C}$은 서로 배반사건이고\n$\\mathrm{P}(A\\cap B)=\\frac{1}{5}$, $\\mathrm{P}(A)+\\mathrm{P}(B)=\\frac{7}{10}$\n일 때, $\\mathrm{P}\\left(A^{C}\\cap B\\right)$의 값은? (단, $A^{C}$은 $A$의 여사건이다.)",
+  "choices": [
+   "$\\frac{1}{10}$",
+   "$\\frac{1}{5}$",
+   "$\\frac{3}{10}$",
+   "$\\frac{2}{5}$",
+   "$\\frac{1}{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-09-stat-q26",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 9,
+   "grade": "고3",
+   "no": 26,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "정규분포",
+   "정규분포의 표준화"
+  ],
+  "stem": "어느 고등학교의 수학 시험에 응시한 수험생의 시험 점수는 평균이 $68$점, 표준편차가 $10$점인 정규분포를 따른다고 한다. 이 수학 시험에 응시한 수험생 중 임의로 선택한 수험생 한 명의 시험 점수가 $55$점 이상이고 $78$점 이하일 확률을 오른쪽 표준정규분포표를 이용하여 구한 것은?\n$z$ | $\\mathrm{P}(0 \\leq Z \\leq z)$\n$1.0$ | $0.3413$\n$1.1$ | $0.3643$\n$1.2$ | $0.3849$\n$1.3$ | $0.4032$",
+  "choices": [
+   "$0.7262$",
+   "$0.7445$",
+   "$0.7492$",
+   "$0.7675$",
+   "$0.7881$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-09-stat-q27",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 9,
+   "grade": "고3",
+   "no": 27,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-02]",
+   "[12확통02-03]",
+   "[12확통02-01]",
+   "[10공수1-03-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "확률의 덧셈정리",
+   "여사건의 확률",
+   "일대일함수의 개수"
+  ],
+  "stem": "두 집합 $X=\\{1, 2, 3, 4\\}$, $Y=\\{1, 2, 3, 4, 5, 6, 7\\}$에 대하여 $X$에서 $Y$로의 모든 일대일함수 $f$ 중에서 임의로 하나를 선택할 때, 이 함수가 다음 조건을 만족시킬 확률은?\n(가) $f(2)=2$\n(나) $f(1)\\times f(2)\\times f(3)\\times f(4)$는 $4$의 배수이다.",
+  "choices": [
+   "$\\frac{1}{14}$",
+   "$\\frac{3}{35}$",
+   "$\\frac{1}{10}$",
+   "$\\frac{4}{35}$",
+   "$\\frac{9}{70}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-09-stat-q28",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 9,
+   "grade": "고3",
+   "no": 28,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-06]",
+   "[12확통02-06]",
+   "[12확통02-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "표본평균의 확률",
+   "확률의 곱셈정리",
+   "확률의 덧셈정리"
+  ],
+  "stem": "주머니 $\\mathrm{A}$에는 숫자 $1$, $2$, $3$이 하나씩 적힌 $3$개의 공이 들어 있고, 주머니 $\\mathrm{B}$에는 숫자 $1$, $2$, $3$, $4$가 하나씩 적힌 $4$개의 공이 들어 있다. 두 주머니 $\\mathrm{A}$, $\\mathrm{B}$와 한 개의 주사위를 사용하여 다음 시행을 한다.\n주사위를 한 번 던져\n나온 눈의 수가 $3$의 배수이면\n주머니 $\\mathrm{A}$에서 임의로 $2$개의 공을 동시에 꺼내고,\n나온 눈의 수가 $3$의 배수가 아니면\n주머니 $\\mathrm{B}$에서 임의로 $2$개의 공을 동시에 꺼낸다.\n꺼낸 $2$개의 공에 적혀 있는 수의 차를 기록한 후,\n공을 꺼낸 주머니에 이 $2$개의 공을 다시 넣는다.\n이 시행을 $2$번 반복하여 기록한 두 개의 수의 평균을 $\\overline{X}$라 할 때, $\\mathrm{P}\\left(\\overline{X}=2\\right)$의 값은?",
+  "choices": [
+   "$\\frac{11}{81}$",
+   "$\\frac{13}{81}$",
+   "$\\frac{5}{27}$",
+   "$\\frac{17}{81}$",
+   "$\\frac{19}{81}$"
+  ],
+  "figure": "images/kice-2024-09-stat-q28-fig.png",
+  "figureWidthMm": 71,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-09-stat-q29",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 9,
+   "grade": "고3",
+   "no": 29,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-05]",
+   "[12확통02-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 62,
+  "concepts": [
+   "독립시행의 확률",
+   "확률의 덧셈정리"
+  ],
+  "stem": "앞면에는 문자 $\\mathrm{A}$, 뒷면에는 문자 $\\mathrm{B}$가 적힌 한 장의 카드가 있다. 이 카드와 한 개의 동전을 사용하여 다음 시행을 한다.\n동전을 두 번 던져\n앞면이 나온 횟수가 $2$이면 카드를 한 번 뒤집고,\n앞면이 나온 횟수가 $0$ 또는 $1$이면 카드를 그대로 둔다.\n처음에 문자 $\\mathrm{A}$가 보이도록 카드가 놓여 있을 때, 이 시행을 $5$번 반복한 후 문자 $\\mathrm{B}$가 보이도록 카드가 놓일 확률은 $p$이다. $128\\times p$의 값을 구하시오.",
+  "choices": [],
+  "figure": "images/kice-2024-09-stat-q29-fig.png",
+  "figureWidthMm": 28,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-09-stat-q30",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 9,
+   "grade": "고3",
+   "no": 30,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 336,
+  "concepts": [
+   "중복조합",
+   "경우 나누기"
+  ],
+  "stem": "다음 조건을 만족시키는 $13$ 이하의 자연수 $a$, $b$, $c$, $d$의 모든 순서쌍 $(a, b, c, d)$의 개수를 구하시오.\n(가) $a\\leq b\\leq c\\leq d$\n(나) $a\\times d$는 홀수이고, $b+c$는 짝수이다.",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
