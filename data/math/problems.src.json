@@ -81214,5 +81214,292 @@
   "stem": "함수 $f(x)=|x-k|-4$ ($k$는 실수)와 양의 실수 $a$ $(a\\neq 1)$에 대하여 함수 $g(x)$를\n$g(x)=\\begin{cases} a^{-f(x)} & (f(x)<0) \\\\ a^{f(x)} & (f(x)\\geq 0) \\end{cases}$\n이라 하자. 함수 $y=g(x)$의 그래프와 직선 $y=16$의 교점의 개수가 $3$이고 $g(1)=16$일 때, 모든 $f(a-2)$의 값의 합을 구하시오.",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-06-calc-q23",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 6,
+   "grade": "고3",
+   "no": 23,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-02]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "수열의 극한",
+   "무리식의 유리화"
+  ],
+  "stem": "$\\lim_{n\\to\\infty}\\left(\\sqrt{n^2+9n}-\\sqrt{n^2+4n}\\right)$의 값은?",
+  "choices": [
+   "$\\frac{1}{2}$",
+   "$1$",
+   "$\\frac{3}{2}$",
+   "$2$",
+   "$\\frac{5}{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-06-calc-q24",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 6,
+   "grade": "고3",
+   "no": 24,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-06]",
+   "[12미적Ⅱ-02-04]",
+   "[12미적Ⅱ-02-05]",
+   "[12미적Ⅱ-02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "매개변수로 나타낸 함수의 미분법",
+   "몫의 미분법",
+   "로그함수의 미분"
+  ],
+  "stem": "매개변수 $t$로 나타내어진 곡선\n$x=\\frac{5t}{t^2+1}$, $y=3\\ln\\left(t^2+1\\right)$\n에서 $t=2$일 때, $\\frac{dy}{dx}$의 값은?",
+  "choices": [
+   "$-1$",
+   "$-2$",
+   "$-3$",
+   "$-4$",
+   "$-5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-06-calc-q25",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 6,
+   "grade": "고3",
+   "no": 25,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-01]",
+   "[12미적Ⅰ-01-02]",
+   "[12대수01-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "지수함수의 극한",
+   "극한의 성질을 이용한 미정계수"
+  ],
+  "stem": "$\\lim_{x\\to 0}\\frac{2^{ax+b}-8}{2^{bx}-1}=16$일 때, $a+b$의 값은?\n(단, $a$와 $b$는 $0$이 아닌 상수이다.)",
+  "choices": [
+   "$9$",
+   "$10$",
+   "$11$",
+   "$12$",
+   "$13$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-06-calc-q26",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 6,
+   "grade": "고3",
+   "no": 26,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-10]",
+   "[12미적Ⅱ-02-09]",
+   "[12미적Ⅱ-02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "방정식의 실근의 개수",
+   "함수의 극대와 극소",
+   "로그함수의 미분"
+  ],
+  "stem": "$x$에 대한 방정식 $x^2-5x+2\\ln x=t$의 서로 다른 실근의 개수가 $2$가 되도록 하는 모든 실수 $t$의 값의 합은?",
+  "choices": [
+   "$-\\frac{17}{2}$",
+   "$-\\frac{33}{4}$",
+   "$-8$",
+   "$-\\frac{31}{4}$",
+   "$-\\frac{15}{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-06-calc-q27",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 6,
+   "grade": "고3",
+   "no": 27,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-03]",
+   "[12미적Ⅱ-02-02]",
+   "[12미적Ⅰ-02-05]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "삼각함수의 극한",
+   "탄젠트함수의 덧셈정리",
+   "접선의 기울기"
+  ],
+  "stem": "실수 $t\\,(0<t<\\pi)$에 대하여 곡선 $y=\\sin x$ 위의 점 $\\mathrm{P}(t,\\sin t)$에서의 접선과 점 $\\mathrm{P}$를 지나고 기울기가 $-1$인 직선이 이루는 예각의 크기를 $\\theta$라 할 때, $\\lim_{t\\to\\pi-}\\frac{\\tan\\theta}{(\\pi-t)^2}$의 값은?",
+  "choices": [
+   "$\\frac{1}{16}$",
+   "$\\frac{1}{8}$",
+   "$\\frac{1}{4}$",
+   "$\\frac{1}{2}$",
+   "$1$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-06-calc-q28",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 6,
+   "grade": "고3",
+   "no": 28,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-05]",
+   "[12미적Ⅱ-02-09]",
+   "[12미적Ⅱ-02-01]",
+   "[12미적Ⅱ-02-03]",
+   "[12미적Ⅰ-01-04]",
+   "[12대수02-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "합성함수의 미분법",
+   "함수의 최대와 최소",
+   "연속함수의 성질",
+   "삼각함수의 성질"
+  ],
+  "stem": "두 상수 $a\\,(a>0)$, $b$에 대하여 실수 전체의 집합에서 연속인 함수 $f(x)$가 다음 조건을 만족시킬 때, $a\\times b$의 값은?\n(가) 모든 실수 $x$에 대하여\n$\\{f(x)\\}^2+2f(x)=a\\cos^3\\pi x\\times e^{\\sin^2\\pi x}+b$\n이다.\n(나) $f(0)=f(2)+1$",
+  "choices": [
+   "$-\\frac{1}{16}$",
+   "$-\\frac{7}{64}$",
+   "$-\\frac{5}{32}$",
+   "$-\\frac{13}{64}$",
+   "$-\\frac{1}{4}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-06-calc-q29",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 6,
+   "grade": "고3",
+   "no": 29,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-07]",
+   "[12미적Ⅱ-02-08]",
+   "[10공수1-02-03]",
+   "[10공수2-01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 5,
+  "concepts": [
+   "음함수의 미분법",
+   "접선의 기울기",
+   "이차방정식의 근과 계수의 관계",
+   "두 직선의 수직 조건"
+  ],
+  "stem": "세 실수 $a$, $b$, $k$에 대하여 두 점 $\\mathrm{A}(a,a+k)$, $\\mathrm{B}(b,b+k)$가 곡선 $C:x^2-2xy+2y^2=15$ 위에 있다. 곡선 $C$ 위의 점 $\\mathrm{A}$에서의 접선과 곡선 $C$ 위의 점 $\\mathrm{B}$에서의 접선이 서로 수직일 때, $k^2$의 값을 구하시오. (단, $a+2k\\neq 0$, $b+2k\\neq 0$)",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-06-calc-q30",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 6,
+   "grade": "고3",
+   "no": 30,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-05]",
+   "[12미적Ⅱ-01-04]",
+   "[12대수03-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 24,
+  "concepts": [
+   "등비급수의 합",
+   "급수의 수렴 조건",
+   "등비수열"
+  ],
+  "stem": "수열 $\\{a_n\\}$은 등비수열이고, 수열 $\\{b_n\\}$을 모든 자연수 $n$에 대하여\n$b_n=\\begin{cases} -1 & (a_n\\le -1) \\\\ a_n & (a_n>-1) \\end{cases}$\n이라 할 때, 수열 $\\{b_n\\}$은 다음 조건을 만족시킨다.\n(가) 급수 $\\sum_{n=1}^{\\infty}b_{2n-1}$은 수렴하고 그 합은 $-3$이다.\n(나) 급수 $\\sum_{n=1}^{\\infty}b_{2n}$은 수렴하고 그 합은 $8$이다.\n$b_3=-1$일 때, $\\sum_{n=1}^{\\infty}|a_n|$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
