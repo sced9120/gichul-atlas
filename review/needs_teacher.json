@@ -188,5 +188,46 @@
    "figureWidthMm": 54,
    "outOfCurriculum": false
   }
+ },
+ {
+  "id": "kice-2024-09-calc-q27",
+  "reason": "오르빗 NEEDS_TEACHER: 곡선의 길이를 묻는 문항. 2022 [12미적Ⅱ-03-07] 문장(속도와 거리)에 곡선의 길이가 없고 기준 자료(2차 자료)·legacy-map·선례로 교육과정 안/밖을 확정할 수 없음. 선생님 결정 필요: [12미적Ⅱ-03-07] 로 outOfCurriculum false / true 중 어느 쪽인지. 전사·정답(①, 23/8)·배점은 확인됨.",
+  "draft": {
+   "id": "kice-2024-09-calc-q27",
+   "area": "math",
+   "src": {
+    "org": "kice",
+    "year": 2024,
+    "month": 9,
+    "grade": "고3",
+    "no": 27,
+    "subject": "미적분"
+   },
+   "subject": "미적분II",
+   "unit": "적분법",
+   "standards": [
+    "[12미적Ⅱ-03-07]",
+    "[12미적Ⅱ-03-01]",
+    "[12미적Ⅱ-02-01]"
+   ],
+   "points": 3,
+   "rate": null,
+   "type": "선택형",
+   "answer": 1,
+   "concepts": [
+    "곡선의 길이",
+    "지수함수의 정적분",
+    "절댓값이 있는 함수"
+   ],
+   "stem": "$x=-\\ln 4$에서 $x=1$까지의 곡선 $y=\\frac{1}{2}\\left(\\left|e^x-1\\right|-e^{|x|}+1\\right)$의 길이는?",
+   "choices": [
+    "$\\frac{23}{8}$",
+    "$\\frac{13}{4}$",
+    "$\\frac{29}{8}$",
+    "$4$",
+    "$\\frac{35}{8}$"
+   ],
+   "outOfCurriculum": false
+  }
  }
 ]
