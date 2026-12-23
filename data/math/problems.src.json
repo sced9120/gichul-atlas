@@ -83633,5 +83633,998 @@
   "stem": "집합 $X=\\{1,2,3,4,5,6,7\\}$에 대하여 다음 조건을 만족시키는 함수 $f:X\\rightarrow X$의 개수를 구하시오.\n(가) $f(7)-f(1)=3$\n(나) $5$ 이하의 모든 자연수 $n$에 대하여 $f(n)\\le f(n+2)$이다.\n(다) $\\frac{1}{3}|f(2)-f(1)|$과 $\\frac{1}{3}\\sum_{k=1}^{4}f(2k-1)$의 값은 모두 자연수이다.",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q1",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 1
+  },
+  "subject": "공통수학1",
+  "unit": "다항식",
+  "standards": [
+   "[10공수1-01-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "다항식의 덧셈",
+   "동류항 정리"
+  ],
+  "stem": "두 다항식 $A=x^2-2x+1$, $B=2x^2+2x-2$에 대하여 $A+B$를 간단히 하면?",
+  "choices": [
+   "$x^2-x-1$",
+   "$x^2+x+1$",
+   "$x^2+1$",
+   "$3x^2-1$",
+   "$3x^2+1$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q2",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 2
+  },
+  "subject": "공통수학1",
+  "unit": "다항식",
+  "standards": [
+   "[10공수1-01-02]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "항등식의 성질",
+   "계수 비교"
+  ],
+  "stem": "등식 $x^2+(a+2)x=x^2+4x+(b-1)$이 $x$에 대한 항등식일 때, 두 상수 $a$, $b$에 대하여 $a+b$의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q3",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 3
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "두 점 사이의 거리",
+   "원점과 점 사이의 거리"
+  ],
+  "stem": "좌표평면 위의 점 $\\mathrm{A}(a, 3)$에 대하여 $\\overline{\\mathrm{OA}}=4$일 때, $a^2$의 값은? (단, $\\mathrm{O}$는 원점이다.)",
+  "choices": [
+   "$6$",
+   "$7$",
+   "$8$",
+   "$9$",
+   "$10$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q4",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 4
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-09]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "연립일차부등식",
+   "정수해의 개수"
+  ],
+  "stem": "연립부등식\n$\\begin{cases} x+6 \\le 4x \\\\ 3x+4<x+16 \\end{cases}$\n을 만족시키는 모든 정수 $x$의 개수는?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q5",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 5
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "복소수의 나눗셈",
+   "켤레복소수",
+   "복소수가 서로 같을 조건"
+  ],
+  "stem": "등식 $\\frac{2}{1-i}=a+bi$를 만족시키는 두 실수 $a$, $b$에 대하여 $a+b$의 값은? (단, $i=\\sqrt{-1}$)",
+  "choices": [
+   "$-2$",
+   "$-1$",
+   "$0$",
+   "$1$",
+   "$2$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q6",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 6
+  },
+  "subject": "공통수학1",
+  "unit": "다항식",
+  "standards": [
+   "[10공수1-01-02]",
+   "[10공수1-01-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "인수정리",
+   "다항식의 인수분해",
+   "항등식의 성질"
+  ],
+  "stem": "다항식 $x^3+ax^2+bx+3$이 $(x+1)^2$으로 나누어떨어질 때, 두 상수 $a$, $b$에 대하여 $a+b$의 값은?",
+  "choices": [
+   "$10$",
+   "$11$",
+   "$12$",
+   "$13$",
+   "$14$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q7",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 7
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "선분의 외분점",
+   "직선 위의 점"
+  ],
+  "stem": "좌표평면 위의 두 점 $\\mathrm{A}(-5, -1)$, $\\mathrm{B}(a, 1)$에 대하여 선분 $\\mathrm{AB}$를 $2:1$로 외분하는 점이 직선 $y=x$ 위에 있을 때, 상수 $a$의 값은?",
+  "choices": [
+   "$-2$",
+   "$-1$",
+   "$0$",
+   "$1$",
+   "$2$"
+  ],
+  "outOfCurriculum": true
+ },
+ {
+  "id": "edu-2023-09-g1-q8",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 8
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "이차방정식의 근과 계수의 관계",
+   "곱셈 공식의 변형"
+  ],
+  "stem": "이차방정식 $x^2+2x+7=0$의 서로 다른 두 근을 $\\alpha$, $\\beta$라 할 때, $\\alpha^2+\\alpha\\beta+\\beta^2$의 값은?",
+  "choices": [
+   "$-3$",
+   "$-1$",
+   "$1$",
+   "$3$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q9",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 9
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-08]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "연립이차방정식",
+   "대입법"
+  ],
+  "stem": "연립방정식\n$\\begin{cases} 2x-y=1 \\\\ 5x^2-y^2=-5 \\end{cases}$\n의 해를 $x=\\alpha$, $y=\\beta$라 할 때, $\\alpha-\\beta$의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q10",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 10
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "두 직선의 평행 조건",
+   "직선의 방정식"
+  ],
+  "stem": "좌표평면 위의 점 $(1, a)$를 지나고 직선 $4x-2y+1=0$과 평행한 직선의 방정식이 $bx-y+5=0$일 때, 두 상수 $a$, $b$에 대하여 $a \\times b$의 값은?",
+  "choices": [
+   "$6$",
+   "$8$",
+   "$10$",
+   "$12$",
+   "$14$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q11",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 11
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "원의 방정식",
+   "원의 중심",
+   "이차함수의 꼭짓점"
+  ],
+  "stem": "두 상수 $a$, $b$에 대하여 이차함수 $y=x^2-4x+a$의 그래프의 꼭짓점을 $\\mathrm{A}$라 할 때, 점 $\\mathrm{A}$는 원 $x^2+y^2+bx+4y-17=0$의 중심과 일치한다. $a+b$의 값은?",
+  "choices": [
+   "$-1$",
+   "$-2$",
+   "$-3$",
+   "$-4$",
+   "$-5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q12",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 12
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-11]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "연립이차부등식",
+   "정수해의 개수"
+  ],
+  "stem": "연립부등식\n$\\begin{cases} x^2-4x-12\\le 0 \\\\ x^2-4x+4>0 \\end{cases}$\n을 만족시키는 모든 정수 $x$의 개수는?",
+  "choices": [
+   "$5$",
+   "$6$",
+   "$7$",
+   "$8$",
+   "$9$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q13",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 13
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-11]",
+   "[10공수1-02-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "이차부등식",
+   "항상 성립하는 부등식",
+   "판별식"
+  ],
+  "stem": "모든 실수 $x$에 대하여 이차부등식\n$x^2+(m+2)x+2m+1>0$\n이 성립하도록 하는 모든 정수 $m$의 값의 합은?",
+  "choices": [
+   "$3$",
+   "$4$",
+   "$5$",
+   "$6$",
+   "$7$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q14",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 14
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "점과 직선 사이의 거리",
+   "직선의 방정식",
+   "정사각형의 넓이"
+  ],
+  "stem": "그림과 같이 좌표평면 위에 점 $\\mathrm{A}(a,\\,6)\\,(a>0)$과 두 점 $(6,\\,0)$, $(0,\\,3)$을 지나는 직선 $l$이 있다. 직선 $l$ 위의 서로 다른 두 점 $\\mathrm{B}$, $\\mathrm{C}$와 제$1$사분면 위의 점 $\\mathrm{D}$를 사각형 $\\mathrm{ABCD}$가 정사각형이 되도록 잡는다. 정사각형 $\\mathrm{ABCD}$의 넓이가 $\\frac{81}{5}$일 때, $a$의 값은?",
+  "choices": [
+   "$2$",
+   "$\\frac{9}{4}$",
+   "$\\frac{5}{2}$",
+   "$\\frac{11}{4}$",
+   "$3$"
+  ],
+  "figure": "images/edu-2023-09-g1-q14-fig.png",
+  "figureWidthMm": 49,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q15",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 15
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-05]",
+   "[10공수1-02-02]",
+   "[10공수2-01-06]",
+   "[10공수2-01-07]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "이차함수의 그래프와 직선의 접함",
+   "판별식",
+   "평행이동",
+   "대칭이동"
+  ],
+  "stem": "이차함수 $y=-x^2$의 그래프를 $x$축에 대하여 대칭이동한 후, $x$축의 방향으로 $4$만큼, $y$축의 방향으로 $m$만큼 평행이동한 그래프가 직선 $y=2x+3$에 접할 때, 상수 $m$의 값은?",
+  "choices": [
+   "$8$",
+   "$9$",
+   "$10$",
+   "$11$",
+   "$12$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q16",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 16
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-07]",
+   "[10공수2-01-04]",
+   "[10공수2-01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "대칭이동",
+   "거리의 합의 최솟값",
+   "원의 방정식",
+   "두 점 사이의 거리"
+  ],
+  "stem": "그림과 같이 좌표평면 위에 두 원\n$C_1 : (x-8)^2+(y-2)^2=4$,\n$C_2 : (x-3)^2+(y+4)^2=4$\n와 직선 $y=x$가 있다. 점 $\\mathrm{A}$는 원 $C_1$ 위에 있고, 점 $\\mathrm{B}$는 원 $C_2$ 위에 있다. 점 $\\mathrm{P}$는 $x$축 위에 있고, 점 $\\mathrm{Q}$는 직선 $y=x$ 위에 있을 때, $\\overline{\\mathrm{AP}}+\\overline{\\mathrm{PQ}}+\\overline{\\mathrm{QB}}$의 최솟값은? (단, 세 점 $\\mathrm{A}$, $\\mathrm{P}$, $\\mathrm{Q}$는 서로 다른 점이다.)",
+  "choices": [
+   "$7$",
+   "$8$",
+   "$9$",
+   "$10$",
+   "$11$"
+  ],
+  "figure": "images/edu-2023-09-g1-q16-fig.png",
+  "figureWidthMm": 64,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q17",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 17
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-02]",
+   "[10공수2-01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "두 직선의 수직 조건",
+   "직선의 방정식",
+   "선분의 내분점"
+  ],
+  "stem": "그림과 같이 $\\angle \\mathrm{A}=\\angle \\mathrm{B}=90^{\\circ}$, $\\overline{\\mathrm{AB}}=4$, $\\overline{\\mathrm{BC}}=8$인 사다리꼴 $\\mathrm{ABCD}$에 대하여 선분 $\\mathrm{AD}$를 $2:1$로 내분하는 점을 $\\mathrm{P}$라 하자. 두 직선 $\\mathrm{AC}$, $\\mathrm{BP}$가 점 $\\mathrm{Q}$에서 서로 수직으로 만날 때, 삼각형 $\\mathrm{AQD}$의 넓이는?",
+  "choices": [
+   "$\\frac{6}{5}$",
+   "$\\frac{13}{10}$",
+   "$\\frac{7}{5}$",
+   "$\\frac{3}{2}$",
+   "$\\frac{8}{5}$"
+  ],
+  "figure": "images/edu-2023-09-g1-q17-fig.png",
+  "figureWidthMm": 52,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q18",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 18
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-07]",
+   "[10공수1-02-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "삼차방정식",
+   "이차방정식의 근과 계수의 관계",
+   "허근"
+  ],
+  "stem": "세 실수 $a$, $b$, $c$에 대하여 삼차다항식\n$P(x)=x^3+ax^2+bx+c$\n가 다음 조건을 만족시킨다.\n(가) $x$에 대한 삼차방정식 $P(x)=0$은 한 실근과 서로 다른 두 허근을 갖고, 서로 다른 두 허근의 곱은 $5$이다.\n(나) $x$에 대한 삼차방정식 $P(3x-1)=0$은 한 근 $0$과 서로 다른 두 허근을 갖고, 서로 다른 두 허근의 합은 $2$이다.\n$a+b+c$의 값은?",
+  "choices": [
+   "$3$",
+   "$4$",
+   "$5$",
+   "$6$",
+   "$7$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q19",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 19
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-05]",
+   "[10공수2-01-03]",
+   "[10공수2-01-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "원과 직선의 위치 관계",
+   "점과 직선 사이의 거리",
+   "현의 길이"
+  ],
+  "stem": "그림과 같이 기울기가 $2$인 직선 $l$이 원 $x^2+y^2=10$과 제$2$사분면 위의 점 $\\mathrm{A}$, 제$3$사분면 위의 점 $\\mathrm{B}$에서 만나고 $\\overline{\\mathrm{AB}}=2\\sqrt{5}$이다. 직선 $\\mathrm{OA}$와 원이 만나는 점 중 $\\mathrm{A}$가 아닌 점을 $\\mathrm{C}$라 하자. 점 $\\mathrm{C}$를 지나고 $x$축과 평행한 직선이 직선 $l$과 만나는 점을 $\\mathrm{D}(a,\\,b)$라 할 때, 두 상수 $a$, $b$에 대하여 $a+b$의 값은? (단, $\\mathrm{O}$는 원점이다.)",
+  "choices": [
+   "$-8$",
+   "$-\\frac{15}{2}$",
+   "$-7$",
+   "$-\\frac{13}{2}$",
+   "$-6$"
+  ],
+  "figure": "images/edu-2023-09-g1-q19-fig.png",
+  "figureWidthMm": 49,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q20",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 20
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-04]",
+   "[10공수2-01-01]",
+   "[10공수2-01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "원의 방정식",
+   "선분의 내분점",
+   "두 점 사이의 거리",
+   "두 직선의 수직 조건"
+  ],
+  "stem": "좌표평면 위에 세 점 $\\mathrm{A}(0,\\,4)$, $\\mathrm{B}(4,\\,4)$, $\\mathrm{C}(4,\\,0)$이 있다. 세 선분 $\\mathrm{OA}$, $\\mathrm{AB}$, $\\mathrm{BC}$를 $m:n\\,(m>0,\\,n>0)$으로 내분하는 점을 각각 $\\mathrm{P}$, $\\mathrm{Q}$, $\\mathrm{R}$라 하고, 세 점 $\\mathrm{P}$, $\\mathrm{Q}$, $\\mathrm{R}$를 지나는 원을 $C$라 할 때, <보기>에서 옳은 것만을 있는 대로 고른 것은? (단, $\\mathrm{O}$는 원점이다.)\n<보기>\nㄱ. $m=n$일 때, 점 $\\mathrm{P}$의 좌표는 $(0,\\,2)$이다.\nㄴ. 점 $\\left(\\frac{4m}{m+n},\\,0\\right)$은 원 $C$ 위의 점이다.\nㄷ. 원 $C$가 $x$축과 만나는 서로 다른 두 점 사이의 거리가 $3$일 때, $\\overline{\\mathrm{PQ}}=\\frac{5\\sqrt{2}}{2}$이다.",
+  "choices": [
+   "ㄱ",
+   "ㄷ",
+   "ㄱ, ㄴ",
+   "ㄱ, ㄷ",
+   "ㄱ, ㄴ, ㄷ"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q21",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 21
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-04]",
+   "[10공수1-02-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "이차방정식과 이차함수의 관계",
+   "이차방정식의 실근",
+   "이차함수의 그래프"
+  ],
+  "stem": "이차함수 $f(x)$와 이차항의 계수가 $1$인 이차함수 $g(x)$에 대하여 $x$에 대한 이차방정식\n$\\{x-f(k)\\}\\{x-g(k)\\}=0$\n이 서로 다른 두 실근 $0$, $4$를 갖도록 하는 모든 실수 $k$의 개수가 $3$이다. $f(2)=4$일 때, $g(8)-f(8)$의 값은?",
+  "choices": [
+   "$62$",
+   "$64$",
+   "$66$",
+   "$68$",
+   "$70$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q22",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 22
+  },
+  "subject": "공통수학1",
+  "unit": "다항식",
+  "standards": [
+   "[10공수1-01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 3,
+  "concepts": [
+   "나머지정리",
+   "다항식의 나눗셈"
+  ],
+  "stem": "다항식 $x^3-3x^2+3x-6$을 $x-3$으로 나누었을 때의 나머지를 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 23
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-10]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 15,
+  "concepts": [
+   "절댓값을 포함한 일차부등식",
+   "정수해"
+  ],
+  "stem": "부등식 $|x-5|<2$를 만족시키는 모든 정수 $x$의 값의 합을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 24
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 7,
+  "concepts": [
+   "이차방정식의 판별식",
+   "실근 조건"
+  ],
+  "stem": "$x$에 대한 이차방정식 $x^2+2ax+a^2+4a-28=0$이 실근을 갖도록 하는 모든 자연수 $a$의 개수를 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 25
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-02]",
+   "[10공수1-02-03]",
+   "[10공수1-02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 10,
+  "concepts": [
+   "이차방정식의 허근",
+   "켤레복소수",
+   "근과 계수의 관계"
+  ],
+  "stem": "$x$에 대한 이차방정식 $x^2-px+p+19=0$이 서로 다른 두 허근을 갖는다. 한 허근의 허수부분이 $2$일 때, 양의 실수 $p$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 26
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-05]",
+   "[10공수2-01-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 8,
+  "concepts": [
+   "원의 접선의 방정식",
+   "원과 직선의 위치 관계",
+   "점과 직선 사이의 거리"
+  ],
+  "stem": "좌표평면에서 원 $x^2+y^2=25$ 위의 점 $(3,\\,-4)$에서의 접선이 원 $(x-6)^2+(y-8)^2=r^2$과 만나도록 하는 자연수 $r$의 최솟값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 27
+  },
+  "subject": "공통수학1",
+  "unit": "다항식",
+  "standards": [
+   "[10공수1-01-02]",
+   "[10공수1-01-01]",
+   "[10공수1-01-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 91,
+  "concepts": [
+   "나머지정리",
+   "다항식의 나눗셈",
+   "인수분해"
+  ],
+  "stem": "다항식 $P(x)$에 대하여 $(x-2)P(x)-x^2$을 $P(x)-x$로 나누었을 때의 몫은 $Q(x)$, 나머지는 $P(x)-3x$이다. $P(x)$를 $Q(x)$로 나눈 나머지가 $10$일 때, $P(30)$의 값을 구하시오. (단, 다항식 $P(x)-x$는 $0$이 아니다.)",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 28
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-06]",
+   "[10공수1-02-05]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 121,
+  "concepts": [
+   "이차함수의 최대·최소",
+   "이차함수의 그래프와 직선의 교점",
+   "사각형의 넓이"
+  ],
+  "stem": "그림과 같이 $2<a<4$인 실수 $a$에 대하여 두 함수 $f(x)=ax^2$, $g(x)=-a(x-a)^2+a^2$의 그래프가 있다. 직선 $y=4a$와 함수 $y=f(x)$의 그래프가 만나는 점을 각각 $\\mathrm{A}$, $\\mathrm{B}$라 하고, 직선 $y=ax$와 함수 $y=g(x)$의 그래프가 만나는 점을 각각 $\\mathrm{C}$, $\\mathrm{D}$라 하자. 사각형 $\\mathrm{ACDB}$의 넓이의 최댓값을 $M$이라 할 때, $8\\times M$의 값을 구하시오. (단, 점 $\\mathrm{A}$의 $x$좌표는 점 $\\mathrm{B}$의 $x$좌표보다 작고, 점 $\\mathrm{C}$의 $x$좌표는 점 $\\mathrm{D}$의 $x$좌표보다 작다.)",
+  "choices": [],
+  "figure": "images/edu-2023-09-g1-q28-fig.png",
+  "figureWidthMm": 50,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 29
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-03]",
+   "[10공수2-01-01]",
+   "[10공수2-01-02]",
+   "[10공수2-01-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 17,
+  "concepts": [
+   "삼각형의 무게중심",
+   "점과 직선 사이의 거리",
+   "두 직선의 수직 조건",
+   "원의 중심과 현"
+  ],
+  "stem": "좌표평면 위의 세 점 $\\mathrm{A}(-5,\\,-1)$, $\\mathrm{B}$, $\\mathrm{C}$가 다음 조건을 만족시킨다.\n(가) 삼각형 $\\mathrm{ABC}$의 무게중심의 좌표는 $(-1,\\,1)$이다.\n(나) 세 점 $\\mathrm{A}$, $\\mathrm{B}$, $\\mathrm{C}$를 지나는 원의 중심은 원점이다.\n삼각형 $\\mathrm{ABC}$의 넓이가 $\\frac{q}{p}\\sqrt{105}$일 때, $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-09-g1-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 9,
+   "grade": "고1",
+   "no": 30
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-06]",
+   "[10공수2-01-04]",
+   "[10공수1-02-05]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 82,
+  "concepts": [
+   "원의 평행이동",
+   "축에 접하는 원",
+   "이차함수의 그래프와 직선의 위치 관계"
+  ],
+  "stem": "이차함수 $y=f(x)$가 있다. 중심이 함수 $y=f(x)$의 그래프 위에 있고 반지름의 길이가 $1$인 원 중에서 다음 조건을 만족시키는 중심이 서로 다른 원의 개수는 $5$이다.\n원을 $x$축의 방향으로 $m$만큼, $y$축의 방향으로 $m$만큼 평행이동한 원이 $x$축과 $y$축에 동시에 접하도록 하는 실수 $m$의 값이 $1$개 이상 존재한다.\n이 $5$개의 원의 중심의 $x$좌표를 작은 수부터 크기 순서대로 $x_1$, $x_2$, $x_3$, $x_4$, $x_5$라 하자.\n$x_1=0$, $x_2+x_3+x_4+x_5=20$\n이고 $x_1\\le x\\le x_5$에서 함수 $f(x)$의 최솟값이 $0$보다 클 때, $f(20)$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
