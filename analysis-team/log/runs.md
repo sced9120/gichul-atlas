@@ -197,3 +197,4 @@
 - 2026-12-23T09:28+09:00 · kice-2024-06-stat 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · 대화 실행 1회차
 - 2026-12-23T09:30+09:00 · edu-2023-07-g3-common 1–22 · 추가 22 · 확인 필요 0 · 수준: 전사 sonnet-low/sonnet-medium, 분류 opus-low, 오르빗 opus-low · 대화 실행 1회차
 - 2026-12-23T09:30+09:00 · edu-2023-07-g3-calc 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · 대화 실행 1회차
+- 2026-12-23T09:31+09:00 · edu-2023-07-g3-geom 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · 대화 실행 1회차
