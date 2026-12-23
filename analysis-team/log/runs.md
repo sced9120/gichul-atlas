@@ -203,3 +203,4 @@
 - 2026-12-23T09:35+09:00 · edu-2023-09-g2 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/sonnet-medium, 분류 opus-medium, 오르빗 opus-low/opus-medium · 대화 실행 2회차
 - 2026-12-23T09:36+09:00 · kice-2024-09-common 1–22 · 추가 22 · 확인 필요 0 · 수준: 전사 sonnet-low/sonnet-medium, 분류 opus-low, 오르빗 opus-low · 대화 실행 2회차
 - 2026-12-23T09:38+09:00 · kice-2024-09-calc 23–30 · 추가 7 · 확인 필요 1 (q27 곡선의 길이) · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · 대화 실행 2회차
+- 2026-12-23T09:38+09:00 · kice-2024-09-geom 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · 대화 실행 2회차
