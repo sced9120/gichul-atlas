@@ -188,3 +188,4 @@
 - 2026-12-23T09:08+09:00 · edu-2023-04-g3-calc 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · 대화 실행
 - 2026-12-23T09:08+09:00 · edu-2023-04-g3-geom 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · 대화 실행
 - 2026-12-23T09:08+09:00 · edu-2023-04-g3-stat 23–30 · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet-medium, 분류 opus-medium, 오르빗 opus-medium · 대화 실행
+- 2026-12-23T09:11+09:00 · edu-2023-06-g1 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/sonnet-medium, 분류 opus-low/opus-medium, 오르빗 opus-low/opus-medium · 대화 실행
