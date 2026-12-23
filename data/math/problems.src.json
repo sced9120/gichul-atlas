@@ -83357,5 +83357,281 @@
   "figure": "images/edu-2023-07-g3-geom-q30-fig.png",
   "figureWidthMm": 50,
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-07-g3-stat-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 7,
+   "grade": "고3",
+   "no": 23,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-03]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "이항정리",
+   "전개식의 계수"
+  ],
+  "stem": "다항식 $\\left(x^2+2\\right)^6$의 전개식에서 $x^8$의 계수는?",
+  "choices": [
+   "$30$",
+   "$45$",
+   "$60$",
+   "$75$",
+   "$90$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-07-g3-stat-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 7,
+   "grade": "고3",
+   "no": 24,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-05]",
+   "[12확통02-06]",
+   "[12확통02-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "독립시행의 확률",
+   "확률의 덧셈정리"
+  ],
+  "stem": "한 개의 주사위를 네 번 던질 때 나오는 눈의 수를 차례로 $a$, $b$, $c$, $d$라 하자. 네 수 $a$, $b$, $c$, $d$의 곱 $a\\times b\\times c\\times d$가 $27$의 배수일 확률은?",
+  "choices": [
+   "$\\frac{1}{9}$",
+   "$\\frac{4}{27}$",
+   "$\\frac{5}{27}$",
+   "$\\frac{2}{9}$",
+   "$\\frac{7}{27}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-07-g3-stat-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 7,
+   "grade": "고3",
+   "no": 25,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-02]",
+   "[12확통03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "이산확률변수의 기댓값",
+   "확률분포표"
+  ],
+  "stem": "이산확률변수 $X$의 확률분포를 표로 나타내면 다음과 같다.\n$X$ | $1$ | $2$ | $3$ | 합계\n$\\mathrm{P}(X=x)$ | $a$ | $a+b$ | $b$ | $1$\n$\\mathrm{E}(X^2)=a+5$일 때, $b-a$의 값은? (단, $a$, $b$는 상수이다.)",
+  "choices": [
+   "$\\frac{1}{12}$",
+   "$\\frac{1}{6}$",
+   "$\\frac{1}{4}$",
+   "$\\frac{1}{3}$",
+   "$\\frac{5}{12}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-07-g3-stat-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 7,
+   "grade": "고3",
+   "no": 26,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-06]",
+   "[12확통02-03]",
+   "[12확통02-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "확률의 곱셈정리",
+   "여사건의 확률",
+   "확률의 덧셈정리"
+  ],
+  "stem": "주머니 $\\mathrm{A}$에는 흰 공 $1$개, 검은 공 $2$개가 들어 있고, 주머니 $\\mathrm{B}$에는 흰 공 $3$개, 검은 공 $3$개가 들어 있다. 주머니 $\\mathrm{A}$에서 임의로 $1$개의 공을 꺼내어 주머니 $\\mathrm{B}$에 넣은 후 주머니 $\\mathrm{B}$에서 임의로 $3$개의 공을 동시에 꺼낼 때, 주머니 $\\mathrm{B}$에서 꺼낸 $3$개의 공 중에서 적어도 한 개가 흰 공일 확률은?",
+  "choices": [
+   "$\\frac{6}{7}$",
+   "$\\frac{92}{105}$",
+   "$\\frac{94}{105}$",
+   "$\\frac{32}{35}$",
+   "$\\frac{14}{15}$"
+  ],
+  "figure": "images/edu-2023-07-g3-stat-q26-fig.png",
+  "figureWidthMm": 65,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-07-g3-stat-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 7,
+   "grade": "고3",
+   "no": 27,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "같은 것이 있는 순열",
+   "이웃 조건이 있는 배열"
+  ],
+  "stem": "숫자 $0$, $0$, $0$, $1$, $1$, $2$, $2$가 하나씩 적힌 $7$장의 카드가 있다. 이 $7$장의 카드를 모두 한 번씩 사용하여 일렬로 나열할 때, 이웃하는 두 장의 카드에 적힌 수의 곱이 모두 $1$ 이하가 되도록 나열하는 경우의 수는? (단, 같은 숫자가 적힌 카드끼리는 서로 구별하지 않는다.)",
+  "choices": [
+   "$14$",
+   "$15$",
+   "$16$",
+   "$17$",
+   "$18$"
+  ],
+  "figure": "images/edu-2023-07-g3-stat-q27-fig.png",
+  "figureWidthMm": 52,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-07-g3-stat-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 7,
+   "grade": "고3",
+   "no": 28,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "조건부확률",
+   "순열을 이용한 확률"
+  ],
+  "stem": "$1$부터 $5$까지의 자연수가 하나씩 적힌 $5$개의 공이 들어 있는 주머니가 있다. 이 주머니에서 공을 임의로 한 개씩 $5$번 꺼내어 $n$ $(1\\le n\\le 5)$번째 꺼낸 공에 적혀 있는 수를 $a_n$이라 하자. $a_k\\le k$를 만족시키는 자연수 $k$ $(1\\le k\\le 5)$의 최솟값이 $3$일 때, $a_1+a_2=a_4+a_5$일 확률은? (단, 꺼낸 공은 다시 넣지 않는다.)",
+  "choices": [
+   "$\\frac{4}{19}$",
+   "$\\frac{5}{19}$",
+   "$\\frac{6}{19}$",
+   "$\\frac{7}{19}$",
+   "$\\frac{8}{19}$"
+  ],
+  "figure": "images/edu-2023-07-g3-stat-q28-fig.png",
+  "figureWidthMm": 30,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-07-g3-stat-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 7,
+   "grade": "고3",
+   "no": 29,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 24,
+  "concepts": [
+   "연속확률변수",
+   "확률밀도함수"
+  ],
+  "stem": "두 연속확률변수 $X$와 $Y$가 갖는 값의 범위는 $0\\le X\\le 4$, $0\\le Y\\le 4$이고, $X$와 $Y$의 확률밀도함수는 각각 $f(x)$, $g(x)$이다. 확률변수 $X$의 확률밀도함수 $f(x)$의 그래프는 그림과 같다.\n확률변수 $Y$의 확률밀도함수 $g(x)$는 닫힌구간 $[0,4]$에서 연속이고 $0\\le x\\le 4$인 모든 실수 $x$에 대하여\n$\\{g(x)-f(x)\\}\\{g(x)-a\\}=0$ ($a$는 상수)\n를 만족시킨다. 두 확률변수 $X$와 $Y$가 다음 조건을 만족시킨다.\n(가) $\\mathrm{P}(0\\le Y\\le 1)<\\mathrm{P}(0\\le X\\le 1)$\n(나) $\\mathrm{P}(3\\le Y\\le 4)<\\mathrm{P}(3\\le X\\le 4)$\n$\\mathrm{P}(0\\le Y\\le 5a)=p-q\\sqrt{2}$일 때, $p\\times q$의 값을 구하시오. (단, $p$, $q$는 자연수이다.)",
+  "choices": [],
+  "figure": "images/edu-2023-07-g3-stat-q29-fig.png",
+  "figureWidthMm": 69,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-07-g3-stat-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 7,
+   "grade": "고3",
+   "no": 30,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-02]",
+   "[12대수03-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 150,
+  "concepts": [
+   "중복조합",
+   "함수의 개수",
+   "합의 기호 ∑"
+  ],
+  "stem": "집합 $X=\\{1,2,3,4,5,6,7\\}$에 대하여 다음 조건을 만족시키는 함수 $f:X\\rightarrow X$의 개수를 구하시오.\n(가) $f(7)-f(1)=3$\n(나) $5$ 이하의 모든 자연수 $n$에 대하여 $f(n)\\le f(n+2)$이다.\n(다) $\\frac{1}{3}|f(2)-f(1)|$과 $\\frac{1}{3}\\sum_{k=1}^{4}f(2k-1)$의 값은 모두 자연수이다.",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
