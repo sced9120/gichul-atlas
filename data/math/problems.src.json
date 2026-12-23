@@ -89394,5 +89394,293 @@
   "stem": "최고차항의 계수가 $1$인 삼차함수 $f(x)$가 다음 조건을 만족시킨다.\n함수 $f(x)$에 대하여\n$f(k-1)f(k+1)<0$\n을 만족시키는 정수 $k$는 <u>존재하지 않는다</u>.\n$f'\\left(-\\frac{1}{4}\\right)=-\\frac{1}{4}$, $f'\\left(\\frac{1}{4}\\right)<0$일 때, $f(8)$의 값을 구하시오.",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-calc-q23",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 23,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "로그함수의 극한",
+   "무리수 e의 정의"
+  ],
+  "stem": "$\\lim_{x \\to 0} \\frac{\\ln (1+3x)}{\\ln (1+5x)}$의 값은?",
+  "choices": [
+   "$\\frac{1}{5}$",
+   "$\\frac{2}{5}$",
+   "$\\frac{3}{5}$",
+   "$\\frac{4}{5}$",
+   "$1$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-calc-q24",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 24,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-06]",
+   "[12미적Ⅱ-02-01]",
+   "[12미적Ⅱ-02-03]",
+   "[12미적Ⅱ-02-05]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "매개변수로 나타낸 함수의 미분법",
+   "로그함수의 미분",
+   "삼각함수의 미분"
+  ],
+  "stem": "매개변수 $t$ $(t>0)$으로 나타내어진 곡선\n$x=\\ln \\left(t^3+1\\right)$, $y=\\sin \\pi t$\n에서 $t=1$일 때, $\\frac{dy}{dx}$의 값은?",
+  "choices": [
+   "$-\\frac{1}{3}\\pi$",
+   "$-\\frac{2}{3}\\pi$",
+   "$-\\pi$",
+   "$-\\frac{4}{3}\\pi$",
+   "$-\\frac{5}{3}\\pi$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-calc-q25",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 25,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "적분법",
+  "standards": [
+   "[12미적Ⅱ-03-02]",
+   "[12미적Ⅱ-02-07]",
+   "[12미적Ⅱ-02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "치환적분법",
+   "역함수의 미분법",
+   "로그함수의 미분"
+  ],
+  "stem": "양의 실수 전체의 집합에서 정의되고 미분가능한 두 함수 $f(x)$, $g(x)$가 있다. $g(x)$는 $f(x)$의 역함수이고, $g'(x)$는 양의 실수 전체의 집합에서 연속이다.\n모든 양수 $a$에 대하여\n$\\int_{1}^{a} \\frac{1}{g'(f(x))f(x)} dx = 2\\ln a+\\ln (a+1)-\\ln 2$\n이고 $f(1)=8$일 때, $f(2)$의 값은?",
+  "choices": [
+   "$36$",
+   "$40$",
+   "$44$",
+   "$48$",
+   "$52$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-calc-q26",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 26,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "적분법",
+  "standards": [
+   "[12미적Ⅱ-03-06]",
+   "[12미적Ⅱ-03-03]",
+   "[12미적Ⅱ-03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "입체도형의 부피",
+   "부분적분법",
+   "삼각함수의 정적분"
+  ],
+  "stem": "그림과 같이 곡선 $y=\\sqrt{(1-2x)\\cos x}$ $\\left(\\frac{3}{4}\\pi \\le x \\le \\frac{5}{4}\\pi\\right)$와 $x$축 및 두 직선 $x=\\frac{3}{4}\\pi$, $x=\\frac{5}{4}\\pi$로 둘러싸인 부분을 밑면으로 하는 입체도형이 있다. 이 입체도형을 $x$축에 수직인 평면으로 자른 단면이 모두 정사각형일 때, 이 입체도형의 부피는?",
+  "choices": [
+   "$\\sqrt{2}\\pi-\\sqrt{2}$",
+   "$\\sqrt{2}\\pi-1$",
+   "$2\\sqrt{2}\\pi-\\sqrt{2}$",
+   "$2\\sqrt{2}\\pi-1$",
+   "$2\\sqrt{2}\\pi$"
+  ],
+  "figure": "images/kice-2024-11-calc-q26-fig.png",
+  "figureWidthMm": 69,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-calc-q27",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 27,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-08]",
+   "[12미적Ⅱ-02-07]",
+   "[12미적Ⅱ-02-05]",
+   "[12미적Ⅱ-02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "곡선 밖의 점에서 그은 접선",
+   "지수함수의 미분",
+   "역함수의 미분법"
+  ],
+  "stem": "실수 $t$에 대하여 원점을 지나고 곡선 $y=\\frac{1}{e^x}+e^t$에 접하는 직선의 기울기를 $f(t)$라 하자. $f(a)=-e\\sqrt{e}$를 만족시키는 상수 $a$에 대하여 $f'(a)$의 값은?",
+  "choices": [
+   "$-\\frac{1}{3}e\\sqrt{e}$",
+   "$-\\frac{1}{2}e\\sqrt{e}$",
+   "$-\\frac{2}{3}e\\sqrt{e}$",
+   "$-\\frac{5}{6}e\\sqrt{e}$",
+   "$-e\\sqrt{e}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-calc-q28",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 28,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "적분법",
+  "standards": [
+   "[12미적Ⅱ-03-02]",
+   "[12미적Ⅱ-03-01]",
+   "[12미적Ⅱ-02-09]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "치환적분법",
+   "지수함수의 정적분",
+   "방정식의 실근과 그래프"
+  ],
+  "stem": "실수 전체의 집합에서 연속인 함수 $f(x)$가 모든 실수 $x$에 대하여 $f(x) \\ge 0$이고, $x<0$일 때 $f(x)=-4xe^{4x^2}$이다.\n모든 양수 $t$에 대하여 $x$에 대한 방정식 $f(x)=t$의 서로 다른 실근의 개수는 $2$이고, 이 방정식의 두 실근 중 작은 값을 $g(t)$, 큰 값을 $h(t)$라 하자.\n두 함수 $g(t)$, $h(t)$는 모든 양수 $t$에 대하여\n$2g(t)+h(t)=k$ ($k$는 상수)\n를 만족시킨다. $\\int_{0}^{7} f(x) dx = e^4-1$일 때, $\\frac{f(9)}{f(8)}$의 값은?",
+  "choices": [
+   "$\\frac{3}{2}e^5$",
+   "$\\frac{4}{3}e^7$",
+   "$\\frac{5}{4}e^9$",
+   "$\\frac{6}{5}e^{11}$",
+   "$\\frac{7}{6}e^{13}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-calc-q29",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 29,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-05]",
+   "[12미적Ⅱ-01-04]",
+   "[12대수03-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 162,
+  "concepts": [
+   "등비급수의 합",
+   "급수의 수렴 조건",
+   "등비수열"
+  ],
+  "stem": "첫째항과 공비가 각각 $0$이 아닌 두 등비수열 $\\{a_n\\}$, $\\{b_n\\}$에 대하여 두 급수 $\\sum_{n=1}^{\\infty} a_n$, $\\sum_{n=1}^{\\infty} b_n$이 각각 수렴하고\n$\\sum_{n=1}^{\\infty} a_n b_n = \\left(\\sum_{n=1}^{\\infty} a_n\\right) \\times \\left(\\sum_{n=1}^{\\infty} b_n\\right)$,\n$3 \\times \\sum_{n=1}^{\\infty} |a_{2n}| = 7 \\times \\sum_{n=1}^{\\infty} |a_{3n}|$\n이 성립한다. $\\sum_{n=1}^{\\infty} \\frac{b_{2n-1}+b_{3n+1}}{b_n} = S$일 때, $120S$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-calc-q30",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 30,
+   "subject": "미적분"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-09]",
+   "[12미적Ⅱ-02-03]",
+   "[12미적Ⅱ-02-08]",
+   "[12미적Ⅰ-03-04]",
+   "[12미적Ⅰ-02-07]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 125,
+  "concepts": [
+   "변곡점",
+   "함수의 극대와 극소",
+   "정적분으로 정의된 함수",
+   "접선의 방정식"
+  ],
+  "stem": "실수 전체의 집합에서 미분가능한 함수 $f(x)$의 도함수 $f'(x)$가\n$f'(x)=|\\sin x|\\cos x$\n이다. 양수 $a$에 대하여 곡선 $y=f(x)$ 위의 점 $(a, f(a))$에서의 접선의 방정식을 $y=g(x)$라 하자. 함수\n$h(x)=\\int_{0}^{x} \\{f(t)-g(t)\\} dt$\n가 $x=a$에서 극대 또는 극소가 되도록 하는 모든 양수 $a$를 작은 수부터 크기순으로 나열할 때, $n$번째 수를 $a_n$이라 하자. $\\frac{100}{\\pi} \\times (a_6-a_2)$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
