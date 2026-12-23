@@ -88400,5 +88400,277 @@
   "figure": "images/edu-2023-10-g3-geom-q30-fig.png",
   "figureWidthMm": 73,
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-10-g3-stat-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 10,
+   "grade": "고3",
+   "no": 23,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-03]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "이항분포",
+   "이항분포의 평균"
+  ],
+  "stem": "확률변수 $X$가 이항분포 $\\mathrm{B}(45, p)$를 따르고 $\\mathrm{E}(X)=15$일 때, $p$의 값은?",
+  "choices": [
+   "$\\frac{4}{15}$",
+   "$\\frac{1}{3}$",
+   "$\\frac{2}{5}$",
+   "$\\frac{7}{15}$",
+   "$\\frac{8}{15}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-10-g3-stat-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 10,
+   "grade": "고3",
+   "no": 24,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-02]",
+   "[12확통02-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "배반사건",
+   "확률의 덧셈정리",
+   "여사건의 확률"
+  ],
+  "stem": "두 사건 $A$, $B$가 서로 배반사건이고\n$\\mathrm{P}(A \\cup B)=\\frac{5}{6}$, $\\mathrm{P}(A^{C})=\\frac{3}{4}$\n일 때, $\\mathrm{P}(B)$의 값은? (단, $A^{C}$은 $A$의 여사건이다.)",
+  "choices": [
+   "$\\frac{1}{3}$",
+   "$\\frac{5}{12}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{7}{12}$",
+   "$\\frac{2}{3}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-10-g3-stat-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 10,
+   "grade": "고3",
+   "no": 25,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "중복순열",
+   "조건을 만족시키는 자연수의 개수"
+  ],
+  "stem": "숫자 $0$, $1$, $2$ 중에서 중복을 허락하여 $4$개를 택해 일렬로 나열하여 만들 수 있는 네 자리의 자연수 중 각 자리의 수의 합이 $7$ 이하인 자연수의 개수는?",
+  "choices": [
+   "$45$",
+   "$47$",
+   "$49$",
+   "$51$",
+   "$53$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-10-g3-stat-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 10,
+   "grade": "고3",
+   "no": 26,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-07]",
+   "[12확통03-06]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "모평균의 추정",
+   "신뢰구간",
+   "표본평균"
+  ],
+  "stem": "어느 지역에서 수확하는 양파의 무게는 평균이 $m$, 표준편차가 $16$인 정규분포를 따른다고 한다. 이 지역에서 수확한 양파 $64$개를 임의추출하여 얻은 양파의 무게의 표본평균이 $\\overline{x}$일 때, 모평균 $m$에 대한 신뢰도 $95\\%$의 신뢰구간이 $240.12 \\le m \\le a$이다. $\\overline{x}+a$의 값은? (단, 무게의 단위는 $\\mathrm{g}$이고, $Z$가 표준정규분포를 따르는 확률변수일 때, $\\mathrm{P}(|Z| \\le 1.96)=0.95$로 계산한다.)",
+  "choices": [
+   "$486$",
+   "$489$",
+   "$492$",
+   "$495$",
+   "$498$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-10-g3-stat-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 10,
+   "grade": "고3",
+   "no": 27,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "원순열",
+   "이웃하는 조건이 있는 배열",
+   "서로소"
+  ],
+  "stem": "$1$부터 $8$까지의 자연수가 하나씩 적혀 있는 $8$개의 의자가 있다. 이 $8$개의 의자를 일정한 간격을 두고 원형으로 배열할 때, 서로 이웃한 $2$개의 의자에 적혀 있는 두 수가 서로소가 되도록 배열하는 경우의 수는? (단, 회전하여 일치하는 것은 같은 것으로 본다.)",
+  "choices": [
+   "$72$",
+   "$78$",
+   "$84$",
+   "$90$",
+   "$96$"
+  ],
+  "figure": "images/edu-2023-10-g3-stat-q27-fig.png",
+  "figureWidthMm": 45,
+  "outOfCurriculum": true
+ },
+ {
+  "id": "edu-2023-10-g3-stat-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 10,
+   "grade": "고3",
+   "no": 28,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "정규분포",
+   "정규분포 곡선의 대칭성",
+   "표준화"
+  ],
+  "stem": "정규분포를 따르는 두 확률변수 $X$, $Y$의 확률밀도함수는 각각 $f(x)$, $g(x)$이다. $\\mathrm{V}(X)=\\mathrm{V}(Y)$이고, 양수 $a$에 대하여\n$f(a)=f(3a)=g(2a)$,\n$\\mathrm{P}(Y \\le 2a)=0.6915$\n일 때, $\\mathrm{P}(0 \\le X \\le 3a)$의 값을 오른쪽 표준정규분포표를 이용하여 구한 것은?\n$z$ | $\\mathrm{P}(0 \\le Z \\le z)$\n$0.5$ | $0.1915$\n$1.0$ | $0.3413$\n$1.5$ | $0.4332$\n$2.0$ | $0.4772$",
+  "choices": [
+   "$0.5328$",
+   "$0.6247$",
+   "$0.6687$",
+   "$0.7745$",
+   "$0.8185$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-10-g3-stat-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 10,
+   "grade": "고3",
+   "no": 29,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-02]",
+   "[10공수1-03-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 64,
+  "concepts": [
+   "중복조합",
+   "합의 법칙"
+  ],
+  "stem": "다음 조건을 만족시키는 자연수 $a$, $b$, $c$의 모든 순서쌍 $(a, b, c)$의 개수를 구하시오.\n(가) $a \\le b \\le c \\le 8$\n(나) $(a-b)(b-c)=0$",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-10-g3-stat-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 10,
+   "grade": "고3",
+   "no": 30,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-04]",
+   "[12확통02-06]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 5,
+  "concepts": [
+   "조건부확률",
+   "확률의 곱셈정리"
+  ],
+  "stem": "주머니에 숫자 $1$, $2$가 하나씩 적혀 있는 흰 공 $2$개와 숫자 $1$, $2$, $3$이 하나씩 적혀 있는 검은 공 $3$개가 들어 있다. 이 주머니를 사용하여 다음 시행을 한다.\n주머니에서 임의로 $2$개의 공을 동시에 꺼내어\n꺼낸 공이 서로 같은 색이면 꺼낸 공 중 임의로 $1$개의 공을 주머니에 다시 넣고,\n꺼낸 공이 서로 다른 색이면 꺼낸 공을 주머니에 다시 넣지 않는다.\n이 시행을 한 번 한 후 주머니에 들어 있는 모든 공에 적힌 수의 합이 $3$의 배수일 때, 주머니에서 꺼낸 $2$개의 공이 서로 다른 색일 확률은 $\\frac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
+  "choices": [],
+  "figure": "images/edu-2023-10-g3-stat-q30-fig.png",
+  "figureWidthMm": 31,
+  "outOfCurriculum": false
  }
 ]
