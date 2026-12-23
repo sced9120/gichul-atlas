@@ -89682,5 +89682,279 @@
   "stem": "실수 전체의 집합에서 미분가능한 함수 $f(x)$의 도함수 $f'(x)$가\n$f'(x)=|\\sin x|\\cos x$\n이다. 양수 $a$에 대하여 곡선 $y=f(x)$ 위의 점 $(a, f(a))$에서의 접선의 방정식을 $y=g(x)$라 하자. 함수\n$h(x)=\\int_{0}^{x} \\{f(t)-g(t)\\} dt$\n가 $x=a$에서 극대 또는 극소가 되도록 하는 모든 양수 $a$를 작은 수부터 크기순으로 나열할 때, $n$번째 수를 $a_n$이라 하자. $\\frac{100}{\\pi} \\times (a_6-a_2)$의 값을 구하시오.",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-geom-q23",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 23,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "공간도형과 공간좌표",
+  "standards": [
+   "[12기하02-04]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "좌표공간의 중점",
+   "선분의 내분점"
+  ],
+  "stem": "좌표공간의 두 점 $\\mathrm{A}(a, -2, 6)$, $\\mathrm{B}(9, 2, b)$에 대하여 선분 $\\mathrm{AB}$의 중점의 좌표가 $(4, 0, 7)$일 때, $a+b$의 값은?",
+  "choices": [
+   "$1$",
+   "$3$",
+   "$5$",
+   "$7$",
+   "$9$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-geom-q24",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 24,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-04]",
+   "[12기하01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "타원의 접선의 방정식",
+   "접선의 기울기"
+  ],
+  "stem": "타원 $\\frac{x^2}{a^2}+\\frac{y^2}{6}=1$ 위의 점 $(\\sqrt{3}, -2)$에서의 접선의 기울기는? (단, $a$는 양수이다.)",
+  "choices": [
+   "$\\sqrt{3}$",
+   "$\\frac{\\sqrt{3}}{2}$",
+   "$\\frac{\\sqrt{3}}{3}$",
+   "$\\frac{\\sqrt{3}}{4}$",
+   "$\\frac{\\sqrt{3}}{5}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-geom-q25",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 25,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-03]",
+   "[12기하03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "벡터의 내적",
+   "벡터의 크기"
+  ],
+  "stem": "두 벡터 $\\overrightarrow{a}$, $\\overrightarrow{b}$에 대하여\n$|\\overrightarrow{a}|=\\sqrt{11}$, $|\\overrightarrow{b}|=3$, $|2\\overrightarrow{a}-\\overrightarrow{b}|=\\sqrt{17}$\n일 때, $|\\overrightarrow{a}-\\overrightarrow{b}|$의 값은?",
+  "choices": [
+   "$\\frac{\\sqrt{2}}{2}$",
+   "$\\sqrt{2}$",
+   "$\\frac{3\\sqrt{2}}{2}$",
+   "$2\\sqrt{2}$",
+   "$\\frac{5\\sqrt{2}}{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-geom-q26",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 26,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "공간도형과 공간좌표",
+  "standards": [
+   "[12기하02-03]",
+   "[12기하02-02]",
+   "[12기하02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "정사영의 넓이",
+   "두 평면이 이루는 각",
+   "삼수선 정리"
+  ],
+  "stem": "좌표공간에 평면 $\\alpha$가 있다. 평면 $\\alpha$ 위에 있지 않은 서로 다른 두 점 $\\mathrm{A}$, $\\mathrm{B}$의 평면 $\\alpha$ 위로의 정사영을 각각 $\\mathrm{A}'$, $\\mathrm{B}'$이라 할 때,\n$\\overline{\\mathrm{AB}}=\\overline{\\mathrm{A'B'}}=6$\n이다. 선분 $\\mathrm{AB}$의 중점 $\\mathrm{M}$의 평면 $\\alpha$ 위로의 정사영을 $\\mathrm{M}'$이라 할 때,\n$\\overline{\\mathrm{PM'}}$ ⊥ $\\overline{\\mathrm{A'B'}}$, $\\overline{\\mathrm{PM'}}=6$\n이 되도록 평면 $\\alpha$ 위에 점 $\\mathrm{P}$를 잡는다.\n삼각형 $\\mathrm{A'B'P}$의 평면 $\\mathrm{ABP}$ 위로의 정사영의 넓이가 $\\frac{9}{2}$일 때, 선분 $\\mathrm{PM}$의 길이는?",
+  "choices": [
+   "$12$",
+   "$15$",
+   "$18$",
+   "$21$",
+   "$24$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-geom-q27",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 27,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "포물선의 정의",
+   "초점과 준선",
+   "포물선과 직선의 교점"
+  ],
+  "stem": "초점이 $\\mathrm{F}$인 포물선 $y^2=8x$ 위의 한 점 $\\mathrm{A}$에서 포물선의 준선에 내린 수선의 발을 $\\mathrm{B}$라 하고, 직선 $\\mathrm{BF}$와 포물선이 만나는 두 점을 각각 $\\mathrm{C}$, $\\mathrm{D}$라 하자. $\\overline{\\mathrm{BC}}=\\overline{\\mathrm{CD}}$일 때, 삼각형 $\\mathrm{ABD}$의 넓이는? (단, $\\overline{\\mathrm{CF}}<\\overline{\\mathrm{DF}}$이고, 점 $\\mathrm{A}$는 원점이 아니다.)",
+  "choices": [
+   "$100\\sqrt{2}$",
+   "$104\\sqrt{2}$",
+   "$108\\sqrt{2}$",
+   "$112\\sqrt{2}$",
+   "$116\\sqrt{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-geom-q28",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 28,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "공간도형과 공간좌표",
+  "standards": [
+   "[12기하02-02]",
+   "[12기하02-03]",
+   "[12기하01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "삼수선 정리",
+   "두 평면이 이루는 각",
+   "타원의 정의"
+  ],
+  "stem": "그림과 같이 서로 다른 두 평면 $\\alpha$, $\\beta$의 교선 위에 $\\overline{\\mathrm{AB}}=18$인 두 점 $\\mathrm{A}$, $\\mathrm{B}$가 있다. 선분 $\\mathrm{AB}$를 지름으로 하는 원 $C_1$이 평면 $\\alpha$ 위에 있고, 선분 $\\mathrm{AB}$를 장축으로 하고 두 점 $\\mathrm{F}$, $\\mathrm{F}'$을 초점으로 하는 타원 $C_2$가 평면 $\\beta$ 위에 있다. 원 $C_1$ 위의 한 점 $\\mathrm{P}$에서 평면 $\\beta$에 내린 수선의 발을 $\\mathrm{H}$라 할 때, $\\overline{\\mathrm{HF'}}<\\overline{\\mathrm{HF}}$이고 $\\angle \\mathrm{HFF'}=\\frac{\\pi}{6}$이다. 직선 $\\mathrm{HF}$와 타원 $C_2$가 만나는 점 중 점 $\\mathrm{H}$와 가까운 점을 $\\mathrm{Q}$라 하면, $\\overline{\\mathrm{FH}}<\\overline{\\mathrm{FQ}}$이다. 점 $\\mathrm{H}$를 중심으로 하고 점 $\\mathrm{Q}$를 지나는 평면 $\\beta$ 위의 원은 반지름의 길이가 $4$이고 직선 $\\mathrm{AB}$에 접한다. 두 평면 $\\alpha$, $\\beta$가 이루는 각의 크기를 $\\theta$라 할 때, $\\cos \\theta$의 값은? (단, 점 $\\mathrm{P}$는 평면 $\\beta$ 위에 있지 않다.)",
+  "choices": [
+   "$\\frac{2\\sqrt{66}}{33}$",
+   "$\\frac{4\\sqrt{69}}{69}$",
+   "$\\frac{\\sqrt{2}}{3}$",
+   "$\\frac{4\\sqrt{3}}{15}$",
+   "$\\frac{2\\sqrt{78}}{39}$"
+  ],
+  "figure": "images/kice-2024-11-geom-q28-fig.png",
+  "figureWidthMm": 76,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-geom-q29",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 29,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 11,
+  "concepts": [
+   "쌍곡선의 정의",
+   "쌍곡선의 초점과 주축",
+   "이등변삼각형"
+  ],
+  "stem": "양수 $c$에 대하여 두 점 $\\mathrm{F}(c, 0)$, $\\mathrm{F}'(-c, 0)$을 초점으로 하고, 주축의 길이가 $6$인 쌍곡선이 있다. 이 쌍곡선 위에 다음 조건을 만족시키는 서로 다른 두 점 $\\mathrm{P}$, $\\mathrm{Q}$가 존재하도록 하는 모든 $c$의 값의 합을 구하시오.\n(가) 점 $\\mathrm{P}$는 제$1$사분면 위에 있고, 점 $\\mathrm{Q}$는 직선 $\\mathrm{PF'}$ 위에 있다.\n(나) 삼각형 $\\mathrm{PF'F}$는 이등변삼각형이다.\n(다) 삼각형 $\\mathrm{PQF}$의 둘레의 길이는 $28$이다.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-11-geom-q30",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 11,
+   "grade": "고3",
+   "no": 30,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-01]",
+   "[12대수02-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 147,
+  "concepts": [
+   "벡터의 덧셈과 뺄셈",
+   "벡터의 크기의 최댓값",
+   "코사인법칙"
+  ],
+  "stem": "좌표평면에 한 변의 길이가 $4$인 정삼각형 $\\mathrm{ABC}$가 있다. 선분 $\\mathrm{AB}$를 $1:3$으로 내분하는 점을 $\\mathrm{D}$, 선분 $\\mathrm{BC}$를 $1:3$으로 내분하는 점을 $\\mathrm{E}$, 선분 $\\mathrm{CA}$를 $1:3$으로 내분하는 점을 $\\mathrm{F}$라 하자. 네 점 $\\mathrm{P}$, $\\mathrm{Q}$, $\\mathrm{R}$, $\\mathrm{X}$가 다음 조건을 만족시킨다.\n(가) $|\\overrightarrow{\\mathrm{DP}}|=|\\overrightarrow{\\mathrm{EQ}}|=|\\overrightarrow{\\mathrm{FR}}|=1$\n(나) $\\overrightarrow{\\mathrm{AX}}=\\overrightarrow{\\mathrm{PB}}+\\overrightarrow{\\mathrm{QC}}+\\overrightarrow{\\mathrm{RA}}$\n$|\\overrightarrow{\\mathrm{AX}}|$의 값이 최대일 때, 삼각형 $\\mathrm{PQR}$의 넓이를 $S$라 하자. $16S^2$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
