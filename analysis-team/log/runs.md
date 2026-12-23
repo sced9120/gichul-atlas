@@ -218,3 +218,10 @@
 - 2026-12-23T10:00+09:00 · edu-2023-12-g2 : 30문항 반영
 - 2026-12-23T10:01+09:00 · edu-2020-03-g1 : 30문항 반영
 - 2026-12-23T10:02+09:00 · 실행 요약: 2회분 12시험지 190문항 반영 (kice-2024-09-stat ~ edu-2020-03-g1), 첫 검수 FIX 1 (수정 후 PASS), NEEDS_TEACHER 0
+- 2026-12-23T21:05+09:00 · edu-2020-03-g2 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low/medium, 오르빗 opus-medium · cloud
+- 2026-12-23T21:05+09:00 · edu-2020-03-g3-ga 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low/medium, 오르빗 opus-medium · cloud
+- 2026-12-23T21:05+09:00 · edu-2020-03-g3-na 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low/medium, 오르빗 opus-medium · cloud
+- 2026-12-23T21:05+09:00 · edu-2020-06-g1 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low/medium, 오르빗 opus-medium · cloud
+- 2026-12-23T21:05+09:00 · edu-2020-06-g2 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low/medium, 오르빗 opus-medium · cloud
+- 2026-12-23T21:05+09:00 · kice-2021-06-ga 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low/medium, 오르빗 opus-medium · cloud
+- 2026-12-23T21:05+09:00 · 실행 요약(1/4회) · 시험지 6개 · 추가 180 · 확인 필요 0 · edu-2020-04-g3-ga/na 는 글자 층 없는 PDF 라 다음 회차에 prefill_scan 으로

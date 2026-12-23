@@ -104,3 +104,10 @@
   분류 전에 `gichul-opus-high` 에게 공식 원문(교육부 고시 수학과 교육과정)을 조사해 이 파일을 만들게 한다. 출처를 반드시 적는다.
 - 2015·2009 개정 문항이면 `reference/legacy-map.md` 를 쓰고, 없거나 해당 단원이 없으면 같은 방식으로 추가한다.
 - 기준 자료를 처음 만든 실행에서는, `data/math/problems.src.json` 에 `standards` 가 비어 있는 기존 문항도 분류 역할에게 맡겨 채우고 오르빗 검수를 거쳐 반영한다(묶음 하나로 친다).
+
+## 7. 개선 적용 (2026-12-23, `analysis-team/PLAN.md` 참고 — 위와 다르면 이 절이 우선)
+- 밑그림: 30문항 시험지는 `prefill_batch.py <id> --split 15`, 이어서 항상 `python3 tools/fill_nulls.py <id>`. 글자 층 없는 PDF 는 `tools/prefill_scan.py <id> --split 15` 뒤 `pre/sheet.png` 확인.
+- 2015 개정 분류·검수는 `python3 tools/split_legacy.py` 발췌(`reference/legacy-excerpts/`)만 읽힌다.
+- 팀원 지시에는 파일 경로를 `analysis-team/work/<id>/…` 전체로 적는다(`work/…` 로 줄여 적어 검수가 막힌 적 있음).
+- 오르빗은 opus-medium 에서 시작한다(low 는 일부만 대조·풀이한 일이 3번 있었음). 보고의 `대조 n/n · 직접 풀이 n/n` 이 모자라면 그 묶음을 다시 검수한다.
+- 반영·큐 갱신은 `python3 tools/batch_ops.py apply <finished_at> <id>…`, 간격 LaTeX 정리는 `… fix <id>…`.
