@@ -191,3 +191,4 @@
 - 2026-12-23T09:11+09:00 · edu-2023-06-g1 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/sonnet-medium, 분류 opus-low/opus-medium, 오르빗 opus-low/opus-medium · 대화 실행
 - 2026-12-23T09:14+09:00 · kice-2024-06-common 1–22 · 추가 22 · 확인 필요 0 · 수준: 전사 sonnet-low/sonnet-medium, 분류 opus-low, 오르빗 opus-low · 대화 실행
 - 2026-12-23T09:15+09:00 · edu-2023-06-g2 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/sonnet-medium, 분류 opus-low/opus-medium→opus-medium(q8·q12), 오르빗 opus-low/opus-medium · 대화 실행
+- 2026-12-23T09:15+09:00 · 실행 요약 · 시험지 6개 · 추가 106 · 확인 필요 0 · 걸린 시간 약 20분 (대화 실행, 상한 6개 도달)
