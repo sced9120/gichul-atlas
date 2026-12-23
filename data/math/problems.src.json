@@ -78304,5 +78304,268 @@
   "figure": "images/edu-2023-04-g3-geom-q30-fig.png",
   "figureWidthMm": 52,
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-stat-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 23,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]",
+   "[12확통01-02]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "중복순열",
+   "중복조합"
+  ],
+  "stem": "${}_{3}\\Pi_{2}+{}_{2}\\mathrm{H}_{3}$의 값은?",
+  "choices": [
+   "13",
+   "14",
+   "15",
+   "16",
+   "17"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-stat-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 24,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]",
+   "[10공수1-03-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "중복순열",
+   "조합"
+  ],
+  "stem": "전체집합 $U=\\{1, 2, 3, 4, 5, 6\\}$의 두 부분집합 $A$, $B$에 대하여\n$n(A \\cup B)=5$, $A \\cap B=\\emptyset$\n을 만족시키는 집합 $A$, $B$의 모든 순서쌍 $(A, B)$의 개수는?",
+  "choices": [
+   "168",
+   "174",
+   "180",
+   "186",
+   "192"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-stat-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 25,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]",
+   "[10공수1-03-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "원순열",
+   "조합"
+  ],
+  "stem": "세 학생 A, B, C를 포함한 7명의 학생이 있다. 이 7명의 학생 중에서 A, B, C를 포함하여 5명을 선택하고, 이 5명의 학생 모두를 일정한 간격으로 원 모양의 탁자에 둘러앉게 하는 경우의 수는? (단, 회전하여 일치하는 것은 같은 것으로 본다.)",
+  "choices": [
+   "120",
+   "132",
+   "144",
+   "156",
+   "168"
+  ],
+  "outOfCurriculum": true
+ },
+ {
+  "id": "edu-2023-04-g3-stat-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 26,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "중복조합",
+   "방정식의 자연수 해"
+  ],
+  "stem": "방정식 $3x+y+z+w=11$을 만족시키는 자연수 $x$, $y$, $z$, $w$의 모든 순서쌍 $(x, y, z, w)$의 개수는?",
+  "choices": [
+   "24",
+   "27",
+   "30",
+   "33",
+   "36"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-stat-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 27,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "이항정리",
+   "계수의 총합"
+  ],
+  "stem": "양수 $a$에 대하여 $\\left(ax-\\frac{2}{ax}\\right)^{7}$의 전개식에서 각 항의 계수의 총합이 1일 때, $\\frac{1}{x}$의 계수는?",
+  "choices": [
+   "70",
+   "140",
+   "210",
+   "280",
+   "350"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-stat-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 28,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "같은 것이 있는 순열",
+   "이웃한 수의 곱"
+  ],
+  "stem": "숫자 1, 1, 2, 2, 2, 3, 3, 4가 하나씩 적혀 있는 8장의 카드가 있다. 이 8장의 카드 중에서 7장을 택하여 이 7장의 카드 모두를 일렬로 나열할 때, 서로 이웃한 2장의 카드에 적혀 있는 수의 곱 모두가 짝수가 되도록 나열하는 경우의 수는? (단, 같은 숫자가 적힌 카드끼리는 서로 구별하지 않는다.)",
+  "choices": [
+   "264",
+   "268",
+   "272",
+   "276",
+   "280"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-stat-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 29,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 523,
+  "concepts": [
+   "중복조합",
+   "함수의 개수"
+  ],
+  "stem": "두 집합\n$X=\\{1, 2, 3, 4, 5, 6, 7, 8\\}$, $Y=\\{1, 2, 3, 4, 5\\}$\n에 대하여 다음 조건을 만족시키는 $X$에서 $Y$로의 함수 $f$의 개수를 구하시오.\n(가) $f(4)=f(1)+f(2)+f(3)$\n(나) $2f(4)=f(5)+f(6)+f(7)+f(8)$",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2023-04-g3-stat-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2023,
+   "month": 4,
+   "grade": "고3",
+   "no": 30,
+   "subject": "확률과 통계"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 188,
+  "concepts": [
+   "중복순열",
+   "같은 것이 있는 순열"
+  ],
+  "stem": "세 문자 $a$, $b$, $c$ 중에서 중복을 허락하여 각각 5개 이하씩 모두 7개를 택해 다음 조건을 만족시키는 7자리의 문자열을 만들려고 한다.\n(가) 한 문자가 연달아 3개 이어지고 그 문자는 $a$뿐이다.\n(나) 어느 한 문자도 연달아 4개 이상 이어지지 않는다.\n예를 들어, $baaacca$, $ccbbaaa$는 조건을 만족시키는 문자열이고 $aabbcca$, $aaabccc$, $ccbaaaa$는 조건을 만족시키지 않는 문자열이다. 만들 수 있는 모든 문자열의 개수를 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
