@@ -81501,5 +81501,285 @@
   "stem": "수열 $\\{a_n\\}$은 등비수열이고, 수열 $\\{b_n\\}$을 모든 자연수 $n$에 대하여\n$b_n=\\begin{cases} -1 & (a_n\\le -1) \\\\ a_n & (a_n>-1) \\end{cases}$\n이라 할 때, 수열 $\\{b_n\\}$은 다음 조건을 만족시킨다.\n(가) 급수 $\\sum_{n=1}^{\\infty}b_{2n-1}$은 수렴하고 그 합은 $-3$이다.\n(나) 급수 $\\sum_{n=1}^{\\infty}b_{2n}$은 수렴하고 그 합은 $8$이다.\n$b_3=-1$일 때, $\\sum_{n=1}^{\\infty}|a_n|$의 값을 구하시오.",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-06-geom-q23",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 6,
+   "grade": "고3",
+   "no": 23,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-01]",
+   "[10공수2-01-06]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "포물선의 준선",
+   "포물선의 평행이동"
+  ],
+  "stem": "포물선 $y^2=-12(x-1)$의 준선을 $x=k$라 할 때, 상수 $k$의 값은?",
+  "choices": [
+   "$4$",
+   "$7$",
+   "$10$",
+   "$13$",
+   "$16$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-06-geom-q24",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 6,
+   "grade": "고3",
+   "no": 24,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "벡터의 덧셈과 실수배",
+   "벡터가 서로 같을 조건"
+  ],
+  "stem": "한 직선 위에 있지 않은 서로 다른 세 점 $\\mathrm{A}$, $\\mathrm{B}$, $\\mathrm{C}$에 대하여\n$2\\overrightarrow{\\mathrm{AB}}+p\\overrightarrow{\\mathrm{BC}}=q\\overrightarrow{\\mathrm{CA}}$\n일 때, $p-q$의 값은? (단, $p$와 $q$는 실수이다.)",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-06-geom-q25",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 6,
+   "grade": "고3",
+   "no": 25,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-03]",
+   "[12기하03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "벡터의 내적",
+   "벡터의 덧셈과 실수배"
+  ],
+  "stem": "그림과 같이 한 변의 길이가 $1$인 정사각형 $\\mathrm{ABCD}$에서\n$\\left(\\overrightarrow{\\mathrm{AB}}+k\\overrightarrow{\\mathrm{BC}}\\right)\\cdot\\left(\\overrightarrow{\\mathrm{AC}}+3k\\overrightarrow{\\mathrm{CD}}\\right)=0$\n일 때, 실수 $k$의 값은?",
+  "choices": [
+   "$1$",
+   "$\\frac{1}{2}$",
+   "$\\frac{1}{3}$",
+   "$\\frac{1}{4}$",
+   "$\\frac{1}{5}$"
+  ],
+  "figure": "images/kice-2024-06-geom-q25-fig.png",
+  "figureWidthMm": 26,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-06-geom-q26",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 6,
+   "grade": "고3",
+   "no": 26,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "타원의 정의",
+   "타원의 초점과 장축"
+  ],
+  "stem": "두 초점이 $\\mathrm{F}(12, 0)$, $\\mathrm{F'}(-4, 0)$이고, 장축의 길이가 $24$인 타원 $C$가 있다. $\\overline{\\mathrm{F'F}}=\\overline{\\mathrm{F'P}}$인 타원 $C$ 위의 점 $\\mathrm{P}$에 대하여 선분 $\\mathrm{F'P}$의 중점을 $\\mathrm{Q}$라 하자. 한 초점이 $\\mathrm{F'}$인 타원 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$이 점 $\\mathrm{Q}$를 지날 때, $\\overline{\\mathrm{PF}}+a^2+b^2$의 값은? (단, $a$와 $b$는 양수이다.)",
+  "choices": [
+   "$46$",
+   "$52$",
+   "$58$",
+   "$64$",
+   "$70$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-06-geom-q27",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 6,
+   "grade": "고3",
+   "no": 27,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-01]",
+   "[12기하01-02]",
+   "[10공수2-01-06]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "포물선의 정의",
+   "타원의 정의",
+   "이차곡선의 평행이동"
+  ],
+  "stem": "포물선 $(y-2)^2=8(x+2)$ 위의 점 $\\mathrm{P}$와 점 $\\mathrm{A}(0, 2)$에 대하여 $\\overline{\\mathrm{OP}}+\\overline{\\mathrm{PA}}$의 값이 최소가 되도록 하는 점 $\\mathrm{P}$를 $\\mathrm{P_0}$이라 하자. $\\overline{\\mathrm{OQ}}+\\overline{\\mathrm{QA}}=\\overline{\\mathrm{OP_0}}+\\overline{\\mathrm{P_0A}}$를 만족시키는 점 $\\mathrm{Q}$에 대하여 점 $\\mathrm{Q}$의 $y$좌표의 최댓값과 최솟값을 각각 $M$, $m$이라 할 때, $M^2+m^2$의 값은? (단, $\\mathrm{O}$는 원점이다.)",
+  "choices": [
+   "$8$",
+   "$9$",
+   "$10$",
+   "$11$",
+   "$12$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-06-geom-q28",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 6,
+   "grade": "고3",
+   "no": 28,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-03]",
+   "[12기하03-02]",
+   "[12기하03-01]",
+   "[12기하03-04]",
+   "[10공수2-01-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "벡터의 내적",
+   "벡터의 평행",
+   "벡터의 크기와 원",
+   "위치벡터"
+  ],
+  "stem": "좌표평면의 네 점 $\\mathrm{A}(2, 6)$, $\\mathrm{B}(6, 2)$, $\\mathrm{C}(4, 4)$, $\\mathrm{D}(8, 6)$에 대하여 다음 조건을 만족시키는 모든 점 $\\mathrm{X}$의 집합을 $S$라 하자.\n(가) $\\left\\{\\left(\\overrightarrow{\\mathrm{OX}}-\\overrightarrow{\\mathrm{OD}}\\right)\\cdot\\overrightarrow{\\mathrm{OC}}\\right\\}\\times\\left\\{\\left|\\overrightarrow{\\mathrm{OX}}-\\overrightarrow{\\mathrm{OC}}\\right|-3\\right\\}=0$\n(나) 두 벡터 $\\overrightarrow{\\mathrm{OX}}-\\overrightarrow{\\mathrm{OP}}$와 $\\overrightarrow{\\mathrm{OC}}$가 서로 평행하도록 하는 선분 $\\mathrm{AB}$ 위의 점 $\\mathrm{P}$가 존재한다.\n집합 $S$에 속하는 점 중에서 $y$좌표가 최대인 점을 $\\mathrm{Q}$, $y$좌표가 최소인 점을 $\\mathrm{R}$이라 할 때, $\\overrightarrow{\\mathrm{OQ}}\\cdot\\overrightarrow{\\mathrm{OR}}$의 값은? (단, $\\mathrm{O}$는 원점이다.)",
+  "choices": [
+   "$25$",
+   "$26$",
+   "$27$",
+   "$28$",
+   "$29$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-06-geom-q29",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 6,
+   "grade": "고3",
+   "no": 29,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-03]",
+   "[12대수03-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 80,
+  "concepts": [
+   "쌍곡선의 정의",
+   "쌍곡선의 초점",
+   "등차중항"
+  ],
+  "stem": "두 점 $\\mathrm{F}(c, 0)$, $\\mathrm{F'}(-c, 0)$ $(c>0)$을 초점으로 하는 두 쌍곡선\n$C_1: x^2-\\frac{y^2}{24}=1$, $C_2: \\frac{x^2}{4}-\\frac{y^2}{21}=1$\n이 있다. 쌍곡선 $C_1$ 위에 있는 제$2$사분면 위의 점 $\\mathrm{P}$에 대하여 선분 $\\mathrm{PF'}$이 쌍곡선 $C_2$와 만나는 점을 $\\mathrm{Q}$라 하자. $\\overline{\\mathrm{PQ}}+\\overline{\\mathrm{QF}}$, $2\\overline{\\mathrm{PF'}}$, $\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}$이 이 순서대로 등차수열을 이룰 때, 직선 $\\mathrm{PQ}$의 기울기는 $m$이다. $60m$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2024-06-geom-q30",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2024,
+   "month": 6,
+   "grade": "고3",
+   "no": 30,
+   "subject": "기하"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-01]",
+   "[12기하03-02]",
+   "[12기하01-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 13,
+  "concepts": [
+   "벡터의 덧셈",
+   "위치벡터",
+   "타원의 접선"
+  ],
+  "stem": "직선 $2x+y=0$ 위를 움직이는 점 $\\mathrm{P}$와 타원 $2x^2+y^2=3$ 위를 움직이는 점 $\\mathrm{Q}$에 대하여\n$\\overrightarrow{\\mathrm{OX}}=\\overrightarrow{\\mathrm{OP}}+\\overrightarrow{\\mathrm{OQ}}$\n를 만족시키고, $x$좌표와 $y$좌표가 모두 $0$ 이상인 모든 점 $\\mathrm{X}$가 나타내는 영역의 넓이는 $\\frac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $\\mathrm{O}$는 원점이고, $p$와 $q$는 서로소인 자연수이다.)",
+  "choices": [],
+  "figure": "images/kice-2024-06-geom-q30-fig.png",
+  "figureWidthMm": 48,
+  "outOfCurriculum": false
  }
 ]
