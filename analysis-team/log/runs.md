@@ -225,3 +225,10 @@
 - 2026-12-23T21:05+09:00 · edu-2020-06-g2 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low/medium, 오르빗 opus-medium · cloud
 - 2026-12-23T21:05+09:00 · kice-2021-06-ga 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low/medium, 오르빗 opus-medium · cloud
 - 2026-12-23T21:05+09:00 · 실행 요약(1/4회) · 시험지 6개 · 추가 180 · 확인 필요 0 · edu-2020-04-g3-ga/na 는 글자 층 없는 PDF 라 다음 회차에 prefill_scan 으로
+- 2026-12-23T21:20+09:00 · edu-2020-04-g3-ga 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low/medium, 오르빗 opus-medium · cloud
+- 2026-12-23T21:20+09:00 · edu-2020-04-g3-na 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low/medium, 오르빗 opus-medium · cloud
+- 2026-12-23T21:20+09:00 · kice-2021-06-na 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low/medium, 오르빗 opus-medium · cloud
+- 2026-12-23T21:20+09:00 · edu-2020-07-g3-ga 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low/medium, 오르빗 opus-medium · cloud
+- 2026-12-23T21:20+09:00 · edu-2020-07-g3-na 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low/medium, 오르빗 opus-medium · cloud
+- 2026-12-23T21:20+09:00 · edu-2020-09-g1 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low/medium, 오르빗 opus-medium · cloud
+- 2026-12-23T21:20+09:00 · 실행 요약(2/4회) · 시험지 6개 · 추가 180 · 확인 필요 0 · 답 자동채움 버그 1건 수정
