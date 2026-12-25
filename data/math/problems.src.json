@@ -149105,5 +149105,1022 @@
   "figure": "images/kice-2020-06-ga-q30-fig.png",
   "figureWidthMm": 38,
   "choices": []
+ },
+ {
+  "id": "edu-2019-06-g2-na-q1",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 1,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "거듭제곱근의 뜻",
+   "거듭제곱근의 성질"
+  ],
+  "stem": "$(\\sqrt[3]{3})^3$의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q2",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 2,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-03]",
+   "[12대수01-02]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "유리수 지수",
+   "지수법칙"
+  ],
+  "stem": "$8^{\\frac{1}{3}} \\times 16^{\\frac{1}{4}}$의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$4$",
+   "$8$",
+   "$16$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q3",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 3,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]",
+   "[12대수02-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "삼각방정식",
+   "사인함수의 그래프"
+  ],
+  "stem": "방정식 $\\sin \\left(x-\\frac{\\pi}{6}\\right)=\\frac{1}{2}$의 해는? (단, $0 \\le x \\le \\frac{\\pi}{2}$)",
+  "choices": [
+   "$0$",
+   "$\\frac{\\pi}{6}$",
+   "$\\frac{\\pi}{4}$",
+   "$\\frac{\\pi}{3}$",
+   "$\\frac{\\pi}{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q4",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 4,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "로그의 성질",
+   "로그의 합"
+  ],
+  "stem": "$\\log_2 \\frac{4}{3}+\\log_2 12$의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q5",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 5,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-05]",
+   "[12대수01-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "상용로그표",
+   "로그의 성질"
+  ],
+  "stem": "다음은 상용로그표의 일부이다.\n$\\begin{matrix} 수 & 0 & 1 & 2 & 3 & \\cdots \\\\ \\vdots & \\vdots & \\vdots & \\vdots & \\vdots & \\\\ 3.0 & .4771 & .4786 & .4800 & .4814 & \\cdots \\\\ 3.1 & .4914 & .4928 & .4942 & .4955 & \\cdots \\\\ 3.2 & .5051 & .5065 & .5079 & .5092 & \\cdots \\end{matrix}$\n이 표를 이용하여 구한 $\\log 312$의 값은?",
+  "choices": [
+   "$1.4786$",
+   "$1.4942$",
+   "$2.4942$",
+   "$2.5051$",
+   "$3.5051$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q6",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 6,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-03]",
+   "[12대수01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "유리수 지수",
+   "거듭제곱근",
+   "자연수가 될 조건"
+  ],
+  "stem": "$1 \\le n \\le 15$인 자연수 $n$에 대하여 $(\\sqrt[3]{7})^n$이 자연수가 되도록 하는 모든 $n$의 개수는?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q7",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 7,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-06]",
+   "[12대수01-04]",
+   "[10공수2-03-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "로그함수",
+   "역함수의 함숫값",
+   "로그의 정의"
+  ],
+  "stem": "함수 $f(x)=\\log_3 (x+12)+2$에 대하여 $f^{-1}(5)$의 값은?",
+  "choices": [
+   "$15$",
+   "$16$",
+   "$17$",
+   "$18$",
+   "$19$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q8",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 8,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]",
+   "[12대수02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "삼각함수의 값",
+   "일반각",
+   "삼각함수의 성질"
+  ],
+  "stem": "$\\sin \\frac{5}{6}\\pi+\\cos \\left(-\\frac{8}{3}\\pi\\right)$의 값은?",
+  "choices": [
+   "$-\\sqrt{3}$",
+   "$-1$",
+   "$0$",
+   "$1$",
+   "$\\sqrt{3}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q9",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 9,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-07]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "로그함수의 최대·최소",
+   "로그함수의 증가와 감소"
+  ],
+  "stem": "$0 \\le x \\le 4$에서 정의된 함수 $f(x)=\\log_5 (x+1)-2$의 최댓값은?",
+  "choices": [
+   "$-2$",
+   "$-1$",
+   "$0$",
+   "$1$",
+   "$2$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q10",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 10,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-01]",
+   "[10공수1-01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "거듭제곱근의 성질",
+   "세제곱의 차 곱셈 공식"
+  ],
+  "stem": "$\\sqrt{(-2)^6}+(\\sqrt[3]{3}-\\sqrt[3]{2})(\\sqrt[3]{9}+\\sqrt[3]{6}+\\sqrt[3]{4})$의 값은?",
+  "choices": [
+   "$7$",
+   "$9$",
+   "$11$",
+   "$13$",
+   "$15$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q11",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 11,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-07]",
+   "[10공수2-01-06]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "지수함수의 그래프",
+   "점근선",
+   "그래프의 평행이동"
+  ],
+  "stem": "함수 $y=2^{x-a}+b$의 그래프가 그림과 같을 때, 두 상수 $a$, $b$에 대하여 $a+b$의 값은? (단, 직선 $y=3$은 그래프의 점근선이다.)",
+  "choices": [
+   "$3$",
+   "$5$",
+   "$7$",
+   "$9$",
+   "$11$"
+  ],
+  "figure": "images/edu-2019-06-g2-na-q11-fig.png",
+  "figureWidthMm": 61,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q12",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 12,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "삼각함수 사이의 관계",
+   "사분면별 삼각함수의 부호"
+  ],
+  "stem": "$\\cos \\theta=-\\frac{1}{3}$일 때, $\\tan \\theta-\\sin \\theta$의 값은? (단, $\\pi<\\theta<\\frac{3}{2}\\pi$)",
+  "choices": [
+   "$\\frac{5\\sqrt{2}}{3}$",
+   "$2\\sqrt{2}$",
+   "$\\frac{7\\sqrt{2}}{3}$",
+   "$\\frac{8\\sqrt{2}}{3}$",
+   "$3\\sqrt{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q13",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 13,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-07]",
+   "[10공수1-02-06]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "지수함수의 최대·최소",
+   "이차함수의 최소"
+  ],
+  "stem": "함수 $f(x)=\\left(\\frac{1}{5}\\right)^{x^2-4x+1}$은 $x=a$에서 최댓값 $M$을 갖는다. $a+M$의 값은?",
+  "choices": [
+   "$127$",
+   "$129$",
+   "$131$",
+   "$133$",
+   "$135$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q14",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 14,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "사인함수의 그래프",
+   "주기",
+   "최댓값과 최솟값"
+  ],
+  "stem": "함수 $y=a\\sin bx+c$의 그래프가 그림과 같을 때, 세 상수 $a$, $b$, $c$에 대하여 $2a+b+c$의 값은? (단, $a>0$, $b>0$)",
+  "choices": [
+   "$1$",
+   "$3$",
+   "$5$",
+   "$7$",
+   "$9$"
+  ],
+  "figure": "images/edu-2019-06-g2-na-q14-fig.png",
+  "figureWidthMm": 65,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q15",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 15,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-03]",
+   "[12대수01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "지수법칙",
+   "유리수 지수",
+   "실생활 관계식"
+  ],
+  "stem": "반지름의 길이가 $r$인 원형 도선에 세기가 $I$인 전류가 흐를 때, 원형 도선의 중심에서 수직 거리 $x$만큼 떨어진 지점에서의 자기장의 세기를 $B$라 하면 다음과 같은 관계식이 성립한다고 한다.\n$B=\\frac{kIr^2}{2(x^2+r^2)^{\\frac{3}{2}}}$ (단, $k$는 상수이다.)\n전류의 세기가 $I_0 (I_0>0)$으로 일정할 때, 반지름의 길이가 $r_1$인 원형 도선의 중심에서 수직 거리 $x_1$만큼 떨어진 지점에서의 자기장의 세기를 $B_1$, 반지름의 길이가 $3r_1$인 원형 도선의 중심에서 수직 거리 $3x_1$만큼 떨어진 지점에서의 자기장의 세기를 $B_2$라 하자. $\\frac{B_2}{B_1}$의 값은? (단, 전류의 세기의 단위는 $\\mathrm{A}$, 자기장의 세기의 단위는 $\\mathrm{T}$, 길이와 거리의 단위는 $\\mathrm{m}$이다.)",
+  "choices": [
+   "$\\frac{1}{6}$",
+   "$\\frac{1}{4}$",
+   "$\\frac{1}{3}$",
+   "$\\frac{5}{12}$",
+   "$\\frac{1}{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q16",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 16,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "로그의 정의",
+   "로그의 값이 0일 조건"
+  ],
+  "stem": "두 양수 $a$, $b(b \\neq 1)$가 다음 조건을 만족시킬 때, $a^2+b^2$의 값은?\n(가) $\\left(\\log_2 a\\right)\\left(\\log_b 3\\right)=0$\n(나) $\\log_2 a+\\log_b 3=2$",
+  "choices": [
+   "$3$",
+   "$4$",
+   "$5$",
+   "$6$",
+   "$7$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q17",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 17,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]",
+   "[10공수2-02-08]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "삼각함수 사이의 관계",
+   "산술평균과 기하평균의 관계",
+   "삼각함수의 값"
+  ],
+  "stem": "다음은 $0<\\theta<2\\pi$에서 $3+2\\sin^2\\theta+\\frac{1}{3-2\\cos^2\\theta}$의 최솟값을 구하는 과정이다.\n$3+2\\sin^2\\theta=t$로 놓으면\n$3+2\\sin^2\\theta+\\frac{1}{3-2\\cos^2\\theta}=t+\\frac{1}{\\text{(가)}}$\n이다. $0<\\theta<2\\pi$에서 $t \\geq 3$이므로 (가) $>0$이다.\n$t+\\frac{1}{\\text{(가)}}=t-2+\\frac{1}{\\text{(가)}}+2 \\geq 4$\n이다. (단, 등호는 $t=$ (나) 일 때 성립한다.)\n따라서 $3+2\\sin^2\\theta+\\frac{1}{3-2\\cos^2\\theta}$은 $\\theta=$ (다) 에서\n최솟값 $4$를 갖는다.\n위의 (가)에 알맞은 식을 $f(t)$, (나)와 (다)에 알맞은 수를 각각 $p$, $q$라 할 때, $f(p)+\\tan^2\\left(q+\\frac{\\pi}{3}\\right)$의 값은?",
+  "choices": [
+   "$4$",
+   "$5$",
+   "$6$",
+   "$7$",
+   "$8$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q18",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 18,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "사인함수의 그래프",
+   "주기",
+   "직선과 그래프의 교점의 개수"
+  ],
+  "stem": "직선 $y=-\\frac{1}{5\\pi}x+1$과 함수 $y=\\sin x$의 그래프의 교점의 개수는?",
+  "choices": [
+   "$7$",
+   "$8$",
+   "$9$",
+   "$10$",
+   "$11$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q19",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 19,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-04]",
+   "[12대수01-03]",
+   "[12대수01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "로그의 성질",
+   "지수법칙",
+   "자연수가 될 조건"
+  ],
+  "stem": "자연수 $n$에 대하여 $2^{\\frac{1}{n}}=a$, $2^{\\frac{1}{n+1}}=b$라 하자. $\\left\\{\\frac{3^{\\log_2 ab}}{3^{(\\log_2 a)(\\log_2 b)}}\\right\\}^5$이 자연수가 되도록 하는 모든 $n$의 값의 합은?",
+  "choices": [
+   "$14$",
+   "$15$",
+   "$16$",
+   "$17$",
+   "$18$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q20",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 20,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-07]",
+   "[12대수02-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "지수함수의 증가와 감소",
+   "로그함수의 증가와 감소",
+   "삼각함수의 대소 비교"
+  ],
+  "stem": "$0<\\theta<\\frac{\\pi}{4}$인 $\\theta$에 대하여 <보기>에서 옳은 것만을 있는 대로 고른 것은?\n<보기>\nㄱ. $0<\\sin\\theta<\\cos\\theta<1$\nㄴ. $0<\\log_{\\sin\\theta}\\cos\\theta<1$\nㄷ. $(\\sin\\theta)^{\\cos\\theta}<(\\cos\\theta)^{\\cos\\theta}<(\\cos\\theta)^{\\sin\\theta}$",
+  "choices": [
+   "ㄱ",
+   "ㄱ, ㄴ",
+   "ㄱ, ㄷ",
+   "ㄴ, ㄷ",
+   "ㄱ, ㄴ, ㄷ"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q21",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 21,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]",
+   "[12대수02-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "삼각함수의 값",
+   "삼각함수의 주기",
+   "정수 조건"
+  ],
+  "stem": "음이 아닌 세 정수 $a$, $b$, $n$에 대하여\n$\\left(a^2+b^2+2ab-4\\right)\\cos\\frac{n}{4}\\pi+\\left(b^2+ab+2\\right)\\tan\\frac{2n+1}{4}\\pi=0$\n일 때, $a+b+\\sin^2\\frac{n}{8}\\pi$의 값은? (단, $a \\geq b$)",
+  "choices": [
+   "$4$",
+   "$\\frac{19}{4}$",
+   "$\\frac{11}{2}$",
+   "$\\frac{25}{4}$",
+   "$7$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q22",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 22,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-08]",
+   "[12대수01-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 16,
+  "concepts": [
+   "로그방정식",
+   "로그의 정의"
+  ],
+  "stem": "방정식 $\\log_2 x=4$의 해를 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 23,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 15,
+  "concepts": [
+   "로그의 정의",
+   "진수의 조건"
+  ],
+  "stem": "$\\log_3(6-x)$가 정의되도록 하는 모든 자연수 $x$의 값의 합을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 24,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 3,
+  "concepts": [
+   "삼각함수 사이의 관계",
+   "곱셈 공식의 변형"
+  ],
+  "stem": "$\\sin\\theta-\\cos\\theta=\\frac{1}{2}$일 때, $8\\sin\\theta\\cos\\theta$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 25,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 11,
+  "concepts": [
+   "탄젠트함수",
+   "삼각함수의 값"
+  ],
+  "stem": "상수 $k$에 대하여 함수 $f(x)=2\\sqrt{3}\\tan x+k$의 그래프가 점 $\\left(\\frac{\\pi}{6}, 7\\right)$을 지날 때, $f\\left(\\frac{\\pi}{3}\\right)$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 26,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-08]",
+   "[12대수01-04]",
+   "[10공수1-02-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 32,
+  "concepts": [
+   "로그방정식",
+   "로그의 성질",
+   "치환",
+   "이차방정식의 근과 계수의 관계"
+  ],
+  "stem": "방정식\n$\\left(\\log_2\\frac{x}{2}\\right)\\left(\\log_2 4x\\right)=4$\n의 서로 다른 두 실근 $\\alpha$, $\\beta$에 대하여 $64\\alpha\\beta$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 27,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-07]",
+   "[12대수02-02]",
+   "[10공수2-03-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 6,
+  "concepts": [
+   "로그함수의 최대·최소",
+   "탄젠트함수의 그래프",
+   "합성함수"
+  ],
+  "stem": "두 함수 $f(x)=\\log_3 x+2$, $g(x)=3\\tan\\left(x+\\frac{\\pi}{6}\\right)$가 있다. $0 \\leq x \\leq \\frac{\\pi}{6}$에서 정의된 합성함수 $(f \\circ g)(x)$의 최댓값과 최솟값을 각각 $M$, $m$이라 할 때, $M+m$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 28,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-07]",
+   "[12대수01-08]",
+   "[10공수2-01-07]",
+   "[10공수2-01-06]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 34,
+  "concepts": [
+   "로그함수의 그래프",
+   "대칭이동",
+   "평행이동",
+   "로그방정식"
+  ],
+  "stem": "곡선 $y=\\log_2 x$를 원점에 대하여 대칭이동한 후 $x$축의 방향으로 $\\frac{5}{2}$만큼 평행이동한 곡선을 $y=f(x)$라 하자. 두 곡선 $y=\\log_2 x$와 $y=f(x)$의 두 교점을 $\\mathrm{A}$, $\\mathrm{B}$라 할 때, 직선 $\\mathrm{AB}$의 기울기는 $\\frac{q}{p}$이다. $10p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 29,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]",
+   "[10공수1-02-11]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 5,
+  "concepts": [
+   "사인함수의 그래프",
+   "사인함수의 최댓값",
+   "이차부등식"
+  ],
+  "stem": "함수 $y=k\\sin\\left(2x+\\frac{\\pi}{3}\\right)+k^2-6$의 그래프가 제$1$사분면을 지나지 않도록 하는 모든 정수 $k$의 개수를 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2019-06-g2-na-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2019,
+   "month": 6,
+   "grade": "고2",
+   "no": 30,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-07]",
+   "[12대수01-04]",
+   "[10공수2-03-03]",
+   "[10공수2-01-07]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 75,
+  "concepts": [
+   "로그함수의 그래프",
+   "역함수",
+   "직선 y=x에 대한 대칭",
+   "그래프의 대칭성"
+  ],
+  "stem": "두 양수 $a$, $k(k \\neq 1)$에 대하여 함수\n$f(x)=\\begin{cases} 2\\log_k(x-k+1)+2^{-a} & (x \\geq k) \\\\ 2\\log_{\\frac{1}{k}}(-x+k+1)+2^{-a} & (x<k) \\end{cases}$\n가 있다. $f(x)$의 역함수를 $g(x)$라 할 때, 방정식 $f(x)=g(x)$의 해는 $-\\frac{3}{4}$, $t$, $\\frac{5}{4}$이다. $30(a+k+t)$의 값을 구하시오. (단, $0<t<1$)",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
