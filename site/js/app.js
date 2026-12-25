@@ -1,5 +1,5 @@
-import { buildExamHwpx, sortProblems } from './exam-hwpx.mjs?v=20261215a';
-import { sheetHtml, singleHtml } from './paper.mjs?v=20261215a';
+import { buildExamHwpx, sortProblems } from './exam-hwpx.mjs?v=20261226a';
+import { sheetHtml, singleHtml } from './paper.mjs?v=20261226a';
 
 const $ = id => document.getElementById(id);
 const AREA = 'math';
@@ -12,6 +12,7 @@ const fmtPts = p => (Number.isInteger(p) ? String(p) : String(p));
 
 let problems = [], curriculum = null, byId = new Map();
 let order = [];           // selected ids in tray order
+let sortKey = 'new';
 const F = { q: '', subject: '', units: [], bands: [], pts: [], rmin: 0, rmax: 100, rnull: true, ymin: 0, ymax: 9999, orgs: [] };
 let years = [];
 
@@ -128,12 +129,19 @@ const match = p => {
   if (p.src.year < F.ymin || p.src.year > F.ymax) return false;
   if (F.orgs.length && !F.orgs.includes(p.src.org)) return false;
   if (F.q) {
-    const hay = (p.concepts.join(' ') + ' ' + places(p).map(x => x.unit).join(' ') + ' ' + runsPlain(p.stemRuns)).toLowerCase();
-    if (!F.q.toLowerCase().split(/\s+/).every(w => hay.includes(w))) return false;
+    p._hay ??= (p.source + ' ' + p.concepts.join(' ') + ' ' + places(p).map(x => x.unit).join(' ') + ' ' + runsPlain(p.stemRuns)).toLowerCase();
+    if (!F.q.toLowerCase().split(/\s+/).every(w => p._hay.includes(w))) return false;
   }
   return true;
 };
 let shown = [];
+const when = p => p.src.year * 100 + p.src.month;
+const SORTS = {
+  new: (a, b) => when(b) - when(a) || String(a.src.grade || '').localeCompare(String(b.src.grade || '')) || (a.src.subject || '').localeCompare(b.src.subject || '') || a.src.no - b.src.no,
+  old: (a, b) => when(a) - when(b) || a.src.no - b.src.no,
+  hard: (a, b) => b.points - a.points || (a.rate ?? 101) - (b.rate ?? 101) || when(b) - when(a) || a.src.no - b.src.no,
+  easy: (a, b) => a.points - b.points || (b.rate ?? -1) - (a.rate ?? -1) || when(b) - when(a) || a.src.no - b.src.no,
+};
 
 // ---- UI building
 function chip(container, name, value, label, checked, onChange, cls = '') {
@@ -170,6 +178,8 @@ function buildFilters() {
   if (!years.includes(F.ymin)) F.ymin = years[0];
   if (!years.includes(F.ymax)) F.ymax = years[years.length - 1];
   $('ymin').value = F.ymin; $('ymax').value = F.ymax;
+  $('g-rate').hidden = !problems.some(p => p.rate != null);
+  if ($('g-rate').hidden) Object.assign(F, { rmin: 0, rmax: 100, rnull: true });
   $('rmin').value = F.rmin; $('rmax').value = F.rmax; $('rnull').checked = F.rnull; $('q').value = F.q;
 }
 function buildUnits() {
@@ -180,30 +190,45 @@ function buildUnits() {
 }
 
 function cardHtml(p) {
-  const rate = p.rate == null ? '정답률 정보 없음' : `정답률 <b>${p.rate}%</b>`;
+  const rate = p.rate == null ? '' : ` · 정답률 <b>${p.rate}%</b>`;
   const ch = (p.choiceRuns || []).map((r, i) => `<span><span class="n">${'①②③④⑤'[i]}</span>${runsToHtml(r)}</span>`).join('');
   const fig = p.figure ? `<div class="figure"><img src="${DATA}${esc(p.figure)}" alt="문항 그림" loading="lazy"></div>` : '';
   const img = p.image ? `<div class="figure"><img src="${DATA}${esc(p.image)}" alt="문항 이미지" loading="lazy"></div>` : '';
   return `<div class="phead">
       <input class="pick" type="checkbox" aria-label="${esc(p.source)} 선택" data-id="${esc(p.id)}">
-      <div class="meta"><span class="src">${esc(p.source)}</span><span class="stats">${fmtPts(p.points)}점 · ${rate} · ${esc(p.type)}</span></div>
+      <div class="meta"><span class="src">${esc(p.source)}</span><span class="stats">${fmtPts(p.points)}점${rate} · ${esc(p.type)}</span></div>
     </div>
     <div class="tags">${places(p).map(x => `<span class="tag unit">${esc(x.subject)} · ${esc(x.unit)}</span>`).join('')}${p.concepts.map(c => `<span class="tag">${esc(c)}</span>`).join('')}</div>
     <div class="stem">${runsToHtml(p.stemRuns)}</div>${fig}${img}
-    ${ch ? `<div class="choices">${ch}</div>` : ''}
-    <div class="pfoot"><button type="button" disabled title="곧 열립니다">분류 의견</button></div>`;
+    ${ch ? `<div class="choices">${ch}</div>` : ''}`;
 }
 
-function renderGrid() {
-  const g = $('grid'); g.textContent = '';
-  if (!problems.length) { g.innerHTML = '<div class="empty">기출 문항을 옮기고 분류하는 중이에요. 매일 밤 새 문항이 추가돼요.</div>'; return; }
-  if (!shown.length) { g.innerHTML = '<div class="empty">조건에 맞는 문항이 없습니다. 필터를 조금 넓혀 보세요.</div>'; return; }
+// 카드는 화면에 필요한 만큼만 그리고, 끝에 가까워지면 더 그린다 (문항 수천 개를 한 번에 그리면 브라우저가 멈춘다)
+const PAGE = 24;
+let drawn = 0;
+const sentinel = $('more');
+function appendCards() {
   const frag = document.createDocumentFragment();
-  for (const p of shown) {
+  for (const p of shown.slice(drawn, drawn + PAGE)) {
     const d = document.createElement('article'); d.className = 'pcard'; d.dataset.id = p.id; d.innerHTML = cardHtml(p);
     frag.append(d);
   }
-  g.append(frag); syncSel();
+  drawn = Math.min(drawn + PAGE, shown.length);
+  $('grid').append(frag); syncSel();
+  sentinel.hidden = drawn >= shown.length;
+  sentinel.textContent = `문항 더 보기 (${drawn} / ${shown.length})`;
+}
+const moreIO = new IntersectionObserver(es => {
+  if (!es[0].isIntersecting || drawn >= shown.length) return;
+  appendCards(); moreIO.unobserve(sentinel); moreIO.observe(sentinel);   // 여전히 화면 안이면 한 번 더
+}, { rootMargin: '800px' });
+sentinel.addEventListener('click', appendCards);
+
+function renderGrid() {
+  const g = $('grid'); g.textContent = ''; drawn = 0; sentinel.hidden = true;
+  if (!problems.length) { g.innerHTML = '<div class="empty">기출 문항을 옮기고 분류하는 중이에요. 매일 밤 새 문항이 추가돼요.</div>'; return; }
+  if (!shown.length) { g.innerHTML = '<div class="empty">조건에 맞는 문항이 없습니다. 필터를 조금 넓혀 보세요.</div>'; return; }
+  appendCards(); moreIO.unobserve(sentinel); moreIO.observe(sentinel);
 }
 function syncSel() {
   const set = new Set(order);
@@ -287,7 +312,7 @@ function scrollPv(idx) {
   b.classList.remove('flash'); void b.offsetWidth; b.classList.add('flash');
 }
 function update(push = false) {
-  shown = problems.filter(match);
+  shown = problems.filter(match).sort(SORTS[sortKey]);
   $('count').innerHTML = `<b>${shown.length}</b>개 문항 <span class="muted" style="font-weight:400">(전체 ${problems.length}개)</span>`;
   renderGrid(); save(); syncUrl(push);
 }
@@ -295,7 +320,6 @@ function update(push = false) {
 // ---- events
 $('grid').addEventListener('click', e => {
   const card = e.target.closest('.pcard'); if (!card) return;
-  if (e.target.closest('.pfoot')) return;
   const id = card.dataset.id;
   if (e.target.classList.contains('pick')) {
     setSel(id, e.target.checked); refreshSel();
@@ -303,7 +327,7 @@ $('grid').addEventListener('click', e => {
     if (e.target.checked && wideScreen()) { openPv('sheet'); scrollPv(order.indexOf(id)); }
   } else { openPv('one', id); }
 });
-$('selAll').addEventListener('click', () => { const ids = shown.map(p => p.id).filter(id => !order.includes(id)); if (ids.length) { order = sortProblems([...order, ...ids].map(id => byId.get(id))).map(p => p.id); } refreshSel(); });
+$('selAll').addEventListener('click', () => { const have = new Set(order); const ids = shown.map(p => p.id).filter(id => !have.has(id)); if (ids.length > 100 && !confirm(`${ids.length}문항을 모두 담을까요? 필터로 좁힌 뒤 담으면 시험지가 가벼워집니다.`)) return; if (ids.length) { order = sortProblems([...order, ...ids].map(id => byId.get(id))).map(p => p.id); } refreshSel(); });
 $('selNone').addEventListener('click', () => { order = []; refreshSel(); });
 $('autosort').addEventListener('click', () => { autoSort(); refreshSel(); });
 $('title').addEventListener('input', () => { save(); if (pv.open && pv.mode === 'sheet') renderPv(); });
@@ -327,7 +351,12 @@ $('pvBody').addEventListener('change', e => {
 });
 $('pvTabOne').addEventListener('click', () => { pv.mode = 'one'; renderPv(); });
 $('pvTabSheet').addEventListener('click', () => { pv.mode = 'sheet'; renderPv(); });
-$('q').addEventListener('input', e => { F.q = e.target.value.trim(); update(); });
+let qTimer = 0;
+$('q').addEventListener('input', e => { clearTimeout(qTimer); qTimer = setTimeout(() => { F.q = e.target.value.trim(); update(); }, 180); });
+$('sort').addEventListener('change', e => { sortKey = SORTS[e.target.value] ? e.target.value : 'new'; try { localStorage.setItem(LS + ':sort', sortKey); } catch {} update(); });
+document.addEventListener('keydown', e => { if (e.key === '/' && !e.target.closest('input, textarea, select')) { e.preventDefault(); document.querySelector('details.filters-wrap').open = true; $('q').focus(); } });
+$('top').addEventListener('click', () => scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
+addEventListener('scroll', () => { $('top').hidden = scrollY < 1200; }, { passive: true });
 const num = (id, key, d) => $(id).addEventListener('input', e => { const v = parseFloat(e.target.value); F[key] = Number.isFinite(v) ? v : d; update(); });
 num('rmin', 'rmin', 0); num('rmax', 'rmax', 100);
 $('rnull').addEventListener('change', e => { F.rnull = e.target.checked; update(); });
@@ -363,6 +392,7 @@ async function doDownload() {
       fetch('/templates/exam-2col.hwpx').then(r => { if (!r.ok) throw new Error('양식 파일을 불러오지 못했습니다'); return r.arrayBuffer(); }),
       fetch('/templates/exam-2col.json').then(r => { if (!r.ok) throw new Error('양식 정보를 불러오지 못했습니다'); return r.json(); }),
     ]);
+    if (!window.JSZip) await new Promise((ok, no) => { const s = document.createElement('script'); s.src = '/js/vendor/jszip.min.js'; s.onload = ok; s.onerror = () => { s.remove(); no(new Error('JSZip을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요')); }; document.head.append(s); });
     if (!window.JSZip) throw new Error('JSZip을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요');
     const title = $('title').value.trim() || '수학 기출 문항지';
     const bytes = await buildExamHwpx({
@@ -385,6 +415,8 @@ async function doDownload() {
     [problems, curriculum] = await Promise.all([fetch(DATA + 'problems.json').then(r => r.json()), fetch(DATA + 'curriculum.json').then(r => r.json())]);
   } catch (e) { $('grid').innerHTML = '<div class="empty">문항 데이터를 불러오지 못했습니다.</div>'; return; }
   byId = new Map(problems.map(p => [p.id, p]));
+  try { const k = localStorage.getItem(LS + ':sort'); if (SORTS[k]) sortKey = k; } catch {}
+  $('sort').value = sortKey;
   const s = load();
   if (s) {
     if (s.F && !location.search) Object.assign(F, s.F);
@@ -394,10 +426,11 @@ async function doDownload() {
   }
   if (!s || !s.order) order = [];
   if (location.search) Object.assign(F, fromQuery(location.search));
+  $('grid').removeAttribute('aria-busy');
   buildFilters(); update(); renderTray(); syncSel(); renderPv();
   window.addEventListener('popstate', () => {
     Object.assign(F, structuredClone(DEF), fromQuery(location.search));
-    buildFilters(); shown = problems.filter(match);
+    buildFilters(); shown = problems.filter(match).sort(SORTS[sortKey]);
     $('count').innerHTML = `<b>${shown.length}</b>개 문항 <span class="muted" style="font-weight:400">(전체 ${problems.length}개)</span>`;
     renderGrid(); save();
   });

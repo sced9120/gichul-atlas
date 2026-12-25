@@ -350,3 +350,18 @@ body.has-dock { padding-bottom: 96px; }
 .pp-page .eqk .katex { font-size: 1.04em; }
 .pp-page .katex { color: #111; }
 .pcard .eqk .katex { font-size: 1.02em; }
+
+/* 목록: 화면 밖 카드는 그리기를 미룬다 */
+.pcard { content-visibility: auto; contain-intrinsic-size: auto 320px; }
+.toolbar .sort { font: inherit; font-size: 14px; min-height: 36px; padding: 0 8px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); color: var(--ink); }
+.btn.more { display: block; width: 100%; margin-top: 16px; min-height: 48px; }
+.btn.more[hidden], .to-top[hidden] { display: none; }
+.to-top { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 40; width: 46px; height: 46px; padding: 0; border-radius: var(--radius-pill); background: var(--surface); box-shadow: 0 4px 16px rgba(0,0,0,.18); }
+body.has-dock .to-top { bottom: calc(92px + env(safe-area-inset-bottom)); }
+@media (max-width: 900px) { details.filters-wrap > summary { display: flex; } }
+.toolbar .sort { width: auto; flex: 0 0 auto; min-width: 9.5em; }
+@media (max-width: 900px) {
+  details.filters-wrap > summary { justify-content: center; border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--surface); }
+  details.filters-wrap > summary::before { content: "⌕"; margin-right: 6px; font-size: 18px; }
+  .toolbar .count { flex: 1 0 100%; }
+}

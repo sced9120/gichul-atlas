@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800&display=swap">
 <link rel="preload" href="/assets/fonts/KERISBAEUM_R.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/app.css">
+<link rel="stylesheet" href="/assets/app.css?v=20261226a">
 <link rel="stylesheet" href="/js/vendor/katex/katex.min.css">
 </head>
 <body>
@@ -43,20 +43,20 @@
 
 <main class="wrap wide app" id="app">
   <details class="filters-wrap" open>
-    <summary>필터 열기·닫기</summary>
+    <summary>검색·필터</summary>
     <aside class="panel filters" aria-label="필터">
       <div class="tray-head"><h2>찾아보기</h2><button class="link-btn" id="reset" type="button">초기화</button></div>
 
       <div class="fgroup">
         <label class="fl" for="q">검색</label>
-        <input type="search" id="q" placeholder="개념, 문제 속 낱말" autocomplete="off">
+        <input type="search" id="q" placeholder="개념, 낱말, 출처 (예: 2022 수능)" autocomplete="off">
       </div>
 
       <fieldset class="fgroup"><legend>과목</legend><div class="chips" id="f-subject"></div></fieldset>
       <fieldset class="fgroup" id="g-unit" hidden><legend>단원</legend><div class="chips" id="f-unit"></div></fieldset>
       <fieldset class="fgroup"><legend>배점</legend><div class="chips" id="f-band"></div><div class="chips" id="f-pts"></div></fieldset>
 
-      <fieldset class="fgroup"><legend>정답률 (%)</legend>
+      <fieldset class="fgroup" id="g-rate" hidden><legend>정답률 (%)</legend>
         <div class="field">
           <label class="sr" for="rmin">최소</label><input type="number" id="rmin" min="0" max="100" value="0">
           <span>~</span>
@@ -78,14 +78,18 @@
       </fieldset>
     </aside>
   </details>
+  <script>if (matchMedia("(max-width: 900px)").matches) document.querySelector("details.filters-wrap").open = false;</script>
 
   <section aria-label="문항 목록" style="min-width:0">
     <div class="toolbar">
       <div class="count" id="count" aria-live="polite"></div>
+      <label class="sr" for="sort">정렬</label>
+      <select id="sort" class="sort"><option value="new">최신 시험부터</option><option value="old">오래된 시험부터</option><option value="hard">배점 높은 순</option><option value="easy">배점 낮은 순</option></select>
       <button class="btn sm" id="selAll" type="button">결과 모두 선택</button>
       <button class="btn sm" id="selNone" type="button">선택 해제</button>
     </div>
-    <div class="grid" id="grid"></div>
+    <div class="grid" id="grid" aria-busy="true"><div class="empty">문항을 불러오는 중…</div></div>
+    <button class="btn more" id="more" type="button" hidden></button>
   </section>
 
   <aside class="panel tray" aria-label="선택한 문항">
@@ -111,6 +115,7 @@
   </div>
 </footer>
 
+<button class="btn to-top" id="top" type="button" hidden aria-label="맨 위로">↑</button>
 <div class="dockbar" id="dockbar" hidden>
   <div class="dockbar-in">
     <span class="dock-count"><b id="dn">0</b>문항 선택됨</span>
@@ -142,8 +147,7 @@
   </div>
 </div>
 
-<script src="/js/vendor/jszip.min.js"></script>
 <script src="/js/vendor/katex/katex.min.js"></script>
-<script type="module" src="/js/app.js?v=20261215a"></script>
+<script type="module" src="/js/app.js?v=20261226a"></script>
 </body>
 </html>
