@@ -28,6 +28,7 @@ for i in sys.argv[1:]:
         below = [q['box'][1] for q in ps if q['page'] == p['page'] and abs(q['box'][0] - x0) < 0.1 and q['box'][1] > y0]
         end = min(below) if below else 0.88
         if end - y1 < 0.03: continue
+        x0, x1 = (x0, min(x1, .505)) if x0 < .4 else (max(x0, .495), x1)  # 단 구분선 제외
         reg = a[int((y1 + 0.004) * h):int(end * h), int((x0 + 0.02) * wd):int((x1 - 0.02) * wd)]
         rows = int(((reg < 180).sum(1) > 0).sum()) if reg.size else 0
         if rows > 0.04 * h and not figs.get(n):
