@@ -232,3 +232,10 @@
 - 2026-12-23T21:20+09:00 · edu-2020-07-g3-na 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low/medium, 오르빗 opus-medium · cloud
 - 2026-12-23T21:20+09:00 · edu-2020-09-g1 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low/medium, 오르빗 opus-medium · cloud
 - 2026-12-23T21:20+09:00 · 실행 요약(2/4회) · 시험지 6개 · 추가 180 · 확인 필요 0 · 답 자동채움 버그 1건 수정
+- 2026-12-25T11:39+09:00 · edu-2020-09-g2 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus, 오르빗 opus-medium · cloud
+- 2026-12-25T11:39+09:00 · kice-2021-09-ga · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus, 오르빗 opus-medium · cloud
+- 2026-12-25T11:39+09:00 · kice-2021-09-na · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus, 오르빗 opus-medium · cloud
+- 2026-12-25T11:39+09:00 · edu-2020-10-g3-ga · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus, 오르빗 opus-medium · cloud
+- 2026-12-25T11:39+09:00 · edu-2020-10-g3-na · 추가 29 · 확인 필요 1 · 수준: 전사 sonnet, 분류 opus, 오르빗 opus-medium · cloud
+- 2026-12-25T11:39+09:00 · edu-2020-11-g1 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus, 오르빗 opus-medium · cloud
+- 2026-12-25T11:39+09:00 · 실행 요약(3/4회) · 시험지 6개 · 추가 179 · 확인 필요 1 · 선택지 아래 그림 누락 21문항 보충(기존 게시분 포함), tools/check_figs.py 추가

@@ -229,5 +229,37 @@
    ],
    "outOfCurriculum": false
   }
+ },
+ {
+  "id": "edu-2020-10-g3-na-q15",
+  "reason": "정답표(201003_나형-1.pdf)가 '-': 서울시교육청 결정(2020.10.30)으로 모두 정답 처리. 문항 조건이 모순(해설 계산값은 ⑤ 37). 사이트에 싣지 않음. 실을지·어떤 정답으로 둘지 선생님 판단 필요.",
+  "draft": {
+   "id": "edu-2020-10-g3-na-q15",
+   "area": "math",
+   "src": {
+    "org": "edu",
+    "year": 2020,
+    "month": 10,
+    "grade": "고3",
+    "no": 15,
+    "subject": "나형"
+   },
+   "subject": null,
+   "unit": null,
+   "standards": [],
+   "points": 4,
+   "rate": null,
+   "type": "선택형",
+   "answer": null,
+   "concepts": [],
+   "stem": "이산확률변수 $X$가 가지는 값은 $1$, $2$, $3$, $4$이고\n이산확률변수 $Y$가 가지는 값은 $1$, $4$, $9$, $16$이고\n$\\mathrm{P}(X=k)=\\mathrm{P}(Y=k^2)$ $(k=1, 2, 3, 4)$\n이다. $\\mathrm{E}(X)=6$, $\\mathrm{V}(X)=1$일 때, $\\mathrm{E}(Y)$의 값은?",
+   "choices": [
+    "$33$",
+    "$34$",
+    "$35$",
+    "$36$",
+    "$37$"
+   ]
+  }
  }
 ]
