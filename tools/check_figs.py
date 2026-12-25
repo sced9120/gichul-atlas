@@ -12,7 +12,11 @@ for i in sys.argv[1:]:
     if not pre.get('problems') or 'box' not in pre['problems'][0]:
         print(i, 'box 없음'); continue
     doc = fitz.open(pre['pdf']); pages = {}
-    figs = {p['src']['no']: p.get('figure') for f in w.glob('batch-*.json') for p in json.loads(f.read_text())}
+    src = json.loads((root / 'data/math/problems.src.json').read_text())
+    figs = {p['src']['no']: p.get('figure') for p in (src if isinstance(src, list) else src['problems']) if p['id'].startswith(i + '-q')}
+    for f in w.glob('batch-*.json'):
+        for p in json.loads(f.read_text()):
+            figs[p['src']['no']] = figs.get(p['src']['no']) or p.get('figure')
     ps = pre['problems']
     for p in ps:
         n = p['no']

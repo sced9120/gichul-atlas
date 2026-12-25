@@ -26283,7 +26283,13 @@
    {
     "t": "의 개수를 구하시오."
    }
-  ]
+  ],
+  "figure": "images/edu-2025-09-g1-q29-fig.png",
+  "figureSize": [
+   780,
+   496
+  ],
+  "figureWidthMm": 64
  },
  {
   "id": "edu-2025-09-g1-q30",
@@ -41862,6 +41868,12 @@
     "t": "이 적힌 카드의 바로 양옆에 놓인 카드에 적힌 두 수의 곱은 짝수이다."
    }
   ],
+  "figure": "images/edu-2026-09-g1-q17-fig.png",
+  "figureSize": [
+   1091,
+   298
+  ],
+  "figureWidthMm": 64,
   "choiceRuns": [
    [
     {
@@ -47577,6 +47589,12 @@
     "t": "장의 카드를 택해 일렬로 나열할 때, 다음 조건을 만족시키는 경우의 수는?\n(가) 양 끝에는 모두 숫자가 적혀 있는 카드가 놓여 있다.\n(나) 숫자가 적혀 있는 두 카드에 적힌 수의 합이 홀수인 카드끼리는 이웃하지 않는다."
    }
   ],
+  "figure": "images/edu-2026-10-g1-q21-fig.png",
+  "figureSize": [
+   612,
+   404
+  ],
+  "figureWidthMm": 35,
   "choiceRuns": [
    [
     {
@@ -96955,7 +96973,13 @@
    {
     "t": ")"
    }
-  ]
+  ],
+  "figure": "images/kice-2027-11-geom-q29-fig.png",
+  "figureSize": [
+   1240,
+   1016
+  ],
+  "figureWidthMm": 73
  },
  {
   "id": "kice-2027-11-geom-q30",
@@ -99015,6 +99039,12 @@
     "t": " 로 둘러싸인 부분의 넓이는?"
    }
   ],
+  "figure": "images/edu-2026-10-g3-common-q7-fig.png",
+  "figureSize": [
+   1127,
+   1019
+  ],
+  "figureWidthMm": 66,
   "choiceRuns": [
    [
     {
@@ -103152,6 +103182,12 @@
     "t": "의 둘레의 길이는?"
    }
   ],
+  "figure": "images/edu-2026-10-g3-geom-q28-fig.png",
+  "figureSize": [
+   1075,
+   957
+  ],
+  "figureWidthMm": 63,
   "choiceRuns": [
    [
     {
@@ -109708,7 +109744,13 @@
    {
     "t": "일 때, 삼각형 ACP의 둘레의 길이를 구하시오."
    }
-  ]
+  ],
+  "figure": "images/kice-2027-09-geom-q29-fig.png",
+  "figureSize": [
+   1228,
+   763
+  ],
+  "figureWidthMm": 72
  },
  {
   "id": "kice-2027-09-geom-q30",
@@ -116849,6 +116891,12 @@
     "t": "주머니에 숫자 1부터 7까지의 자연수가 하나씩 적혀 있는 7장의 카드가 들어 있다. 이 주머니에서 임의로 2장의 카드를 동시에 꺼낼 때, 꺼낸 2장의 카드에 적힌 수의 차가 2의 배수일 확률은?"
    }
   ],
+  "figure": "images/edu-2026-07-g3-stat-q25-fig.png",
+  "figureSize": [
+   444,
+   500
+  ],
+  "figureWidthMm": 36,
   "choiceRuns": [
    [
     {
@@ -117060,6 +117108,12 @@
     "t": "남학생 4명, 여학생 3명이 있다. 이 7명의 학생이 일정한 간격을 두고 원 모양의 탁자에 모두 둘러앉을 때, 자신과 이웃한 두 학생이 모두 남학생인 여학생의 수가 1이 되도록 하는 경우의 수는? (단, 회전하여 일치하는 것은 같은 것으로 본다.)"
    }
   ],
+  "figure": "images/edu-2026-07-g3-stat-q27-fig.png",
+  "figureSize": [
+   448,
+   439
+  ],
+  "figureWidthMm": 36,
   "choiceRuns": [
    [
     {
@@ -168230,6 +168284,12 @@
     "t": " 와 세 선분 OA, OC, BC로 둘러싸인 부분의 넓이는?"
    }
   ],
+  "figure": "images/edu-2025-03-g3-common-q12-fig.png",
+  "figureSize": [
+   676,
+   1029
+  ],
+  "figureWidthMm": 39,
   "choiceRuns": [
    [
     {
@@ -171405,7 +171465,13 @@
    {
     "t": " 는 서로소인 자연수이다.)"
    }
-  ]
+  ],
+  "figure": "images/edu-2025-03-g3-geom-q29-fig.png",
+  "figureSize": [
+   884,
+   834
+  ],
+  "figureWidthMm": 52
  },
  {
   "id": "edu-2025-03-g3-geom-q30",
@@ -178018,7 +178084,13 @@
    {
     "t": "학생 A를 포함한 4명의 2학년 학생과 학생 B를 포함한 4명의 3학년 학생이 있다. 이 8명의 학생이 일정한 간격을 두고 원 모양의 탁자에 다음 조건을 만족시키도록 모두 둘러앉는 경우의 수를 구하시오. (단, 회전하여 일치하는 것은 같은 것으로 본다.)\n(가) 각 학생은 자신과 이웃한 두 학생 중 적어도 한 명과 같은 학년이다.\n(나) A와 B는 이웃하지 않는다."
    }
-  ]
+  ],
+  "figure": "images/edu-2025-05-g3-stat-q29-fig.png",
+  "figureSize": [
+   585,
+   585
+  ],
+  "figureWidthMm": 48
  },
  {
   "id": "edu-2025-05-g3-stat-q30",
@@ -183682,6 +183754,12 @@
     "t": "5명이 둘러앉을 수 있는 원 모양의 탁자와 남학생 5명, 여학생 3명이 있다. 이 8명의 학생 중에서 4명 이상의 남학생을 포함하여 5명의 학생을 선택하고 이 5명의 학생 모두를 일정한 간격으로 탁자에 둘러앉게 하는 경우의 수는? (단, 회전하여 일치하는 것은 같은 것으로 본다.)"
    }
   ],
+  "figure": "images/kice-2026-06-stat-q27-fig.png",
+  "figureSize": [
+   525,
+   502
+  ],
+  "figureWidthMm": 30,
   "choiceRuns": [
    [
     {
@@ -195369,6 +195447,12 @@
     "t": "의 값은? (단, O는 원점이다.)"
    }
   ],
+  "figure": "images/edu-2025-10-g3-common-q13-fig.png",
+  "figureSize": [
+   756,
+   1214
+  ],
+  "figureWidthMm": 44,
   "choiceRuns": [
    [
     {
@@ -197696,7 +197780,13 @@
    {
     "t": "의 장축의 길이의 곱을 구하시오."
    }
-  ]
+  ],
+  "figure": "images/kice-2026-09-geom-q29-fig.png",
+  "figureSize": [
+   1088,
+   992
+  ],
+  "figureWidthMm": 64
  },
  {
   "id": "kice-2026-09-stat-q23",
@@ -201791,6 +201881,12 @@
     "t": "는 서로 평행하지 않다.)"
    }
   ],
+  "figure": "images/edu-2025-10-g3-geom-q28-fig.png",
+  "figureSize": [
+   1104,
+   745
+  ],
+  "figureWidthMm": 65,
   "choiceRuns": [
    [
     {
@@ -207727,6 +207823,12 @@
     "t": "개의 공에 적힌 수가 서로 같을 확률은?"
    }
   ],
+  "figure": "images/kice-2026-11-stat-q25-fig.png",
+  "figureSize": [
+   442,
+   478
+  ],
+  "figureWidthMm": 25,
   "choiceRuns": [
    [
     {
@@ -209289,6 +209391,12 @@
     "t": " 로 둘러싸인 부분의 넓이는?"
    }
   ],
+  "figure": "images/edu-2026-03-g3-common-q7-fig.png",
+  "figureSize": [
+   676,
+   656
+  ],
+  "figureWidthMm": 55,
   "choiceRuns": [
    [
     {
@@ -225279,6 +225387,12 @@
     "t": "장의 카드를 모두 일렬로 나열할 때, 짝수가 적혀 있는 카드끼리 서로 이웃하지 않도록 나열하는 경우의 수는?"
    }
   ],
+  "figure": "images/edu-2022-03-g2-q7-fig.png",
+  "figureSize": [
+   1173,
+   376
+  ],
+  "figureWidthMm": 69,
   "choiceRuns": [
    [
     {
@@ -228043,7 +228157,13 @@
    {
     "t": "는 상수이다.)"
    }
-  ]
+  ],
+  "figure": "images/edu-2022-03-g2-q25-fig.png",
+  "figureSize": [
+   778,
+   645
+  ],
+  "figureWidthMm": 45
  },
  {
   "id": "edu-2022-03-g2-q26",
@@ -234991,6 +235111,12 @@
     "t": " 학교 학생끼리는 이웃하지 않도록 앉는 경우의 수는? (단, 회전하여 일치하는 것은 같은 것으로 본다.)"
    }
   ],
+  "figure": "images/edu-2022-03-g3-stat-q25-fig.png",
+  "figureSize": [
+   534,
+   525
+  ],
+  "figureWidthMm": 31,
   "choiceRuns": [
    [
     {
@@ -242273,6 +242399,12 @@
     "t": "는 이웃한다."
    }
   ],
+  "figure": "images/edu-2022-04-g3-stat-q26-fig.png",
+  "figureSize": [
+   783,
+   783
+  ],
+  "figureWidthMm": 45,
   "choiceRuns": [
    [
     {
@@ -252869,6 +253001,12 @@
     "t": "의 개수는?"
    }
   ],
+  "figure": "images/kice-2023-06-common-q13-fig.png",
+  "figureSize": [
+   1100,
+   808
+  ],
+  "figureWidthMm": 65,
   "choiceRuns": [
    [
     {
@@ -255903,6 +256041,12 @@
     "t": " 의 값은?"
    }
   ],
+  "figure": "images/kice-2023-06-geom-q27-fig.png",
+  "figureSize": [
+   1218,
+   396
+  ],
+  "figureWidthMm": 71,
   "choiceRuns": [
    [
     {
@@ -256273,7 +256417,13 @@
    {
     "t": "는 서로소인 자연수이다.)"
    }
-  ]
+  ],
+  "figure": "images/kice-2023-06-geom-q29-fig.png",
+  "figureSize": [
+   895,
+   1049
+  ],
+  "figureWidthMm": 52
  },
  {
   "id": "kice-2023-06-geom-q30",
@@ -263381,6 +263531,12 @@
     "t": "흰 공 4개, 검은 공 4개가 들어 있는 주머니가 있다. 이 주머니에서 임의로 4개의 공을 동시에 꺼낼 때, 꺼낸 공 중 검은 공이 2개 이상일 확률은?"
    }
   ],
+  "figure": "images/edu-2022-07-g3-stat-q25-fig.png",
+  "figureSize": [
+   592,
+   542
+  ],
+  "figureWidthMm": 34,
   "choiceRuns": [
    [
     {
@@ -276858,7 +277014,13 @@
    {
     "t": " 의 값을 구하시오."
    }
-  ]
+  ],
+  "figure": "images/kice-2023-09-calc-q29-fig.png",
+  "figureSize": [
+   738,
+   737
+  ],
+  "figureWidthMm": 43
  },
  {
   "id": "kice-2023-09-calc-q30",
@@ -277416,6 +277578,12 @@
     "t": "인 상수이다.)"
    }
   ],
+  "figure": "images/kice-2023-09-geom-q25-fig.png",
+  "figureSize": [
+   986,
+   887
+  ],
+  "figureWidthMm": 58,
   "choiceRuns": [
    [
     {
@@ -278247,7 +278415,13 @@
    {
     "t": "는 서로소인 자연수이다.)"
    }
-  ]
+  ],
+  "figure": "images/kice-2023-09-geom-q29-fig.png",
+  "figureSize": [
+   899,
+   889
+  ],
+  "figureWidthMm": 52
  },
  {
   "id": "kice-2023-09-geom-q30",
@@ -279311,7 +279485,13 @@
    {
     "t": "는 서로소인 자연수이다.)"
    }
-  ]
+  ],
+  "figure": "images/kice-2023-09-stat-q29-fig.png",
+  "figureSize": [
+   494,
+   514
+  ],
+  "figureWidthMm": 28
  },
  {
   "id": "kice-2023-09-stat-q30",
@@ -280167,6 +280347,12 @@
     "t": "\n의 그래프로 둘러싸인 부분의 넓이는?"
    }
   ],
+  "figure": "images/edu-2022-10-g3-common-q7-fig.png",
+  "figureSize": [
+   733,
+   653
+  ],
+  "figureWidthMm": 43,
   "choiceRuns": [
    [
     {
@@ -298914,6 +299100,12 @@
     "t": "의 값은?"
    }
   ],
+  "figure": "images/kice-2023-11-geom-q27-fig.png",
+  "figureSize": [
+   1083,
+   593
+  ],
+  "figureWidthMm": 64,
   "choiceRuns": [
    [
     {
@@ -299348,7 +299540,13 @@
     "bl": 66,
     "tex": "2\\times\\angle \\mathrm{BQA}=\\angle \\mathrm{PBQ}<\\frac{\\pi}{2}"
    }
-  ]
+  ],
+  "figure": "images/kice-2023-11-geom-q29-fig.png",
+  "figureSize": [
+   790,
+   382
+  ],
+  "figureWidthMm": 46
  },
  {
   "id": "kice-2023-11-geom-q30",
@@ -301262,6 +301460,12 @@
     "t": "일 때, 이 직육면체의 겉넓이는?"
    }
   ],
+  "figure": "images/edu-2023-03-g1-q7-fig.png",
+  "figureSize": [
+   422,
+   586
+  ],
+  "figureWidthMm": 24,
   "choiceRuns": [
    [
     {
@@ -302711,6 +302915,12 @@
     "t": "의 값은? (단, O는 원점이다.)"
    }
   ],
+  "figure": "images/edu-2023-03-g1-q17-fig.png",
+  "figureSize": [
+   671,
+   775
+  ],
+  "figureWidthMm": 39,
   "choiceRuns": [
    [
     {
@@ -334048,7 +334258,13 @@
    {
     "t": "의 값을 구하시오."
    }
-  ]
+  ],
+  "figure": "images/kice-2024-06-geom-q29-fig.png",
+  "figureSize": [
+   962,
+   746
+  ],
+  "figureWidthMm": 56
  },
  {
   "id": "kice-2024-06-geom-q30",
@@ -358077,6 +358293,12 @@
     "t": "으로 둘러싸인 부분의 넓이는?"
    }
   ],
+  "figure": "images/edu-2023-10-g3-common-q6-fig.png",
+  "figureSize": [
+   759,
+   698
+  ],
+  "figureWidthMm": 44,
   "choiceRuns": [
    [
     {
@@ -358601,6 +358823,12 @@
     "t": "의 값은?"
    }
   ],
+  "figure": "images/edu-2023-10-g3-common-q10-fig.png",
+  "figureSize": [
+   934,
+   878
+  ],
+  "figureWidthMm": 54,
   "choiceRuns": [
    [
     {
@@ -370351,6 +370579,12 @@
     "t": " 이하가 되도록 카드가 놓일 확률은?"
    }
   ],
+  "figure": "images/kice-2024-11-stat-q25-fig.png",
+  "figureSize": [
+   838,
+   268
+  ],
+  "figureWidthMm": 49,
   "choiceRuns": [
    [
     {

@@ -6740,7 +6740,9 @@
    "배수 조건"
   ],
   "stem": "$1$부터 $8$까지의 자연수가 하나씩 적혀 있는 $8$장의 카드가 있다. 이 $8$장의 카드 중에서 $6$장의 카드를 택하여 왼쪽부터 모두 일렬로 나열한다. 이 $6$장의 카드에 적힌 수를 왼쪽부터 순서대로 $a_1$, $a_2$, $a_3$, $a_4$, $a_5$, $a_6$이라 할 때, 세 자연수 $A$, $B$, $C$를\n$A=a_1\\times 100+a_2\\times 10+a_3$,\n$B=a_4\\times 10+a_5$,\n$C=a_6$\n이라 하자. 두 수 $A+B+C$, $A-B-C$가 모두 $5$의 배수가 되도록 하는 $a_1$, $a_2$, $a_3$, $a_4$, $a_5$, $a_6$의 모든 순서쌍 $(a_1,\\,a_2,\\,a_3,\\,a_4,\\,a_5,\\,a_6)$의 개수를 구하시오.",
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/edu-2025-09-g1-q29-fig.png",
+  "figureWidthMm": 64
  },
  {
   "id": "edu-2025-09-g1-q30",
@@ -10266,7 +10268,9 @@
    "1008",
    "1020"
   ],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/edu-2026-09-g1-q17-fig.png",
+  "figureWidthMm": 64
  },
  {
   "id": "edu-2026-09-g1-q18",
@@ -11368,7 +11372,9 @@
    "$360$",
    "$372$"
   ],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/edu-2026-10-g1-q21-fig.png",
+  "figureWidthMm": 35
  },
  {
   "id": "edu-2026-10-g1-q22",
@@ -24389,7 +24395,9 @@
    "쌍곡선의 점근선"
   ],
   "stem": "초점이 F인 포물선 $y^2=4px$ $(p>0)$ 위에 있는 제1사분면 위의 한 점 A에서 이 포물선의 준선에 내린 수선의 발을 B라 하자. 두 초점이 A, B이고 점 F를 지나는 쌍곡선의 두 꼭짓점 중 점 B에 가까운 점을 C라 하고, 이 쌍곡선의 점근선 중 기울기가 양수인 직선을 $l$이라 하자. $8\\overline{BC}=\\overline{BF}$이고 점 F와 직선 $l$ 사이의 거리가 $15$일 때, 삼각형 ABF의 둘레의 길이를 구하시오. (단, $\\overline{AF}<2p$)",
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/kice-2027-11-geom-q29-fig.png",
+  "figureWidthMm": 73
  },
  {
   "id": "kice-2027-11-geom-q30",
@@ -24927,7 +24935,9 @@
    "$8$",
    "$\\frac{17}{2}$",
    "$9$"
-  ]
+  ],
+  "figure": "images/edu-2026-10-g3-common-q7-fig.png",
+  "figureWidthMm": 66
  },
  {
   "id": "edu-2026-10-g3-common-q8",
@@ -25875,7 +25885,9 @@
    "$24\\sqrt{2}$",
    "$26\\sqrt{2}$",
    "$28\\sqrt{2}$"
-  ]
+  ],
+  "figure": "images/edu-2026-10-g3-geom-q28-fig.png",
+  "figureWidthMm": 63
  },
  {
   "id": "edu-2026-10-g3-geom-q29",
@@ -27441,7 +27453,9 @@
    "각의 이등분선"
   ],
   "stem": "두 초점이 F$(c, 0)$, F$'(-c, 0)$ $(c>0)$인 쌍곡선 $\\frac{x^2}{16}-\\frac{y^2}{b^2}=1$ $(b>0)$이 있다. 점 P$(0, p)$ $(p>0)$에 대하여 이 쌍곡선과 두 선분 PF, PF$'$이 만나는 점을 각각 A, B라 할 때, 두 초점이 A, B인 타원이 두 점 F, P를 지난다. 점 P를 지나고 $x$축에 평행한 직선이 직선 AF$'$과 만나는 점을 C라 하자. $\\angle \\text{APF}'=\\angle \\text{APC}$일 때, 삼각형 ACP의 둘레의 길이를 구하시오.",
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/kice-2027-09-geom-q29-fig.png",
+  "figureWidthMm": 72
  },
  {
   "id": "kice-2027-09-geom-q30",
@@ -29105,7 +29119,9 @@
    "$\\frac{11}{21}$",
    "$\\frac{4}{7}$",
    "$\\frac{13}{21}$"
-  ]
+  ],
+  "figure": "images/edu-2026-07-g3-stat-q25-fig.png",
+  "figureWidthMm": 36
  },
  {
   "id": "edu-2026-07-g3-stat-q26",
@@ -29174,7 +29190,9 @@
    "468",
    "504",
    "540"
-  ]
+  ],
+  "figure": "images/edu-2026-07-g3-stat-q27-fig.png",
+  "figureWidthMm": 36
  },
  {
   "id": "edu-2026-07-g3-stat-q28",
@@ -41935,7 +41953,9 @@
    "$\\frac{51}{4}$",
    "$\\frac{53}{4}$"
   ],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/edu-2025-03-g3-common-q12-fig.png",
+  "figureWidthMm": 39
  },
  {
   "id": "edu-2025-03-g3-common-q13",
@@ -42749,7 +42769,9 @@
   ],
   "stem": "두 초점이 F$(c, 0)$, F$'(-c, 0)$ $(c>0)$ 인 쌍곡선 $\\dfrac{x^2}{4}-\\dfrac{y^2}{5}=1$ 이 있다. 직선 $x=c$ 가 이 쌍곡선과 만나는 점 중 제1사분면 위의 점을 P, 제4사분면 위의 점을 P$'$ 이라 하자. 선분 F$'$P 위에 $\\overline{\\mathrm{PP'}}=\\overline{\\mathrm{QP'}}$ 인 점 Q 를 잡자. 두 점 P, P$'$ 을 초점으로 하고 점 Q 를 지나는 타원의 장축의 길이는 $\\dfrac{q}{p}$ 이다. $p+q$ 의 값을 구하시오. (단, $p$ 와 $q$ 는 서로소인 자연수이다.)",
   "choices": [],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/edu-2025-03-g3-geom-q29-fig.png",
+  "figureWidthMm": 52
  },
  {
   "id": "edu-2025-03-g3-geom-q30",
@@ -44537,7 +44559,9 @@
   ],
   "stem": "학생 A를 포함한 4명의 2학년 학생과 학생 B를 포함한 4명의 3학년 학생이 있다. 이 8명의 학생이 일정한 간격을 두고 원 모양의 탁자에 다음 조건을 만족시키도록 모두 둘러앉는 경우의 수를 구하시오. (단, 회전하여 일치하는 것은 같은 것으로 본다.)\n(가) 각 학생은 자신과 이웃한 두 학생 중 적어도 한 명과 같은 학년이다.\n(나) A와 B는 이웃하지 않는다.",
   "choices": [],
-  "outOfCurriculum": true
+  "outOfCurriculum": true,
+  "figure": "images/edu-2025-05-g3-stat-q29-fig.png",
+  "figureWidthMm": 48
  },
  {
   "id": "edu-2025-05-g3-stat-q30",
@@ -46005,7 +46029,9 @@
    "$456$",
    "$480$"
   ],
-  "outOfCurriculum": true
+  "outOfCurriculum": true,
+  "figure": "images/kice-2026-06-stat-q27-fig.png",
+  "figureWidthMm": 30
  },
  {
   "id": "kice-2026-06-stat-q28",
@@ -49034,7 +49060,9 @@
    "$\\dfrac{16}{3}$",
    "$\\dfrac{65}{12}$"
   ],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/edu-2025-10-g3-common-q13-fig.png",
+  "figureWidthMm": 44
  },
  {
   "id": "edu-2025-10-g3-common-q14",
@@ -49542,7 +49570,9 @@
   ],
   "stem": "두 점 $\\mathrm{F}(0, 6)$, $\\mathrm{F'}(0, -6)$을 초점으로 하는 타원 $C_1$에 대하여 점 $\\mathrm{F}$를 지나고 $x$축과 평행한 직선이 타원 $C_1$과 만나는 점 중 제1사분면 위에 있는 점을 $\\mathrm{P}$, 선분 $\\mathrm{PF'}$과 $x$축이 만나는 점을 $\\mathrm{Q}$라 하자. 두 점 $\\mathrm{P}$, $\\mathrm{F}$를 초점으로 하고 점 $\\mathrm{Q}$가 꼭짓점인 타원 $C_2$에 대하여 두 타원 $C_1$, $C_2$가 만나는 점 중 $x$축에 가까운 점을 $\\mathrm{R}$이라 하자.\n$\\overline{\\mathrm{F'R}}-\\overline{\\mathrm{PR}}=7\\sqrt{2}$일 때, 두 타원 $C_1$, $C_2$의 장축의 길이의 곱을 구하시오.",
   "choices": [],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/kice-2026-09-geom-q29-fig.png",
+  "figureWidthMm": 64
  },
  {
   "id": "kice-2026-09-stat-q23",
@@ -50578,7 +50608,9 @@
    "$\\frac{7\\sqrt{17}}{34}$",
    "$\\frac{4\\sqrt{17}}{17}$"
   ],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/edu-2025-10-g3-geom-q28-fig.png",
+  "figureWidthMm": 65
  },
  {
   "id": "edu-2025-10-g3-geom-q29",
@@ -52015,7 +52047,9 @@
    "$\\frac{2}{3}$",
    "$\\frac{11}{15}$"
   ],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/kice-2026-11-stat-q25-fig.png",
+  "figureWidthMm": 25
  },
  {
   "id": "kice-2026-11-stat-q26",
@@ -52421,7 +52455,9 @@
    "$\\frac{14}{3}$",
    "5"
   ],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/edu-2026-03-g3-common-q7-fig.png",
+  "figureWidthMm": 55
  },
  {
   "id": "edu-2026-03-g3-common-q8",
@@ -56446,7 +56482,9 @@
    "60",
    "72"
   ],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/edu-2022-03-g2-q7-fig.png",
+  "figureWidthMm": 69
  },
  {
   "id": "edu-2022-03-g2-q8",
@@ -57042,7 +57080,9 @@
   ],
   "stem": "곡선 $y=x^2-x-1$ 위의 점 중 제$2$사분면에 있는 점을 중심으로 하고, $x$축과 $y$축에 동시에 접하는 원의 방정식은 $x^2+y^2+ax+by+c=0$이다. $a+b+c$의 값을 구하시오. (단, $a$, $b$, $c$는 상수이다.)",
   "choices": [],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/edu-2022-03-g2-q25-fig.png",
+  "figureWidthMm": 45
  },
  {
   "id": "edu-2022-03-g2-q26",
@@ -58546,7 +58586,9 @@
    "$440$",
    "$480$"
   ],
-  "outOfCurriculum": true
+  "outOfCurriculum": true,
+  "figure": "images/edu-2022-03-g3-stat-q25-fig.png",
+  "figureWidthMm": 31
  },
  {
   "id": "edu-2022-03-g3-stat-q26",
@@ -60116,7 +60158,9 @@
    "$66$",
    "$72$"
   ],
-  "outOfCurriculum": true
+  "outOfCurriculum": true,
+  "figure": "images/edu-2022-04-g3-stat-q26-fig.png",
+  "figureWidthMm": 45
  },
  {
   "id": "edu-2022-04-g3-stat-q27",
@@ -62603,7 +62647,9 @@
    "$57$",
    "$60$"
   ],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/kice-2023-06-common-q13-fig.png",
+  "figureWidthMm": 65
  },
  {
   "id": "kice-2023-06-common-q14",
@@ -63329,7 +63375,9 @@
    "$-\\frac{4}{9}$",
    "$-\\frac{5}{9}$"
   ],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/kice-2023-06-geom-q27-fig.png",
+  "figureWidthMm": 71
  },
  {
   "id": "kice-2023-06-geom-q28",
@@ -63392,7 +63440,9 @@
   ],
   "stem": "초점이 F인 포물선 $y^2=8x$ 위의 점 중 제1사분면에 있는 점 P를 지나고 $x$축과 평행한 직선이 포물선 $y^2=8x$ 의 준선과 만나는 점을 F$'$ 이라 하자. 점 F$'$ 을 초점, 점 P를 꼭짓점으로 하는 포물선이 포물선 $y^2=8x$ 와 만나는 점 중 P가 아닌 점을 Q라 하자. 사각형 PF$'$QF의 둘레의 길이가 12일 때, 삼각형 PF$'$Q의 넓이는 $\\frac{q}{p}\\sqrt{2}$ 이다. $p+q$ 의 값을 구하시오. (단, 점 P의 $x$좌표는 $2$보다 작고, $p$와 $q$는 서로소인 자연수이다.)",
   "choices": [],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/kice-2023-06-geom-q29-fig.png",
+  "figureWidthMm": 52
  },
  {
   "id": "kice-2023-06-geom-q30",
@@ -65027,7 +65077,9 @@
    "$\\frac{11}{14}$",
    "$\\frac{57}{70}$"
   ],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/edu-2022-07-g3-stat-q25-fig.png",
+  "figureWidthMm": 34
  },
  {
   "id": "edu-2022-07-g3-stat-q26",
@@ -68072,7 +68124,9 @@
   ],
   "stem": "함수 $f(x)=e^x+x$ 가 있다. 양수 $t$ 에 대하여 점 $(t,0)$ 과 점 $(x,f(x))$ 사이의 거리가 $x=s$ 에서 최소일 때, 실수 $f(s)$ 의 값을 $g(t)$ 라 하자. 함수 $g(t)$ 의 역함수를 $h(t)$ 라 할 때, $h'(1)$ 의 값을 구하시오.",
   "choices": [],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/kice-2023-09-calc-q29-fig.png",
+  "figureWidthMm": 43
  },
  {
   "id": "kice-2023-09-calc-q30",
@@ -68205,7 +68259,9 @@
    "$\\frac{19}{2}$",
    "10"
   ],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/kice-2023-09-geom-q25-fig.png",
+  "figureWidthMm": 58
  },
  {
   "id": "kice-2023-09-geom-q26",
@@ -68347,7 +68403,9 @@
   ],
   "stem": "좌표공간에 두 개의 구\n$S_1: x^2+y^2+(z-2)^2=4$, $S_2: x^2+y^2+(z+7)^2=49$\n가 있다. 점 $\\mathrm{A}(\\sqrt{5}, 0, 0)$을 지나고 $zx$평면에 수직이며, 구 $S_1$과 $z$좌표가 양수인 한 점에서 접하는 평면을 $\\alpha$라 하자. 구 $S_2$가 평면 $\\alpha$와 만나서 생기는 원을 $C$라 할 때, 원 $C$ 위의 점 중 $z$좌표가 최소인 점을 $\\mathrm{B}$라 하고 구 $S_2$와 점 $\\mathrm{B}$에서 접하는 평면을 $\\beta$라 하자.\n원 $C$의 평면 $\\beta$ 위로의 정사영의 넓이가 $\\frac{q}{p}\\pi$일 때, $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
   "choices": [],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/kice-2023-09-geom-q29-fig.png",
+  "figureWidthMm": 52
  },
  {
   "id": "kice-2023-09-geom-q30",
@@ -68623,7 +68681,9 @@
   ],
   "stem": "1부터 6까지의 자연수가 하나씩 적힌 6장의 카드가 들어 있는 주머니가 있다. 이 주머니에서 임의로 한 장의 카드를 꺼내어 카드에 적힌 수를 확인한 후 다시 넣는 시행을 한다. 이 시행을 4번 반복하여 확인한 네 개의 수의 평균을 $\\overline{X}$라 할 때, $\\mathrm{P}\\left(\\overline{X}=\\frac{11}{4}\\right)=\\frac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
   "choices": [],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/kice-2023-09-stat-q29-fig.png",
+  "figureWidthMm": 28
  },
  {
   "id": "kice-2023-09-stat-q30",
@@ -68885,7 +68945,9 @@
    "$\\frac{46}{3}$",
    "$16$"
   ],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/edu-2022-10-g3-common-q7-fig.png",
+  "figureWidthMm": 43
  },
  {
   "id": "edu-2022-10-g3-common-q8",
@@ -73262,7 +73324,9 @@
    "$\\frac{\\sqrt{7}}{7}$",
    "$\\frac{\\sqrt{7}}{8}$"
   ],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/kice-2023-11-geom-q27-fig.png",
+  "figureWidthMm": 64
  },
  {
   "id": "kice-2023-11-geom-q28",
@@ -73328,7 +73392,9 @@
   ],
   "stem": "평면 $\\alpha$ 위에 $\\overline{\\mathrm{AB}}=\\overline{\\mathrm{CD}}=\\overline{\\mathrm{AD}}=2$, $\\angle \\mathrm{ABC}=\\angle \\mathrm{BCD}=\\frac{\\pi}{3}$인 사다리꼴 $\\mathrm{ABCD}$가 있다. 다음 조건을 만족시키는 평면 $\\alpha$ 위의 두 점 $\\mathrm{P}$, $\\mathrm{Q}$에 대하여 $\\overrightarrow{\\mathrm{CP}}\\cdot\\overrightarrow{\\mathrm{DQ}}$의 값을 구하시오.\n(가) $\\overrightarrow{\\mathrm{AC}}=2\\left(\\overrightarrow{\\mathrm{AD}}+\\overrightarrow{\\mathrm{BP}}\\right)$\n(나) $\\overrightarrow{\\mathrm{AC}}\\cdot\\overrightarrow{\\mathrm{PQ}}=6$\n(다) $2\\times\\angle \\mathrm{BQA}=\\angle \\mathrm{PBQ}<\\frac{\\pi}{2}$",
   "choices": [],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/kice-2023-11-geom-q29-fig.png",
+  "figureWidthMm": 46
  },
  {
   "id": "kice-2023-11-geom-q30",
@@ -73869,7 +73935,9 @@
    "$30$",
    "$32$"
   ],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/edu-2023-03-g1-q7-fig.png",
+  "figureWidthMm": 24
  },
  {
   "id": "edu-2023-03-g1-q8",
@@ -74206,7 +74274,9 @@
    "$\\frac{7}{10}$",
    "$\\frac{4}{5}$"
   ],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/edu-2023-03-g1-q17-fig.png",
+  "figureWidthMm": 39
  },
  {
   "id": "edu-2023-03-g1-q19",
@@ -81765,7 +81835,9 @@
   ],
   "stem": "두 점 $\\mathrm{F}(c, 0)$, $\\mathrm{F'}(-c, 0)$ $(c>0)$을 초점으로 하는 두 쌍곡선\n$C_1: x^2-\\frac{y^2}{24}=1$, $C_2: \\frac{x^2}{4}-\\frac{y^2}{21}=1$\n이 있다. 쌍곡선 $C_1$ 위에 있는 제$2$사분면 위의 점 $\\mathrm{P}$에 대하여 선분 $\\mathrm{PF'}$이 쌍곡선 $C_2$와 만나는 점을 $\\mathrm{Q}$라 하자. $\\overline{\\mathrm{PQ}}+\\overline{\\mathrm{QF}}$, $2\\overline{\\mathrm{PF'}}$, $\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}$이 이 순서대로 등차수열을 이룰 때, 직선 $\\mathrm{PQ}$의 기울기는 $m$이다. $60m$의 값을 구하시오.",
   "choices": [],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/kice-2024-06-geom-q29-fig.png",
+  "figureWidthMm": 56
  },
  {
   "id": "kice-2024-06-geom-q30",
@@ -87340,7 +87412,9 @@
    "$8$",
    "$\\frac{26}{3}$"
   ],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/edu-2023-10-g3-common-q6-fig.png",
+  "figureWidthMm": 44
  },
  {
   "id": "edu-2023-10-g3-common-q7",
@@ -87480,7 +87554,9 @@
    "$2$",
    "$2\\sqrt{2}$"
   ],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/edu-2023-10-g3-common-q10-fig.png",
+  "figureWidthMm": 54
  },
  {
   "id": "edu-2023-10-g3-common-q11",
@@ -90079,7 +90155,9 @@
    "$\\frac{5}{6}$",
    "$\\frac{14}{15}$"
   ],
-  "outOfCurriculum": false
+  "outOfCurriculum": false,
+  "figure": "images/kice-2024-11-stat-q25-fig.png",
+  "figureWidthMm": 49
  },
  {
   "id": "kice-2024-11-stat-q26",
