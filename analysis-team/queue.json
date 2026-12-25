@@ -3842,8 +3842,8 @@
     30
    ],
    "count": 8,
-   "status": "todo",
-   "next_no": 23
+   "status": "done",
+   "finished_at": "2026-12-25T20:05+09:00"
   },
   {
    "id": "edu-2021-03-g3-geom",
@@ -3861,8 +3861,8 @@
     30
    ],
    "count": 8,
-   "status": "todo",
-   "next_no": 23
+   "status": "done",
+   "finished_at": "2026-12-25T20:05+09:00"
   },
   {
    "id": "edu-2021-03-g3-stat",
@@ -3880,8 +3880,8 @@
     30
    ],
    "count": 8,
-   "status": "todo",
-   "next_no": 23
+   "status": "done",
+   "finished_at": "2026-12-25T20:05+09:00"
   },
   {
    "id": "edu-2021-04-g3-common",
@@ -3899,8 +3899,8 @@
     22
    ],
    "count": 22,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "finished_at": "2026-12-25T20:05+09:00"
   },
   {
    "id": "edu-2021-04-g3-calc",
@@ -3918,8 +3918,8 @@
     30
    ],
    "count": 8,
-   "status": "todo",
-   "next_no": 23
+   "status": "done",
+   "finished_at": "2026-12-25T20:05+09:00"
   },
   {
    "id": "edu-2021-04-g3-geom",
@@ -3937,8 +3937,8 @@
     30
    ],
    "count": 8,
-   "status": "todo",
-   "next_no": 23
+   "status": "done",
+   "finished_at": "2026-12-25T20:05+09:00"
   },
   {
    "id": "edu-2021-04-g3-stat",
