@@ -4583,8 +4583,8 @@
     30
    ],
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "finished_at": "2026-12-26T00:17+09:00"
   },
   {
    "id": "kice-2020-09-na",
@@ -4602,8 +4602,8 @@
     30
    ],
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "finished_at": "2026-12-26T00:17+09:00"
   },
   {
    "id": "kice-2020-09-ga",
@@ -4621,8 +4621,8 @@
     30
    ],
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "finished_at": "2026-12-26T00:17+09:00"
   },
   {
    "id": "edu-2019-09-g2-na",
@@ -4640,8 +4640,8 @@
     30
    ],
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "finished_at": "2026-12-26T00:17+09:00"
   },
   {
    "id": "edu-2019-09-g2-ga",
@@ -4659,8 +4659,8 @@
     30
    ],
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "finished_at": "2026-12-26T00:17+09:00"
   },
   {
    "id": "edu-2019-09-g1",
@@ -4678,8 +4678,8 @@
     30
    ],
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "finished_at": "2026-12-26T00:17+09:00"
   },
   {
    "id": "edu-2019-07-g3-na",
