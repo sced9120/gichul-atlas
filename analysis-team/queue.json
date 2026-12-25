@@ -4184,8 +4184,8 @@
     30
    ],
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "finished_at": "2026-12-25T20:25+09:00"
   },
   {
    "id": "kice-2022-09-common",
@@ -4203,8 +4203,8 @@
     22
    ],
    "count": 22,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "finished_at": "2026-12-25T20:25+09:00"
   },
   {
    "id": "kice-2022-09-calc",
@@ -4222,8 +4222,8 @@
     30
    ],
    "count": 8,
-   "status": "todo",
-   "next_no": 23
+   "status": "done",
+   "finished_at": "2026-12-25T20:25+09:00"
   },
   {
    "id": "kice-2022-09-geom",
@@ -4241,8 +4241,8 @@
     30
    ],
    "count": 8,
-   "status": "todo",
-   "next_no": 23
+   "status": "done",
+   "finished_at": "2026-12-25T20:25+09:00"
   },
   {
    "id": "kice-2022-09-stat",
@@ -4260,8 +4260,8 @@
     30
    ],
    "count": 8,
-   "status": "todo",
-   "next_no": 23
+   "status": "done",
+   "finished_at": "2026-12-25T20:25+09:00"
   },
   {
    "id": "edu-2021-10-g3-common",
@@ -4279,8 +4279,8 @@
     22
    ],
    "count": 22,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "finished_at": "2026-12-25T20:25+09:00"
   },
   {
    "id": "edu-2021-10-g3-calc",
