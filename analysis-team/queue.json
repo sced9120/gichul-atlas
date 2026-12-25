@@ -4317,8 +4317,8 @@
     30
    ],
    "count": 8,
-   "status": "todo",
-   "next_no": 23
+   "status": "done",
+   "finished_at": "2026-12-25T22:53+09:00"
   },
   {
    "id": "edu-2021-10-g3-stat",
@@ -4336,8 +4336,8 @@
     30
    ],
    "count": 8,
-   "status": "todo",
-   "next_no": 23
+   "status": "done",
+   "finished_at": "2026-12-25T22:53+09:00"
   },
   {
    "id": "edu-2021-11-g1",
@@ -4355,8 +4355,8 @@
     30
    ],
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "finished_at": "2026-12-25T22:53+09:00"
   },
   {
    "id": "edu-2021-11-g2",
@@ -4374,8 +4374,8 @@
     30
    ],
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "finished_at": "2026-12-25T22:53+09:00"
   },
   {
    "id": "kice-2022-11-common",
@@ -4393,8 +4393,8 @@
     22
    ],
    "count": 22,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "finished_at": "2026-12-25T22:53+09:00"
   },
   {
    "id": "kice-2022-11-calc",
