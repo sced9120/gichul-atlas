@@ -286,3 +286,10 @@
 - 2026-12-25T22:57+09:00 · kice-2022-11-geom · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus, 오르빗 opus-medium · cloud
 - 2026-12-25T22:57+09:00 · kice-2022-11-stat · 추가 8 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus, 오르빗 opus-medium · cloud
 - 2026-12-25T22:57+09:00 · 실행 요약(10회) · 시험지 4개 · 추가 32 · 확인 필요 0
+- 2026-12-25T23:22+09:00 · kice-2020-11-na · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus, 오르빗 opus-medium · cloud
+- 2026-12-25T23:22+09:00 · kice-2020-11-ga · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus, 오르빗 opus-medium · cloud
+- 2026-12-25T23:22+09:00 · edu-2019-11-g2-na · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus, 오르빗 opus-medium · cloud
+- 2026-12-25T23:22+09:00 · edu-2019-11-g2-ga · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus, 오르빗 opus-medium · cloud
+- 2026-12-25T23:22+09:00 · edu-2019-11-g1 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus, 오르빗 opus-medium · cloud
+- 2026-12-25T23:22+09:00 · edu-2019-10-g3-na · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus, 오르빗 opus-medium · cloud
+- 2026-12-25T23:22+09:00 · 실행 요약(11회) · 시험지 6개 · 추가 180 · 확인 필요 0

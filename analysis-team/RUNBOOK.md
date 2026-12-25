@@ -12,7 +12,7 @@
 2. `pip install --break-system-packages -r requirements.txt pymupdf` (이미 있으면 넘어감), `npm ci`.
 3. **시작 시각 기록**: `date` 로 지금 시각(서울)을 적어 두고, **마감 = 시작 + 1시간 50분** 으로 정한다(커밋·push 까지 2시간 안에 끝냄).
    04시 실행은 06:10 아침 브리핑 전에 끝나야 하므로 마감을 넘기지 않는다.
-4. **겹침 방지**: `analysis-team/state.json` 의 `last_run_started_at` 이 3시간 안이면 `log/runs.md` 에 "건너뜀: 직전 실행 진행 중" 한 줄만 남기고 끝낸다. 아니면 지금 시각(+09:00)으로 바꾸고 커밋·푸시한 뒤 시작한다.
+4. **겹침 방지**: `analysis-team/state.json` 의 `last_run_started_at` 이 3시간 안이고 그 뒤에 적힌 `last_run_finished_at` 이 없으면 `log/runs.md` 에 "건너뜀: 직전 실행 진행 중" 한 줄만 남기고 끝낸다. 아니면 지금 시각(+09:00)으로 바꾸고 커밋·푸시한 뒤 시작한다. 실행을 마치면 `last_run_finished_at` 을 적어 함께 푸시한다.
 5. 팀원: 사용 가능한 에이전트에 `gichul-haiku` … `gichul-opus-max` 가 있으면 그 이름으로 부른다.
    없으면 `general-purpose` 에이전트에 `model` 을 지정하고, 지시 첫머리에 `.claude/agents/gichul-<모델>-<수준>.md` 본문을 붙인다.
    이때 effort 는 지정되지 않으므로 기록에 "(수준 지정 불가 — 모델만 적용)" 이라고 적는다.
@@ -123,3 +123,4 @@
 4. 보고는 `PASS n · FIX 목록(번호와 이유) · 대조 n/n · 직접 풀이 n/n` 만 받는다. PASS 문항을 한 줄씩 적지 않는다.
 5. 오르빗 전에 `tools/check_figs.py` 를 돌려 그림 누락을 먼저 잡는다(재검수 호출을 줄인다). 작은 재검수는 다음 오르빗 묶음에 합친다.
 6. 예약 실행은 새 대화에서 시작한다. 할 일이 없으면 작업자를 부르지 않고 바로 끝낸다.
+7. 분류자는 한 시험지 30문항(묶음 2개)을 한 번에 맡는다. 전사·오르빗의 15문항 한도는 그대로.
