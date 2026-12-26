@@ -5218,10 +5218,8 @@
     30
    ],
    "count": 30,
-   "status": "doing",
-   "next_no": 1,
-   "owner": "session_01TFRRCmeUi8Ux485QkppMiC",
-   "claimed_at": "2026-12-26T19:56+09:00"
+   "status": "done",
+   "finished_at": "2026-12-26T20:00+09:00"
   },
   {
    "id": "kice-2019-06-na",
