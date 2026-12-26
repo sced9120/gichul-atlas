@@ -162259,5 +162259,1018 @@
   "figure": "images/edu-2018-03-g1-q30-fig.png",
   "figureWidthMm": 64,
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q1",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 1,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-03]",
+   "[12대수01-02]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "지수법칙",
+   "유리수 지수"
+  ],
+  "stem": "$3^{\\frac{5}{2}} \\times 3^{-\\frac{1}{2}}$의 값은?",
+  "choices": [
+   "$\\frac{1}{9}$",
+   "$\\frac{1}{3}$",
+   "$1$",
+   "$3$",
+   "$9$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q2",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 2,
+   "subject": "나형"
+  },
+  "subject": "공통수학1",
+  "unit": "다항식",
+  "standards": [
+   "[10공수1-01-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "다항식의 덧셈과 뺄셈",
+   "동류항 정리"
+  ],
+  "stem": "두 다항식\n$A=2x^2-y$, $B=-x^2+y$\n에 대하여 $A-B$를 간단히 나타낸 것은?",
+  "choices": [
+   "$x^2-2y$",
+   "$x^2+y$",
+   "$3x^2-y$",
+   "$3x^2+y$",
+   "$3x^2-2y$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q3",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 3,
+   "subject": "나형"
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "복소수의 곱셈",
+   "허수단위"
+  ],
+  "stem": "$(2+i)^2$의 값은? (단, $i=\\sqrt{-1}$)",
+  "choices": [
+   "$2+2i$",
+   "$2+3i$",
+   "$3+3i$",
+   "$3+4i$",
+   "$3+5i$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q4",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 4,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "선분의 내분점",
+   "내분점의 좌표"
+  ],
+  "stem": "좌표평면 위의 두 점 $\\mathrm{O}(0, 0)$, $\\mathrm{A}(6, 6)$에 대하여 선분 $\\mathrm{OA}$를 $2:1$로 내분하는 점의 $x$좌표는?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q5",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 5,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "함수와 그래프",
+  "standards": [
+   "[10공수2-03-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "합성함수",
+   "함숫값"
+  ],
+  "stem": "두 함수 $f(x)=2x+3$과 $g(x)=x-2$에 대하여 $(g \\circ f)(3)$의 값은?",
+  "choices": [
+   "$5$",
+   "$7$",
+   "$9$",
+   "$11$",
+   "$13$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q6",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 6,
+   "subject": "나형"
+  },
+  "subject": "공통수학1",
+  "unit": "다항식",
+  "standards": [
+   "[10공수1-01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "항등식",
+   "계수비교법"
+  ],
+  "stem": "모든 실수 $x$에 대하여 등식\n$x^3-2x^2-x+14=(x+a)(x^2+bx+7)$\n이 성립할 때, $a+b$의 값은? (단, $a$, $b$는 상수이다.)",
+  "choices": [
+   "$-2$",
+   "$-1$",
+   "$0$",
+   "$1$",
+   "$2$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q7",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 7,
+   "subject": "나형"
+  },
+  "subject": "공통수학1",
+  "unit": "다항식",
+  "standards": [
+   "[10공수1-01-02]",
+   "[10공수1-01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "나머지정리",
+   "다항식의 나눗셈"
+  ],
+  "stem": "다항식 $P(x)$를 $x^2-1$로 나눈 몫은 $2x+1$이고 나머지가 $5$일 때, 다항식 $P(x)$를 $x-2$로 나눈 나머지는?",
+  "choices": [
+   "$15$",
+   "$20$",
+   "$25$",
+   "$30$",
+   "$35$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q8",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 8,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "함수와 그래프",
+  "standards": [
+   "[10공수2-03-05]",
+   "[10공수2-01-06]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "무리함수의 그래프",
+   "평행이동"
+  ],
+  "stem": "함수 $y=\\sqrt{2x}$의 그래프를 $x$축의 방향으로 $1$만큼, $y$축의 방향으로 $3$만큼 평행이동한 그래프가 점 $(9, a)$를 지날 때, $a$의 값은?",
+  "choices": [
+   "$5$",
+   "$6$",
+   "$7$",
+   "$8$",
+   "$9$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q9",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 9,
+   "subject": "나형"
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-06]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "이차함수의 최대·최소",
+   "제한된 범위"
+  ],
+  "stem": "$0 \\leq x \\leq 4$에서 정의된 이차함수 $f(x)=x^2-6x+k$의 최댓값이 $17$일 때, 이차함수 $f(x)$의 최솟값은? (단, $k$는 상수이다.)",
+  "choices": [
+   "$4$",
+   "$5$",
+   "$6$",
+   "$7$",
+   "$8$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q10",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 10,
+   "subject": "나형"
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-08]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "연립이차방정식",
+   "일차식의 대입"
+  ],
+  "stem": "연립방정식\n$\\begin{cases} 3x-y=0 \\\\ x^2+y^2=90 \\end{cases}$\n의 해를 $x=a$, $y=b$라 할 때, 두 수 $a$, $b$의 곱 $ab$의 값은?",
+  "choices": [
+   "$24$",
+   "$27$",
+   "$30$",
+   "$33$",
+   "$36$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q11",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 11,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "집합과 명제",
+  "standards": [
+   "[10공수2-02-04]",
+   "[10공수2-02-02]",
+   "[10공수1-02-10]",
+   "[10공수1-02-11]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "조건의 진리집합",
+   "명제의 참과 거짓",
+   "이차부등식",
+   "절댓값을 포함한 부등식"
+  ],
+  "stem": "실수 $x$에 대한 두 조건\n$p$: $|x-a| \\leq 1$,\n$q$: $x^2-2x-8>0$\n에 대하여 $p \\rightarrow \\sim q$가 참이 되도록 하는 실수 $a$의 최댓값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q12",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 12,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-05]",
+   "[10공수2-01-03]",
+   "[10공수2-01-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "원과 직선의 위치 관계",
+   "점과 직선 사이의 거리",
+   "현의 길이"
+  ],
+  "stem": "그림과 같이 좌표평면에서 원 $x^2+y^2-2x-4y+k=0$과 직선 $2x-y+5=0$이 두 점 $\\mathrm{A}$, $\\mathrm{B}$에서 만난다. $\\overline{\\mathrm{AB}}=4$일 때, 상수 $k$의 값은?",
+  "choices": [
+   "$-4$",
+   "$-3$",
+   "$-2$",
+   "$-1$",
+   "$0$"
+  ],
+  "figure": "images/edu-2018-03-g2-na-q12-fig.png",
+  "figureWidthMm": 47,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q13",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 13,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "함수와 그래프",
+  "standards": [
+   "[10공수2-03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "함수의 뜻",
+   "함숫값"
+  ],
+  "stem": "집합 $X=\\{1, 2, 3, 4, 5\\}$에서 집합 $Y=\\{0, 2, 4, 6, 8\\}$로의 함수 $f$를\n$f(x)=$($2x^2$의 일의 자리의 숫자)\n로 정의하자. $f(a)=2$, $f(b)=8$을 만족시키는 $X$의 원소 $a$, $b$에 대하여 $a+b$의 최댓값은?",
+  "choices": [
+   "$5$",
+   "$6$",
+   "$7$",
+   "$8$",
+   "$9$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q14",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 14,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "집합과 명제",
+  "standards": [
+   "[10공수2-02-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "집합의 연산",
+   "유한집합의 원소의 개수",
+   "벤 다이어그램"
+  ],
+  "stem": "$2018$ 평창 동계 올림픽 대회 및 동계 패럴림픽 대회 자원봉사 포털 사이트에 접속한 사람 중에서 $100$명을 대상으로 자원봉사 활동 신청 여부를 조사하였다. 그 결과 동계 올림픽 대회의 자원봉사 활동을 신청한 사람이 $51$명, 동계 패럴림픽 대회의 자원봉사 활동을 신청한 사람이 $42$명, 두 대회의 자원봉사 활동 중 어느 것도 신청하지 않은 사람이 $25$명이다. 두 대회의 자원봉사 활동 중에서 하나만 신청한 사람의 수는?",
+  "choices": [
+   "$55$",
+   "$57$",
+   "$59$",
+   "$61$",
+   "$63$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q15",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 15,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-05]",
+   "[12대수03-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "여러 가지 수열의 합",
+   "소거를 이용한 합",
+   "일반항"
+  ],
+  "stem": "수열 $\\{a_n\\}$은 $a_1=1$이고,\n$\\sum_{k=1}^{n} \\left( \\frac{1}{a_k}-\\frac{1}{a_{k+1}} \\right)=\\frac{2n}{2n+1}$ $(n=1, 2, 3, \\cdots)$\n을 만족시킨다. $a_{10}$의 값은?",
+  "choices": [
+   "$10$",
+   "$13$",
+   "$16$",
+   "$19$",
+   "$22$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q16",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 16,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-04]",
+   "[12대수01-03]",
+   "[12대수01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "로그의 성질",
+   "거듭제곱근",
+   "지수법칙"
+  ],
+  "stem": "좌표평면에서 함수 $y=\\frac{1}{x}$의 그래프가 점 $(\\sqrt[3]{a}, \\sqrt{b})$를 지날 때, $\\log_a b+\\log_b a$의 값은? (단, $a$, $b$는 $1$이 아닌 양수이다.)",
+  "choices": [
+   "$-\\frac{17}{6}$",
+   "$-\\frac{8}{3}$",
+   "$-\\frac{5}{2}$",
+   "$-\\frac{7}{3}$",
+   "$-\\frac{13}{6}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q17",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 17,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "함수와 그래프",
+  "standards": [
+   "[10공수2-03-05]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "무리함수의 그래프",
+   "직각이등변삼각형의 넓이"
+  ],
+  "stem": "함수 $y=2\\sqrt{x}$의 그래프 위의 점 $\\mathrm{A}$를 지나고 $x$축, $y$축에 각각 평행한 직선이 함수 $y=\\sqrt{x}$의 그래프와 만나는 점을 각각 $\\mathrm{B}$, $\\mathrm{C}$라 하자. 삼각형 $\\mathrm{ACB}$가 직각이등변삼각형일 때, 삼각형 $\\mathrm{ACB}$의 넓이는? (단, 점 $\\mathrm{A}$는 제$1$사분면에 있다.)",
+  "choices": [
+   "$\\frac{1}{18}$",
+   "$\\frac{1}{15}$",
+   "$\\frac{1}{12}$",
+   "$\\frac{1}{9}$",
+   "$\\frac{1}{6}$"
+  ],
+  "figure": "images/edu-2018-03-g2-na-q17-fig.png",
+  "figureWidthMm": 47,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q18",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 18,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-07]",
+   "[12대수03-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "수학적 귀납법",
+   "합의 기호 ∑"
+  ],
+  "stem": "다음은 모든 자연수 $n$에 대하여\n$\\sum_{k=1}^{n} k\\{k+(k+1)+(k+2)+\\cdots+n\\}=\\frac{n(n+1)(n+2)(3n+1)}{24}$ $\\cdots\\cdots$ (*)\n이 성립함을 수학적 귀납법으로 증명하는 과정이다.\n(ⅰ) $n=1$일 때,\n(좌변)$=1$, (우변)$=1$이므로 (*)이 성립한다.\n(ⅱ) $n=m$일 때, (*)이 성립한다고 가정하면\n$\\sum_{k=1}^{m} k\\{k+(k+1)+(k+2)+\\cdots+m\\}=\\frac{m(m+1)(m+2)(3m+1)}{24}$\n이다.\n$n=m+1$일 때, (*)이 성립함을 보이자.\n$\\sum_{k=1}^{m+1} k\\{k+(k+1)+(k+2)+\\cdots+m+(m+1)\\}$\n$=\\sum_{k=1}^{m} k\\{k+(k+1)+(k+2)+\\cdots+m+(m+1)\\}+$ (가)\n$=\\sum_{k=1}^{m} k\\{k+(k+1)+(k+2)+\\cdots+m\\}+$ (나) $+$ (가)\n$=\\frac{(m+1)(m+2)(m+3)(3m+4)}{24}$\n따라서 $n=m+1$일 때도 성립한다.\n(ⅰ), (ⅱ)에 의하여 모든 자연수 $n$에 대하여 (*)이 성립한다.\n위의 (가), (나)에 알맞은 식을 각각 $f(m)$, $g(m)$이라 할 때, $f(4)+g(2)$의 값은?",
+  "choices": [
+   "$34$",
+   "$36$",
+   "$38$",
+   "$40$",
+   "$42$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q19",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 19,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "집합과 명제",
+  "standards": [
+   "[10공수2-02-06]",
+   "[10공수2-02-02]",
+   "[10공수2-01-04]",
+   "[10공수2-01-05]",
+   "[10공수2-01-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "필요조건",
+   "진리집합의 포함 관계",
+   "부등식의 영역",
+   "원과 직선의 위치 관계"
+  ],
+  "stem": "두 조건 $p$, $q$의 진리집합이 각각\n$P=\\{(x, y) \\mid |x|-1\\le y\\le 1\\}$,\n$Q=\\{(x, y) \\mid x^2+(y-a)^2\\le b^2\\}$\n이다. $p$가 $q$이기 위한 필요조건이 되도록 하는 양수 $b$의 최댓값은? (단, $a$는 실수이다.)",
+  "choices": [
+   "$\\sqrt{2}-1$",
+   "$2-\\sqrt{2}$",
+   "$2\\sqrt{2}-2$",
+   "$4-2\\sqrt{2}$",
+   "$2\\sqrt{2}-1$"
+  ],
+  "outOfCurriculum": true
+ },
+ {
+  "id": "edu-2018-03-g2-na-q20",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 20,
+   "subject": "나형"
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-11]",
+   "[10공수1-02-05]",
+   "[10공수1-02-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "이차부등식",
+   "이차함수의 그래프와 직선",
+   "판별식"
+  ],
+  "stem": "실수 $x$에 대한 부등식\n$x^2-9\\le 2k(x-a)$\n에 대하여 <보기>에서 옳은 것만을 있는 대로 고른 것은? (단, $a$, $k$는 상수이다.)\n<보기>\nㄱ. $a=3$일 때, 부등식의 해는 $x\\le 2k-3$이다.\nㄴ. $a=5$일 때, 부등식의 해가 존재하지 않도록 하는 정수 $k$의 개수는 $7$이다.\nㄷ. $-3\\le a\\le 3$일 때, 모든 실수 $k$에 대하여 부등식을 만족시키는 정수 $x$의 값은 항상 존재한다.",
+  "choices": [
+   "ㄱ",
+   "ㄴ",
+   "ㄷ",
+   "ㄴ, ㄷ",
+   "ㄱ, ㄴ, ㄷ"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q21",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 21,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "집합과 명제",
+  "standards": [
+   "[10공수2-02-03]",
+   "[10공수2-02-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "집합의 연산",
+   "유한집합의 원소의 개수",
+   "차집합"
+  ],
+  "stem": "전체집합 $U=\\{1, 2, 3, 4, 5, 6, 7, 8\\}$의 두 부분집합 $A$, $B$가 다음 조건을 만족시킨다.\n(가) $n(A\\cup B)=5$\n(나) $n(A-B)=2$\n(다) $a\\in A$이면 $\\frac{a+1}{2}\\in B$ 또는 $\\frac{a+8}{2}\\in B$이다.\n집합 $B-A$에 속하는 모든 원소의 합의 최댓값을 $M$, 최솟값을 $m$이라 할 때, $M+m$의 값은?",
+  "choices": [
+   "$24$",
+   "$26$",
+   "$28$",
+   "$30$",
+   "$32$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q22",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 22,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 3,
+  "concepts": [
+   "로그의 뜻",
+   "로그의 성질"
+  ],
+  "stem": "$\\log_2 8$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 23,
+   "subject": "나형"
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 7,
+  "concepts": [
+   "이차방정식",
+   "근과 계수의 관계"
+  ],
+  "stem": "이차방정식 $x^2-7x+10=0$의 두 근의 합을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 24,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-07]",
+   "[10공수2-01-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 56,
+  "concepts": [
+   "대칭이동",
+   "원의 방정식"
+  ],
+  "stem": "좌표평면에서 원 $x^2+y^2+10x-12y+45=0$을 원점에 대하여 대칭이동한 원을 $C_1$이라 하고, 원 $C_1$을 $x$축에 대하여 대칭이동한 원을 $C_2$라 하자. 원 $C_2$의 중심의 좌표를 $(a, b)$라 할 때, $10a+b$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 25,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "함수와 그래프",
+  "standards": [
+   "[10공수2-03-04]",
+   "[10공수2-03-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 14,
+  "concepts": [
+   "유리함수의 그래프",
+   "점근선",
+   "역함수"
+  ],
+  "stem": "함수 $f(x)=\\frac{4x+9}{x-1}$의 그래프의 점근선이 두 직선 $x=a$, $y=b$일 때, $f^{-1}(a+b)$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 26,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-06]",
+   "[12대수03-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 27,
+  "concepts": [
+   "수열의 귀납적 정의",
+   "수열의 합"
+  ],
+  "stem": "$a_3=3$인 수열 $\\{a_n\\}$이 모든 자연수 $n$에 대하여\n$a_{n+1}=\\begin{cases} \\frac{a_n+3}{2} & (a_n \\text{이 홀수인 경우}) \\\\ \\frac{a_n}{2} & (a_n \\text{이 짝수인 경우}) \\end{cases}$\n이다. $a_1\\ge 10$일 때, $\\sum_{k=1}^{5} a_k$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 27,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-03]",
+   "[10공수2-01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 640,
+  "concepts": [
+   "점과 직선 사이의 거리",
+   "좌표의 도입",
+   "선분의 내분점"
+  ],
+  "stem": "[그림 1]과 같이 $\\overline{\\mathrm{AD}}=8$, $\\overline{\\mathrm{BC}}=4$이고 높이가 $2$인 등변사다리꼴 모양의 종이를 접어 <icon:images/edu-2018-03-g2-na-q27-icon.png:1.36> 모양을 만들려고 한다. 선분 $\\mathrm{BC}$의 중점을 $\\mathrm{M}$이라 하고, 선분 $\\mathrm{AD}$를 $1:3$으로 내분하는 점을 $\\mathrm{P}$, 선분 $\\mathrm{AD}$를 $3:1$로 내분하는 점을 $\\mathrm{Q}$라 하자. 선분 $\\mathrm{PM}$과 선분 $\\mathrm{QM}$을 접는 선으로 하여 두 점 $\\mathrm{B}$, $\\mathrm{C}$가 선분 $\\mathrm{AD}$의 중점에 오도록 종이를 접으면 [그림 2]와 같이 두 점 $\\mathrm{A}$, $\\mathrm{D}$는 각각 점 $\\mathrm{A}'$, $\\mathrm{D}'$으로 옮겨진다. 점 $\\mathrm{D}'$과 직선 $\\mathrm{A}'\\mathrm{M}$ 사이의 거리를 $d$라 할 때, $50d^2$의 값을 구하시오. (단, 모든 점은 같은 평면 위에 있고, 종이의 두께는 무시한다.)",
+  "choices": [],
+  "figure": "images/edu-2018-03-g2-na-q27-fig.png",
+  "figureWidthMm": 45,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 28,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-03]",
+   "[12대수01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 12,
+  "concepts": [
+   "지수법칙",
+   "유리수 지수",
+   "거듭제곱이 자연수일 조건"
+  ],
+  "stem": "등식\n$64^{\\frac{1}{m}}=k\\times 81^{\\frac{1}{n}}$\n을 만족시키는 자연수 $k$가 존재하도록 하는 두 정수 $m$, $n$의 모든 순서쌍 $(m, n)$의 개수를 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g2-na-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 29,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-02]",
+   "[10공수1-02-09]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 8,
+  "concepts": [
+   "부등식의 영역",
+   "일차식의 최대·최소",
+   "연립부등식"
+  ],
+  "stem": "어느 상점에서 두 원료 $\\mathrm{P}$, $\\mathrm{Q}$를 혼합하여 두 향수 $\\mathrm{A}$, $\\mathrm{B}$를 생산, 판매한다. 두 향수 $\\mathrm{A}$, $\\mathrm{B}$를 각각 $1$병씩 만드는 데 사용되는 두 원료 $\\mathrm{P}$, $\\mathrm{Q}$의 양은 다음 표와 같다.\n향수 | 원료 $\\mathrm{P}$ | 원료 $\\mathrm{Q}$\n$\\mathrm{A}$ | $50$㎖ | $100$㎖\n$\\mathrm{B}$ | $100$㎖ | $50$㎖\n원료 $\\mathrm{P}$의 구입 비용은 $100$㎖당 $1$만 원이고 원료 $\\mathrm{Q}$의 구입 비용은 $100$㎖당 $2$만 원이다. 한 달에 생산할 수 있는 두 향수 $\\mathrm{A}$, $\\mathrm{B}$의 병의 개수의 합이 최대 $50$이고, 한 달에 사용할 수 있는 두 원료 $\\mathrm{P}$, $\\mathrm{Q}$의 총 구입 비용은 최대 $110$만 원이다. 향수 $\\mathrm{A}$의 판매 가격은 $1$병당 $a$만 원이고, 향수 $\\mathrm{B}$의 판매 가격은 $1$병당 $\\frac{9}{10}a$만 원이다. 이 상점에서 두 향수 $\\mathrm{A}$, $\\mathrm{B}$를 한 달 동안 판매한 금액의 합의 최댓값이 $376$만 원이 되기 위한 $a$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": true
+ },
+ {
+  "id": "edu-2018-03-g2-na-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고2",
+   "no": 30,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-02]",
+   "[10공수1-01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 23,
+  "concepts": [
+   "등차수열",
+   "등차수열의 합",
+   "나머지정리"
+  ],
+  "stem": "모든 항이 $0$이 아닌 등차수열 $\\{a_n\\}$과 $1$보다 큰 자연수 $m$에 대하여 다항식\n$P(x)=a_{m+1}x^m+a_m x^{m-1}+a_{m-1}x^{m-2}+\\cdots+a_2 x+a_1$\n이 있다.\n$P(1)=5P(-1)$\n을 만족시키는 다항식 $P(x)$에서 자연수 $m$의 값을 $k$라 하자. 다항식 $a_{k+1}x^k+a_k x^{k-1}+\\cdots+a_2 x+a_1$이 $x+2$로 나누어떨어질 때, $\\frac{a_1}{a_{k+1}}$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
