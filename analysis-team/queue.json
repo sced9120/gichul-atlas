@@ -5229,9 +5229,8 @@
     30
    ],
    "count": 30,
-   "status": "doing",
-   "next_no": 1,
-   "owner": "session_01TFRRCm8wCqxE2KnQUC8Yd6"
+   "status": "done",
+   "finished_at": "2026-12-26"
   },
   {
    "id": "kice-2019-06-ga",
