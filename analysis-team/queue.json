@@ -5039,10 +5039,8 @@
     30
    ],
    "count": 30,
-   "status": "doing",
-   "next_no": 1,
-   "owner": "session_01TFRRCmeUi8Ux485QkppMiC",
-   "claimed_at": "2026-12-26T19:56+09:00"
+   "status": "done",
+   "finished_at": "2026-12-26T20:09+09:00"
   },
   {
    "id": "edu-2018-10-g3-na",

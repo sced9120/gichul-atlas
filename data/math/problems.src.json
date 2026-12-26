@@ -177436,5 +177436,980 @@
   "figure": "images/edu-2018-11-g2-ga-q30-fig.png",
   "figureWidthMm": 54,
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q1",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 1
+  },
+  "subject": "공통수학1",
+  "unit": "다항식",
+  "standards": [
+   "[10공수1-01-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "다항식의 덧셈",
+   "동류항 정리"
+  ],
+  "stem": "두 다항식\n$A = x^2 + xy$, $B = x^2 + 7xy$\n에 대하여 $A + B$는?",
+  "choices": [
+   "$x^2+2xy$",
+   "$x^2+4xy$",
+   "$2x^2+4xy$",
+   "$2x^2+8xy$",
+   "$3x^2+2xy$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q2",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 2
+  },
+  "subject": "공통수학1",
+  "unit": "다항식",
+  "standards": [
+   "[10공수1-01-02]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "항등식의 성질",
+   "계수비교법"
+  ],
+  "stem": "등식\n$x^2 + x + a = x^2 + bx + 6$\n이 $x$에 대한 항등식일 때, 두 상수 $a$, $b$에 대하여 $a+b$의 값은?",
+  "choices": [
+   "$5$",
+   "$6$",
+   "$7$",
+   "$8$",
+   "$9$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q3",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 3
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "켤레복소수",
+   "복소수의 뜻"
+  ],
+  "stem": "복소수 $5-i$의 켤레복소수가 $a+bi$일 때, 두 실수 $a$, $b$의 곱 $a \\times b$의 값은? (단, $i = \\sqrt{-1}$)",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q4",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 4
+  },
+  "subject": "공통수학2",
+  "unit": "함수와 그래프",
+  "standards": [
+   "[10공수2-03-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "합성함수",
+   "함숫값"
+  ],
+  "stem": "두 함수 $f(x)=2x$, $g(x)=x^2+5$에 대하여 $(g \\circ f)(1)$의 값은?",
+  "choices": [
+   "$8$",
+   "$9$",
+   "$10$",
+   "$11$",
+   "$12$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q5",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 5
+  },
+  "subject": "공통수학2",
+  "unit": "집합과 명제",
+  "standards": [
+   "[10공수2-02-05]",
+   "[10공수2-02-06]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "명제의 대우",
+   "삼단논법"
+  ],
+  "stem": "세 조건 $p$, $q$, $r$에 대하여 두 명제 $p \\to \\sim r$와 $q \\to r$가 모두 참일 때, 다음 명제 중에서 항상 참인 것은?",
+  "choices": [
+   "$p \\to \\sim q$",
+   "$q \\to p$",
+   "$\\sim q \\to \\sim r$",
+   "$r \\to p$",
+   "$r \\to q$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q6",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 6
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-06]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "이차함수의 최대·최소",
+   "제한된 범위"
+  ],
+  "stem": "$0 \\le x \\le 3$에서 이차함수 $y=-x^2+2x+5$의 최솟값은?",
+  "choices": [
+   "$2$",
+   "$1$",
+   "$0$",
+   "$-1$",
+   "$-2$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q7",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 7
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-08]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "연립이차방정식",
+   "대입법"
+  ],
+  "stem": "$x$, $y$에 대한 연립방정식\n$\\begin{cases} 2x-y=3 \\\\ x^2-y=2 \\end{cases}$\n의 해가 $x=\\alpha$, $y=\\beta$일 때, $\\alpha+\\beta$의 값은?",
+  "choices": [
+   "$-4$",
+   "$-2$",
+   "$0$",
+   "$2$",
+   "$4$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q8",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 8
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "복소수의 거듭제곱",
+   "복소수의 나눗셈"
+  ],
+  "stem": "복소수 $z=1+i$에 대하여 $\\frac{1}{z^2}$의 값은? (단, $i = \\sqrt{-1}$)",
+  "choices": [
+   "$-\\frac{i}{4}$",
+   "$-\\frac{i}{2}$",
+   "$i$",
+   "$2i$",
+   "$4i$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q9",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 9
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "삼각형의 무게중심",
+   "선분의 내분점"
+  ],
+  "stem": "좌표평면 위의 세 점 A, B, C를 꼭짓점으로 하는 삼각형 ABC에서 점 A의 좌표가 $(1, 1)$, 변 BC의 중점의 좌표가 $(7, 4)$이다. 삼각형 ABC의 무게중심의 좌표가 $(a, b)$일 때, $a+b$의 값은?",
+  "choices": [
+   "$4$",
+   "$5$",
+   "$6$",
+   "$7$",
+   "$8$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q10",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 10
+  },
+  "subject": "공통수학1",
+  "unit": "다항식",
+  "standards": [
+   "[10공수1-01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "곱셈 공식",
+   "치환"
+  ],
+  "stem": "두 실수 $a$, $b$에 대하여 $(a+b-1)\\{(a+b)^2+a+b+1\\}=8$일 때, $(a+b)^3$의 값은?",
+  "choices": [
+   "$5$",
+   "$6$",
+   "$7$",
+   "$8$",
+   "$9$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q11",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 11
+  },
+  "subject": "공통수학1",
+  "unit": "다항식",
+  "standards": [
+   "[10공수1-01-02]",
+   "[10공수1-01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "인수정리",
+   "다항식의 나눗셈",
+   "몫 구하기"
+  ],
+  "stem": "$x$에 대한 다항식 $x^4-4x^2+a$가 $x-1$로 나누어떨어질 때의 몫을 $Q(x)$라 하자. $Q(a)$의 값은? (단, $a$는 상수이다.)",
+  "choices": [
+   "$24$",
+   "$25$",
+   "$26$",
+   "$27$",
+   "$28$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q12",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 12
+  },
+  "subject": "공통수학2",
+  "unit": "집합과 명제",
+  "standards": [
+   "[10공수2-02-06]",
+   "[10공수2-02-02]",
+   "[10공수1-02-11]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "필요조건",
+   "진리집합의 포함관계",
+   "이차부등식"
+  ],
+  "stem": "실수 $x$에 대한 두 조건\n$p : x^2-5x-6 \\le 0$,\n$q : (x-a)(x-a-2) \\le 0$\n에 대하여 $p$가 $q$이기 위한 필요조건이 되도록 하는 모든 정수 $a$의 개수는?",
+  "choices": [
+   "$5$",
+   "$6$",
+   "$7$",
+   "$8$",
+   "$9$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q13",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 13
+  },
+  "subject": "공통수학1",
+  "unit": "다항식",
+  "standards": [
+   "[10공수1-01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "식의 계산",
+   "관계식의 활용"
+  ],
+  "stem": "항공기가 수평면에서 일정한 선회 속도와 선회각을 유지한 채 $360^{\\circ}$ 회전하는 선회 비행을 할 때 생기는 원의 반지름을 선회 반경이라 한다.\n항공기의 선회 속도를 $V$, 선회각을 $\\theta$, 선회 반경을 $R$라 하면 다음과 같은 관계식이 성립한다고 한다.\n$R=\\frac{V^2}{g \\tan \\theta}$\n(단, $0^{\\circ} < \\theta < 90^{\\circ}$이고, $g$는 중력 가속도이다.)\n어떤 항공기가 선회 속도 $V_1$, 선회각 $30^{\\circ}$로 선회 비행할 때의 선회 반경을 $R_1$이라 하고, 선회 속도 $V_2$, 선회각 $30^{\\circ}$로 선회 비행할 때의 선회 반경을 $R_2$라 하자. 선회 속도 $V_1$과 $V_2$의 비가 $2:3$일 때, $\\frac{R_1}{R_2}$의 값은?",
+  "choices": [
+   "$\\frac{1}{9}$",
+   "$\\frac{2}{9}$",
+   "$\\frac{1}{3}$",
+   "$\\frac{4}{9}$",
+   "$\\frac{5}{9}$"
+  ],
+  "figure": "images/edu-2018-11-g1-q13-fig.png",
+  "figureWidthMm": 70,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q14",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 14
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-10]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "절댓값을 포함한 일차부등식",
+   "부등식의 해"
+  ],
+  "stem": "$x$에 대한 부등식 $|3x-1|<x+a$의 해가 $-1<x<3$일 때, 양수 $a$의 값은?",
+  "choices": [
+   "$4$",
+   "$\\frac{17}{4}$",
+   "$\\frac{9}{2}$",
+   "$\\frac{19}{4}$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q15",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 15
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-05]",
+   "[10공수2-01-06]",
+   "[10공수2-01-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "직선의 평행이동",
+   "원과 직선의 접선 조건",
+   "점과 직선 사이의 거리"
+  ],
+  "stem": "좌표평면에서 직선 $3x+4y+17=0$을 $x$축의 방향으로 $n$만큼 평행이동한 직선이 원 $x^2+y^2=1$에 접할 때, 자연수 $n$의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q16",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 16
+  },
+  "subject": "공통수학1",
+  "unit": "다항식",
+  "standards": [
+   "[10공수1-01-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "인수분해",
+   "치환을 이용한 수의 계산"
+  ],
+  "stem": "$2$ 이상의 세 자연수 $p$, $q$, $r$에 대하여 $42 \\times (42-1) \\times (42+6) + 5 \\times 42 - 5 = p \\times q \\times r$일 때, $p+q+r$의 값은?",
+  "choices": [
+   "$131$",
+   "$133$",
+   "$135$",
+   "$137$",
+   "$139$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q17",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 17
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "직선의 방정식",
+   "두 직선의 평행 조건",
+   "삼각형의 넓이"
+  ],
+  "stem": "그림과 같이 좌표평면에서 직선 $y=-x+10$과 $y$축과의 교점을 $\\mathrm{A}$, 직선 $y=3x-6$과 $x$축과의 교점을 $\\mathrm{B}$, 두 직선 $y=-x+10$, $y=3x-6$의 교점을 $\\mathrm{C}$라 하자. $x$축 위의 점 $\\mathrm{D}(a, 0) (a>2)$에 대하여 삼각형 $\\mathrm{ABD}$의 넓이가 삼각형 $\\mathrm{ABC}$의 넓이와 같도록 하는 $a$의 값은?",
+  "choices": [
+   "$5$",
+   "$\\frac{26}{5}$",
+   "$\\frac{27}{5}$",
+   "$\\frac{28}{5}$",
+   "$\\frac{29}{5}$"
+  ],
+  "figure": "images/edu-2018-11-g1-q17-fig.png",
+  "figureWidthMm": 60,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q18",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 18
+  },
+  "subject": "공통수학1",
+  "unit": "다항식",
+  "standards": [
+   "[10공수1-01-02]",
+   "[10공수1-01-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "나머지정리",
+   "인수정리",
+   "다항식의 나눗셈"
+  ],
+  "stem": "최고차항의 계수가 $1$인 두 이차다항식 $f(x)$, $g(x)$가 다음 조건을 만족시킨다.\n(가) $f(x)-g(x)$를 $x-2$로 나눈 몫과 나머지가 서로 같다.\n(나) $f(x)g(x)$는 $x^2-1$로 나누어떨어진다.\n$g(4)=3$일 때, $f(2)+g(2)$의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q19",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 19
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-07]",
+   "[10공수2-01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "대칭이동",
+   "두 점 사이의 거리",
+   "거리의 합의 최솟값"
+  ],
+  "stem": "좌표평면 위에 두 점 $\\mathrm{A}(-4, 4)$, $\\mathrm{B}(5, 3)$이 있다. $x$축 위의 두 점 $\\mathrm{P}$, $\\mathrm{Q}$와 직선 $y=1$ 위의 점 $\\mathrm{R}$에 대하여 $\\overline{\\mathrm{AP}}+\\overline{\\mathrm{PR}}+\\overline{\\mathrm{RQ}}+\\overline{\\mathrm{QB}}$의 최솟값은?",
+  "choices": [
+   "$12$",
+   "$5\\sqrt{6}$",
+   "$2\\sqrt{39}$",
+   "$9\\sqrt{2}$",
+   "$2\\sqrt{42}$"
+  ],
+  "figure": "images/edu-2018-11-g1-q19-fig.png",
+  "figureWidthMm": 62,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q20",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 20
+  },
+  "subject": "공통수학2",
+  "unit": "집합과 명제",
+  "standards": [
+   "[10공수2-02-03]",
+   "[10공수2-02-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "교집합",
+   "차집합",
+   "집합의 원소"
+  ],
+  "stem": "$18$ 이하의 자연수 $k$에 대하여 두 집합\n$A=\\{x | x$는 $k$의 양의 약수$\\}$, $B=\\{2, 5, 6\\}$\n이 있다. $n(A \\cap B)=2$일 때, <보기>에서 옳은 것만을 있는 대로 고른 것은?\nㄱ. $A \\cap B=\\{2, 5\\}$이면 $k=10$이다.\nㄴ. $A \\cap B=\\{5, 6\\}$을 만족하는 $k$가 존재한다.\nㄷ. 집합 $A-B$의 모든 원소의 합이 홀수가 되는 모든 $k$의 값의 합은 $28$이다.",
+  "choices": [
+   "ㄱ",
+   "ㄷ",
+   "ㄱ, ㄷ",
+   "ㄴ, ㄷ",
+   "ㄱ, ㄴ, ㄷ"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q21",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 21
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-05]",
+   "[10공수2-01-03]",
+   "[10공수1-02-05]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "원과 직선의 접선 조건",
+   "점과 직선 사이의 거리",
+   "이차함수의 그래프"
+  ],
+  "stem": "좌표평면에서 반지름의 길이가 $r$이고 중심이 이차함수 $y=\\frac{1}{2}x^2+\\frac{7}{2}$의 그래프 위에 있는 원 중에서, 직선 $y=x+7$에 접하는 원의 개수를 $m$이라 하고 직선 $y=x$에 접하는 원의 개수를 $n$이라 하자. $m$이 홀수일 때, $m+n+r^2$의 값은? (단, $r$는 상수이다.)",
+  "choices": [
+   "$11$",
+   "$12$",
+   "$13$",
+   "$14$",
+   "$15$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q22",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 22
+  },
+  "subject": "공통수학2",
+  "unit": "집합과 명제",
+  "standards": [
+   "[10공수2-02-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 6,
+  "concepts": [
+   "여집합",
+   "집합의 원소"
+  ],
+  "stem": "전체집합 $U=\\{1, 2, 3, 4\\}$의 부분집합 $A=\\{4\\}$에 대하여 집합 $A^{C}$의 모든 원소의 합을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 23
+  },
+  "subject": "공통수학2",
+  "unit": "함수와 그래프",
+  "standards": [
+   "[10공수2-03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 10,
+  "concepts": [
+   "함수의 뜻",
+   "치역"
+  ],
+  "stem": "두 집합 $X=\\{1, 2, 3\\}$, $Y=\\{4, 5, 6\\}$에 대하여 함수 $f : X \\to Y$가 그림과 같을 때, 함수 $f$의 치역의 모든 원소의 합을 구하시오.",
+  "choices": [],
+  "figure": "images/edu-2018-11-g1-q23-fig.png",
+  "figureWidthMm": 51,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 24
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 14,
+  "concepts": [
+   "선분의 외분점"
+  ],
+  "stem": "좌표평면 위의 두 점 $\\mathrm{A}(-2, 0)$, $\\mathrm{B}(0, 7)$에 대하여 선분 $\\mathrm{AB}$를 $2:1$로 외분하는 점의 좌표가 $(2, a)$일 때, $a$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": true
+ },
+ {
+  "id": "edu-2018-11-g1-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 25
+  },
+  "subject": "공통수학2",
+  "unit": "집합과 명제",
+  "standards": [
+   "[10공수2-02-04]",
+   "[10공수1-02-11]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 9,
+  "concepts": [
+   "‘모든’을 포함한 명제",
+   "항상 성립하는 이차부등식"
+  ],
+  "stem": "실수 $k$에 대한 조건\n‘모든 실수 $x$에 대하여 $x^2+6x+k \\ge 0$이다.’\n가 참인 명제가 되도록 하는 $k$의 최솟값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 26
+  },
+  "subject": "공통수학2",
+  "unit": "도형의 방정식",
+  "standards": [
+   "[10공수2-01-04]",
+   "[10공수2-01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 256,
+  "concepts": [
+   "원의 방정식",
+   "두 점 사이의 거리",
+   "거리의 최댓값"
+  ],
+  "stem": "좌표평면 위의 두 점 $\\mathrm{A}(5, 12)$, $\\mathrm{B}(a, b)$에 대하여 선분 $\\mathrm{AB}$의 길이가 $3$일 때, $a^2+b^2$의 최댓값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 27
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-05]",
+   "[10공수1-02-04]",
+   "[10공수1-02-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 5,
+  "concepts": [
+   "이차함수의 그래프와 직선의 교점",
+   "이차방정식의 근과 계수의 관계",
+   "삼각형의 넓이"
+  ],
+  "stem": "그림과 같이 이차함수 $y=x^2-8x+12$의 그래프와 직선 $y=k$가 만나는 두 점을 각각 $\\mathrm{A}$, $\\mathrm{B}$라 하자. 삼각형 $\\mathrm{AOB}$의 넓이가 $15$일 때, 양수 $k$의 값을 구하시오. (단, $\\mathrm{O}$는 원점이다.)",
+  "choices": [],
+  "figure": "images/edu-2018-11-g1-q27-fig.png",
+  "figureWidthMm": 62,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 28
+  },
+  "subject": "공통수학2",
+  "unit": "함수와 그래프",
+  "standards": [
+   "[10공수2-03-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 7,
+  "concepts": [
+   "함수의 뜻",
+   "치역"
+  ],
+  "stem": "집합 $X=\\{1, 2, 3, 4, 5, 6, 7, 8\\}$에 대하여 함수 $f : X \\to X$가 다음 조건을 만족시킨다.\n(가) 함수 $f$의 치역의 원소의 개수는 $7$이다.\n(나) $f(1)+f(2)+f(3)+f(4)+f(5)+f(6)+f(7)+f(8)=42$\n(다) 함수 $f$의 치역의 원소 중 최댓값과 최솟값의 차는 $6$이다.\n집합 $X$의 어떤 두 원소 $a$, $b$에 대하여 $f(a)=f(b)=n$을 만족하는 자연수 $n$의 값을 구하시오. (단, $a \\ne b$)",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 29
+  },
+  "subject": "공통수학1",
+  "unit": "방정식과 부등식",
+  "standards": [
+   "[10공수1-02-05]",
+   "[10공수1-02-04]",
+   "[10공수1-02-11]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 231,
+  "concepts": [
+   "이차함수의 그래프와 직선의 교점",
+   "삼각형의 넓이",
+   "이차부등식"
+  ],
+  "stem": "자연수 $n$에 대하여 이차함수 $y=2x^2$의 그래프와 직선 $y=nx$의 교점 중 원점이 아닌 점을 $\\mathrm{A}$, 이차함수 $y=2x^2$의 그래프와 직선 $y=(n+2)x$의 교점 중 원점이 아닌 점을 $\\mathrm{B}$라 하자. 다음은 삼각형 $\\mathrm{OAB}$의 넓이를 $S(n)$이라 할 때, $S(n)>100$을 만족시키는 $n$의 최솟값을 구하는 과정이다. (단, $\\mathrm{O}$는 원점이다.)\n이차함수 $y=2x^2$의 그래프와 직선 $y=nx$의 교점 $\\mathrm{A}$의 $x$좌표를 구하면 $2x^2=nx (x \\ne 0)$에서 $x=\\frac{n}{2}$\n점 $\\mathrm{A}$를 지나고 $x$축에 수직인 직선이 직선 $y=(n+2)x$와 만나는 점을 $\\mathrm{A'}$이라 하자.\n선분 $\\mathrm{AA'}$의 길이는\n$\\overline{\\mathrm{AA'}}=$ (가) $-\\frac{n^2}{2}$\n이므로 삼각형 $\\mathrm{OAB}$의 넓이 $S(n)$은\n$S(n)=\\frac{1}{2} \\times n \\times ($ (나) $)$\n따라서 $S(n)>100$을 만족시키는\n자연수 $n$의 최솟값은 (다) 이다.\n위의 (가), (나)에 알맞은 식을 각각 $f(n)$, $g(n)$이라 하고, (다)에 알맞은 수를 $k$라 할 때, $f(k)+g(k)$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-11-g1-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 11,
+   "grade": "고1",
+   "no": 30
+  },
+  "subject": "공통수학2",
+  "unit": "함수와 그래프",
+  "standards": [
+   "[10공수2-03-03]",
+   "[10공수2-03-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 50,
+  "concepts": [
+   "역함수",
+   "합성함수",
+   "일대일대응"
+  ],
+  "stem": "집합 $X=\\{1, 2, 3, 4, 5, 6, 7\\}$에 대하여 함수 $f : X \\to X$가 역함수가 존재하고, 다음 조건을 만족시킨다.\n(가) $x=1$, $2$, $6$일 때 $(f \\circ f)(x)+f^{-1}(x)=2x$이다.\n(나) $f(3)+f(5)=10$\n$f(6) \\ne 6$일 때, $f(4) \\times \\{f(6)+f(7)\\}$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
