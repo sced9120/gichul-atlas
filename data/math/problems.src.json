@@ -180434,5 +180434,1036 @@
   "stem": "최고차항의 계수가 양수인 삼차함수 $f(x)$에 대하여 방정식\n$(f \\circ f)(x)=x$\n의 모든 실근이 $0$, $1$, $a$, $2$, $b$이다.\n$f'(1)<0$, $f'(2)<0$, $f'(0)-f'(1)=6$\n일 때, $f(5)$의 값을 구하시오. (단, $1<a<2<b$)",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q1",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 1,
+   "subject": "가형"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-02]",
+   "[12기하03-01]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "벡터의 성분",
+   "벡터의 뺄셈"
+  ],
+  "stem": "두 벡터 $\\vec{a}=(5, 3)$, $\\vec{b}=(1, 2)$에 대하여 벡터 $\\vec{a}-\\vec{b}$의 모든 성분의 합은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q2",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 2,
+   "subject": "가형"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-01]",
+   "[12미적Ⅰ-01-02]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "지수함수의 극한",
+   "함수의 극한에 대한 성질"
+  ],
+  "stem": "$\\lim_{x \\to 0}\\frac{e^{3x}-1}{x(x+2)}$의 값은?",
+  "choices": [
+   "$1$",
+   "$\\frac{3}{2}$",
+   "$2$",
+   "$\\frac{5}{2}$",
+   "$3$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q3",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 3,
+   "subject": "가형"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-04]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "좌표공간에서 직선의 방정식",
+   "직선 위의 점"
+  ],
+  "stem": "좌표공간에서 직선 $\\frac{x+a}{2}=z+2$, $y=b$가 원점을 지날 때, $a+b$의 값은? (단, $a$, $b$는 상수이다.)",
+  "choices": [
+   "$4$",
+   "$5$",
+   "$6$",
+   "$7$",
+   "$8$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q4",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 4,
+   "subject": "가형"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "배반사건",
+   "확률의 덧셈정리"
+  ],
+  "stem": "두 사건 $A$, $B$가 서로 배반사건이고, $\\mathrm{P}(A)=\\frac{1}{6}$, $\\mathrm{P}(A \\cup B)=\\frac{2}{3}$일 때, $\\mathrm{P}(B)$의 값은?",
+  "choices": [
+   "$\\frac{1}{3}$",
+   "$\\frac{5}{12}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{7}{12}$",
+   "$\\frac{2}{3}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q5",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 5,
+   "subject": "가형"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-08]",
+   "[12미적Ⅱ-02-05]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "무리함수의 미분",
+   "접선의 기울기"
+  ],
+  "stem": "곡선 $y=x\\sqrt{x}$ 위의 점 $(4, 8)$에서의 접선의 기울기는?",
+  "choices": [
+   "$\\sqrt{2}$",
+   "$\\sqrt{3}$",
+   "$2$",
+   "$2\\sqrt{2}$",
+   "$3$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q6",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 6,
+   "subject": "가형"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "이항분포",
+   "이항분포의 분산"
+  ],
+  "stem": "한 개의 주사위를 36번 던질 때, 3의 배수의 눈이 나오는 횟수를 확률변수 $X$라 하자. $\\mathrm{V}(X)$의 값은?",
+  "choices": [
+   "$6$",
+   "$8$",
+   "$10$",
+   "$12$",
+   "$14$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q7",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 7,
+   "subject": "가형"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-02]",
+   "[12대수02-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "삼각함수의 덧셈정리",
+   "삼각함수 사이의 관계"
+  ],
+  "stem": "$\\sin \\alpha=\\frac{3}{5}$, $\\cos \\beta=\\frac{\\sqrt{5}}{5}$일 때, $\\sin(\\beta-\\alpha)$의 값은? (단, $\\alpha$, $\\beta$는 예각이다.)",
+  "choices": [
+   "$\\frac{3\\sqrt{5}}{20}$",
+   "$\\frac{\\sqrt{5}}{5}$",
+   "$\\frac{\\sqrt{5}}{4}$",
+   "$\\frac{3\\sqrt{5}}{10}$",
+   "$\\frac{7\\sqrt{5}}{20}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q8",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 8,
+   "subject": "가형"
+  },
+  "subject": "공통수학1",
+  "unit": "경우의 수",
+  "standards": [
+   "[10공수1-03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "자연수의 분할",
+   "경우를 나누어 세기"
+  ],
+  "stem": "자연수 7의 분할 중 짝수인 자연수가 오직 하나만 포함된 분할의 수는?",
+  "choices": [
+   "$2$",
+   "$4$",
+   "$6$",
+   "$8$",
+   "$10$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q9",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 9,
+   "subject": "가형"
+  },
+  "subject": "미적분II",
+  "unit": "적분법",
+  "standards": [
+   "[12미적Ⅱ-03-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "부분적분법",
+   "로그함수의 정적분"
+  ],
+  "stem": "$\\int_{1}^{e}(1+\\ln x)dx$의 값은?",
+  "choices": [
+   "$e$",
+   "$e+1$",
+   "$e+2$",
+   "$2e$",
+   "$2e+1$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q10",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 10,
+   "subject": "가형"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "쌍곡선의 점근선",
+   "쌍곡선과 직선의 위치 관계"
+  ],
+  "stem": "직선 $y=mx$가 두 쌍곡선 $x^2-y^2=1$, $\\frac{x^2}{4}-\\frac{y^2}{64}=-1$ 중 어느 것과도 만나지 않도록 하는 정수 $m$의 개수는?",
+  "choices": [
+   "$2$",
+   "$4$",
+   "$6$",
+   "$8$",
+   "$10$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q11",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 11,
+   "subject": "가형"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-03]",
+   "[12기하03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "벡터의 내적",
+   "벡터의 크기",
+   "벡터의 덧셈"
+  ],
+  "stem": "평면 위에 길이가 1인 선분 AB와 점 C가 있다. $\\overrightarrow{\\mathrm{AB}} \\cdot \\overrightarrow{\\mathrm{BC}}=0$이고 $|\\overrightarrow{\\mathrm{AB}}+\\overrightarrow{\\mathrm{AC}}|=4$일 때, $|\\overrightarrow{\\mathrm{BC}}|$의 값은?",
+  "choices": [
+   "$2$",
+   "$2\\sqrt{2}$",
+   "$3$",
+   "$2\\sqrt{3}$",
+   "$4$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q12",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 12,
+   "subject": "가형"
+  },
+  "subject": "대수",
+  "unit": "삼각함수",
+  "standards": [
+   "[12대수02-02]",
+   "[12대수01-08]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "삼각함수가 포함된 부등식",
+   "지수함수가 포함된 부등식",
+   "코사인함수의 그래프"
+  ],
+  "stem": "열린 구간 $(0, \\pi)$에서 부등식\n$(2^x-8)\\left(\\cos x-\\frac{1}{2}\\right)<0$\n의 해가 $a<x<b$ 또는 $c<x<d$일 때, $(b-a)+(d-c)$의 값은? (단, $b<c$)",
+  "choices": [
+   "$\\pi-3$",
+   "$\\frac{7\\pi}{6}-3$",
+   "$\\frac{4\\pi}{3}-3$",
+   "$3-\\frac{\\pi}{3}$",
+   "$3-\\frac{\\pi}{6}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q13",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 13,
+   "subject": "가형"
+  },
+  "subject": "미적분II",
+  "unit": "적분법",
+  "standards": [
+   "[12미적Ⅱ-03-02]",
+   "[12미적Ⅰ-03-04]",
+   "[12미적Ⅰ-02-07]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "정적분으로 정의된 함수",
+   "치환적분법",
+   "함수의 최솟값"
+  ],
+  "stem": "실수 전체의 집합에서 정의된 함수\n$f(x)=\\int_{0}^{x}\\frac{2t-1}{t^2-t+1}dt$\n의 최솟값은?",
+  "choices": [
+   "$\\ln \\frac{1}{2}$",
+   "$\\ln \\frac{2}{3}$",
+   "$\\ln \\frac{3}{4}$",
+   "$\\ln \\frac{4}{5}$",
+   "$\\ln \\frac{5}{6}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q14",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 14,
+   "subject": "가형"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-07]",
+   "[12확통03-06]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "모비율의 추정",
+   "신뢰구간",
+   "표본비율"
+  ],
+  "stem": "어느 도시에서 방학 기간에 봉사활동을 한 경험이 있는 고등학생의 비율을 알아보기 위하여 이 도시의 고등학생 중 400명을 임의추출하여 조사한 결과 20%의 학생이 방학 기간에 봉사활동을 한 경험이 있는 것으로 나타났다. 이 결과를 이용하여 이 도시 전체 고등학생 중 방학 기간에 봉사활동을 한 경험이 있는 고등학생의 비율 $p$에 대한 신뢰도 95%의 신뢰구간을 구하면 $a \\leq p \\leq b$이다. $b-a$의 값은? (단, $Z$가 표준정규분포를 따르는 확률변수일 때, $\\mathrm{P}(|Z| \\leq 1.96)=0.95$로 계산한다.)",
+  "choices": [
+   "$0.0196$",
+   "$0.0392$",
+   "$0.0588$",
+   "$0.0784$",
+   "$0.0980$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q15",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 15,
+   "subject": "가형"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-04]",
+   "[12확통02-06]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "조건부확률",
+   "확률의 곱셈정리"
+  ],
+  "stem": "흰 공 3개, 검은 공 2개가 들어 있는 주머니에서 갑이 임의로 2개의 공을 동시에 꺼내고, 남아 있는 3개의 공 중에서 을이 임의로 2개의 공을 동시에 꺼낸다. 갑이 꺼낸 흰 공의 개수가 을이 꺼낸 흰 공의 개수보다 많을 때, 을이 꺼낸 공이 모두 검은 공일 확률은?",
+  "choices": [
+   "$\\frac{1}{15}$",
+   "$\\frac{2}{15}$",
+   "$\\frac{1}{5}$",
+   "$\\frac{4}{15}$",
+   "$\\frac{1}{3}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q16",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 16,
+   "subject": "가형"
+  },
+  "subject": "미적분II",
+  "unit": "적분법",
+  "standards": [
+   "[12미적Ⅱ-03-06]",
+   "[12미적Ⅱ-03-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "입체도형의 부피",
+   "치환적분법"
+  ],
+  "stem": "그림과 같이 함수 $f(x)=\\sqrt{x\\sin x^2}$ $\\left(\\frac{\\sqrt{\\pi}}{2} \\le x \\le \\frac{\\sqrt{3\\pi}}{2}\\right)$에 대하여 곡선 $y=f(x)$와 곡선 $y=-f(x)$ 및 두 직선 $x=\\frac{\\sqrt{\\pi}}{2}$, $x=\\frac{\\sqrt{3\\pi}}{2}$로 둘러싸인 도형을 밑면으로 하는 입체도형이 있다. 이 입체도형을 $x$축에 수직인 평면으로 자른 단면이 모두 정사각형일 때, 이 입체도형의 부피는?",
+  "choices": [
+   "$2\\sqrt{2}$",
+   "$2\\sqrt{3}$",
+   "$4$",
+   "$4\\sqrt{2}$",
+   "$4\\sqrt{3}$"
+  ],
+  "figure": "images/edu-2018-10-g3-ga-q16-fig.png",
+  "figureWidthMm": 40,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q17",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 17,
+   "subject": "가형"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-03]",
+   "[12대수02-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "삼각함수의 극한",
+   "도형의 넓이와 극한"
+  ],
+  "stem": "그림과 같이 빗변 AC의 길이가 $1$이고 $\\angle \\mathrm{BAC}=\\theta$인 직각삼각형 ABC가 있다. 점 B를 중심으로 하고 점 C를 지나는 원이 선분 AC와 만나는 점 중 점 C가 아닌 점을 D라 하고, 점 D에서 선분 AB에 내린 수선의 발을 E라 하자. 사각형 BCDE의 넓이를 $S(\\theta)$라 할 때, $\\lim_{\\theta \\to 0+}\\frac{S(\\theta)}{\\theta^3}$의 값은? (단, $0<\\theta<\\frac{\\pi}{4}$)",
+  "choices": [
+   "$\\frac{1}{4}$",
+   "$\\frac{1}{2}$",
+   "$1$",
+   "$2$",
+   "$4$"
+  ],
+  "figure": "images/edu-2018-10-g3-ga-q17-fig.png",
+  "figureWidthMm": 39,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q18",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 18,
+   "subject": "가형"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-11]",
+   "[12미적Ⅱ-02-03]",
+   "[12미적Ⅱ-02-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "평면 위의 점의 속도",
+   "삼각함수의 미분",
+   "함수의 몫의 미분법"
+  ],
+  "stem": "원점 O를 중심으로 하고 두 점 $\\mathrm{A}(1, 0)$, $\\mathrm{B}(0, 1)$을 지나는 사분원이 있다. 그림과 같이 점 P는 점 A에서 출발하여 호 AB를 따라 점 B를 향하여 매초 $1$의 일정한 속력으로 움직인다. 선분 OP와 선분 AB가 만나는 점을 Q라 하자. 점 P의 $x$좌표가 $\\frac{4}{5}$인 순간 점 Q의 속도는 $(a, b)$이다. $b-a$의 값은?",
+  "choices": [
+   "$\\frac{2}{49}$",
+   "$\\frac{8}{49}$",
+   "$\\frac{18}{49}$",
+   "$\\frac{32}{49}$",
+   "$\\frac{50}{49}$"
+  ],
+  "figure": "images/edu-2018-10-g3-ga-q18-fig.png",
+  "figureWidthMm": 41,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q19",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 19,
+   "subject": "가형"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-02]",
+   "[10공수1-03-01]",
+   "[10공수1-03-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "중복조합",
+   "방정식의 정수해의 개수",
+   "조합"
+  ],
+  "stem": "다음은 $4$ 이상의 자연수 $n$에 대하여 등식 $a\\times b\\times c\\times d=2^n\\times 3^n$을 만족시키는 $2$ 이상의 자연수 $a$, $b$, $c$, $d$의 순서쌍 $(a, b, c, d)$ 중에서 $a+b+c+d$가 짝수가 되도록 하는 모든 순서쌍의 개수를 구하는 과정이다.\n$a=2^{x_1}\\times 3^{y_1}$, $b=2^{x_2}\\times 3^{y_2}$, $c=2^{x_3}\\times 3^{y_3}$, $d=2^{x_4}\\times 3^{y_4}$이라 하면\n$x_1+x_2+x_3+x_4=n$, $y_1+y_2+y_3+y_4=n$\n(단, $i=1$, $2$, $3$, $4$에 대하여 $x_i$, $y_i$는 음이 아닌 정수)\n이다. 이때 $a+b+c+d$가 짝수이므로 $a$, $b$, $c$, $d$가 모두 짝수이거나 $a$, $b$, $c$, $d$ 중에서 $2$개만 짝수이다.\n(ⅰ) $a$, $b$, $c$, $d$가 모두 짝수인 경우\n$x_1$, $x_2$, $x_3$, $x_4$가 모두 자연수이고 $y_1$, $y_2$, $y_3$, $y_4$는 음이 아닌 정수이므로 순서쌍 $(x_1, x_2, x_3, x_4, y_1, y_2, y_3, y_4)$의 개수는\n${}_{4}\\mathrm{H}_{\\text{(가)}}\\times{}_{4}\\mathrm{H}_{n}$ …… ㉠\n(ⅱ) $a$, $b$, $c$, $d$ 중에서 $2$개만 짝수인 경우\n$x_1$, $x_2$, $x_3$, $x_4$ 중에서 자연수가 $2$개이고 $0$이 $2$개이므로 순서쌍 $(x_1, x_2, x_3, x_4)$의 개수는\n${}_{4}\\mathrm{C}_{2}\\times$ (나)\n이다. 이때 $a$, $b$, $c$, $d$ 중 홀수인 두 수는 $1$이 될 수 없으므로 순서쌍 $(y_1, y_2, y_3, y_4)$의 개수는\n${}_{4}\\mathrm{H}_{\\text{(다)}}$\n이다. 따라서 순서쌍 $(x_1, x_2, x_3, x_4, y_1, y_2, y_3, y_4)$의 개수는\n${}_{4}\\mathrm{C}_{2}\\times$ (나) $\\times{}_{4}\\mathrm{H}_{\\text{(다)}}$ …… ㉡\n(ⅰ), (ⅱ)에 의하여 구하는 경우의 수는 ㉠$+$㉡이다.\n위의 (가), (나), (다)에 알맞은 식을 각각 $f(n)$, $g(n)$, $h(n)$이라 할 때, $f(6)+g(7)+h(8)$의 값은?",
+  "choices": [
+   "$13$",
+   "$14$",
+   "$15$",
+   "$16$",
+   "$17$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q20",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 20,
+   "subject": "가형"
+  },
+  "subject": "기하",
+  "unit": "벡터",
+  "standards": [
+   "[12기하03-03]",
+   "[12기하03-01]",
+   "[12기하02-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "벡터의 내적",
+   "벡터의 크기",
+   "공간에서 직선의 위치 관계"
+  ],
+  "stem": "공간에서 서로 다른 $5$개의 점 A, B, C, D, E가 다음 조건을 만족시킨다.\n(가) $\\overline{AB}=\\overline{BC}=\\overline{CD}=\\overline{DE}=1$\n(나) $\\overline{AB}$ ⊥ $\\overline{BC}$, $\\overline{CD}$ ⊥ $\\overline{DE}$\n<보기>에서 옳은 것만을 있는 대로 고른 것은?\n<보기>\nㄱ. $\\left|\\overrightarrow{AE}\\right|$의 최댓값은 $2\\sqrt{2}$이다.\nㄴ. $\\overline{AB}$ ⊥ $\\overline{DE}$이면 $\\overline{BC}$ ⊥ $\\overline{CD}$이다.\nㄷ. $\\overline{AB}$ ⊥ $\\overline{CD}$이고 $\\overline{BC}$ ⊥ $\\overline{CD}$이면 $\\overrightarrow{AC}\\cdot\\overrightarrow{AE}$의 최댓값은 $1+2\\sqrt{2}$이다.",
+  "choices": [
+   "ㄱ",
+   "ㄴ",
+   "ㄱ, ㄴ",
+   "ㄱ, ㄷ",
+   "ㄴ, ㄷ"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q21",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 21,
+   "subject": "가형"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-07]",
+   "[12미적Ⅱ-02-04]",
+   "[10공수2-01-07]",
+   "[10공수2-01-06]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "역함수의 미분법",
+   "함수의 몫의 미분법",
+   "직선 y=x에 대한 대칭",
+   "평행이동"
+  ],
+  "stem": "함수 $f(x)=-\\frac{kx^3}{x^2+1}$ $(k>1)$에 대하여 곡선 $y=f(x)$와 곡선 $y=f^{-1}(x)$가 만나는 점의 $x$좌표 중 가장 작은 값을 $\\alpha$, 가장 큰 값을 $\\beta$라 하자. 함수 $y=f(x-2\\beta)+2\\alpha$의 역함수 $g(x)$에 대하여 $f'(\\beta)=2g'(\\alpha)$일 때, 상수 $k$의 값은?",
+  "choices": [
+   "$\\frac{5+2\\sqrt{2}}{7}$",
+   "$\\frac{6+2\\sqrt{2}}{7}$",
+   "$\\frac{4+2\\sqrt{2}}{5}$",
+   "$\\frac{5+2\\sqrt{2}}{5}$",
+   "$\\frac{6+2\\sqrt{2}}{5}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q22",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 22,
+   "subject": "가형"
+  },
+  "subject": "공통수학1",
+  "unit": "경우의 수",
+  "standards": [
+   "[10공수1-03-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 24,
+  "concepts": [
+   "순열",
+   "일렬로 세우는 경우의 수"
+  ],
+  "stem": "$4$명의 학생을 일렬로 세우는 경우의 수를 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 23,
+   "subject": "가형"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-05]",
+   "[12미적Ⅱ-02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 12,
+  "concepts": [
+   "합성함수의 미분법",
+   "지수함수의 미분"
+  ],
+  "stem": "함수 $f(x)=4e^{3x-3}$에 대하여 $f'(1)$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 24,
+   "subject": "가형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-07]",
+   "[12대수01-04]",
+   "[10공수2-01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 6,
+  "concepts": [
+   "로그함수의 그래프",
+   "로그의 성질",
+   "삼각형의 무게중심"
+  ],
+  "stem": "그림과 같이 두 곡선 $y=\\log_{2}x$, $y=\\log_{\\frac{1}{2}}x$가 만나는 점을 A라 하고, 직선 $x=k$ $(k>1)$이 두 곡선과 만나는 점을 각각 B, C라 하자. 삼각형 ACB의 무게중심의 좌표가 $(3, 0)$일 때, 삼각형 ACB의 넓이를 구하시오.",
+  "choices": [],
+  "figure": "images/edu-2018-10-g3-ga-q24-fig.png",
+  "figureWidthMm": 42,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 25,
+   "subject": "가형"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-06]",
+   "[12미적Ⅱ-02-01]",
+   "[12미적Ⅰ-01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 2,
+  "concepts": [
+   "매개변수로 나타낸 함수의 미분법",
+   "로그함수의 미분",
+   "함수의 극한"
+  ],
+  "stem": "매개변수 $t$ $(t>0)$으로 나타내어진 함수\n$x=\\ln t$, $y=\\ln\\left(t^2+1\\right)$\n에 대하여 $\\lim_{t \\to \\infty}\\frac{dy}{dx}$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 26,
+   "subject": "가형"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 59,
+  "concepts": [
+   "정규분포",
+   "정규분포의 표준화"
+  ],
+  "stem": "두 연속확률변수 $X$와 $Y$는 각각 정규분포 $\\mathrm{N}\\left(50, \\sigma^2\\right)$, $\\mathrm{N}\\left(65, 4\\sigma^2\\right)$을 따른다.\n$\\mathrm{P}(X \\ge k)=\\mathrm{P}(Y \\le k)=0.1056$\n일 때, $k+\\sigma$의 값을 오른쪽 표준정규분포표를 이용하여 구하시오. (단, $\\sigma>0$)\n$z$ : $\\mathrm{P}(0 \\le Z \\le z)$\n$1.25$ : $0.3944$\n$1.50$ : $0.4332$\n$1.75$ : $0.4599$\n$2.00$ : $0.4772$",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 27,
+   "subject": "가형"
+  },
+  "subject": "기하",
+  "unit": "이차곡선",
+  "standards": [
+   "[12기하01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 50,
+  "concepts": [
+   "포물선의 정의",
+   "포물선의 초점과 준선"
+  ],
+  "stem": "그림과 같이 원점을 꼭짓점으로 하고 초점이 $\\mathrm{F}_1(1, 0)$, $\\mathrm{F}_2(4, 0)$인 두 포물선을 각각 $P_1$, $P_2$라 하자. 직선 $x=k$ $(1<k<4)$가 포물선 $P_1$과 만나는 두 점을 A, B라 하고, 포물선 $P_2$와 만나는 두 점을 C, D라 하자. 삼각형 $\\mathrm{F}_1\\mathrm{AB}$의 둘레의 길이를 $l_1$, 삼각형 $\\mathrm{F}_2\\mathrm{DC}$의 둘레의 길이를 $l_2$라 하자. $l_2-l_1=11$일 때, $32k$의 값을 구하시오.",
+  "choices": [],
+  "figure": "images/edu-2018-10-g3-ga-q27-fig.png",
+  "figureWidthMm": 41,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 28,
+   "subject": "가형"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-06]",
+   "[12확통02-02]",
+   "[10공수1-03-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 131,
+  "concepts": [
+   "확률의 곱셈정리",
+   "확률의 덧셈정리",
+   "조합"
+  ],
+  "stem": "그림과 같이 주머니에 ★ 모양의 스티커가 각각 $1$개씩 붙어 있는 카드 $2$장과 스티커가 붙어 있지 않은 카드 $3$장이 들어 있다.\n이 주머니를 사용하여 다음의 시행을 한다.\n주머니에서 임의로 $2$장의 카드를 동시에 꺼낸 다음, 꺼낸 카드에 ★ 모양의 스티커를 각각 $1$개씩 붙인 후 다시 주머니에 넣는다.\n위의 시행을 $2$번 반복한 뒤 주머니 속에 ★ 모양의 스티커가 $3$개 붙어 있는 카드가 들어 있을 확률은 $\\frac{q}{p}$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
+  "choices": [],
+  "figure": "images/edu-2018-10-g3-ga-q28-fig.png",
+  "figureWidthMm": 26,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 29,
+   "subject": "가형"
+  },
+  "subject": "기하",
+  "unit": "공간도형과 공간좌표",
+  "standards": [
+   "[12기하02-01]",
+   "[12기하02-05]",
+   "[12기하02-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 28,
+  "concepts": [
+   "직선과 평면의 수직",
+   "구",
+   "공간에서 거리의 최댓값"
+  ],
+  "stem": "그림과 같이 평면 $\\alpha$ 위에 중심이 점 A이고 반지름의 길이가 $\\sqrt{3}$인 원 $C$가 있다. 점 A를 지나고 평면 $\\alpha$에 수직인 직선 위의 점 B에 대하여 $\\overline{AB}=3$이다. 원 $C$ 위의 점 P에 대하여 원 $D$가 다음 조건을 만족시킨다.\n(가) 선분 BP는 원 $D$의 지름이다.\n(나) 점 A에서 원 $D$를 포함하는 평면에 내린 수선의 발 H는 선분 BP 위에 있다.\n평면 $\\alpha$ 위에 $\\overline{AX}=5$인 점 X가 있다. 점 P가 원 $C$ 위를 움직일 때, 원 $D$ 위의 점 Q에 대하여 선분 XQ의 길이의 최댓값은 $m+\\sqrt{n}$이다. $m+n$의 값을 구하시오. (단, $m$, $n$은 자연수이다.)",
+  "choices": [],
+  "figure": "images/edu-2018-10-g3-ga-q29-fig.png",
+  "figureWidthMm": 53,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-10-g3-ga-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 10,
+   "grade": "고3",
+   "no": 30,
+   "subject": "가형"
+  },
+  "subject": "미적분II",
+  "unit": "적분법",
+  "standards": [
+   "[12미적Ⅱ-03-03]",
+   "[12미적Ⅱ-03-02]",
+   "[12미적Ⅱ-03-01]",
+   "[12미적Ⅰ-01-03]",
+   "[12대수02-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 350,
+  "concepts": [
+   "부분적분법",
+   "치환적분법",
+   "함수의 연속과 불연속",
+   "사인함수의 그래프"
+  ],
+  "stem": "함수\n$f(x)=\\begin{cases} -x-\\pi & (x<-\\pi) \\\\ \\sin x & (-\\pi \\le x \\le \\pi) \\\\ -x+\\pi & (x>\\pi) \\end{cases}$\n가 있다. 실수 $t$에 대하여 부등식 $f(x) \\le f(t)$를 만족시키는 실수 $x$의 최솟값을 $g(t)$라 하자. 예를 들어, $g(\\pi)=-\\pi$이다. 함수 $g(t)$가 $t=\\alpha$에서 불연속일 때,\n$\\int_{-\\pi}^{\\alpha}g(t)dt=-\\frac{7}{4}\\pi^2+p\\pi+q$\n이다. $100\\times|p+q|$의 값을 구하시오. (단, $p$, $q$는 유리수이다.)",
+  "choices": [],
+  "figure": "images/edu-2018-10-g3-ga-q30-fig.png",
+  "figureWidthMm": 63,
+  "outOfCurriculum": false
  }
 ]
