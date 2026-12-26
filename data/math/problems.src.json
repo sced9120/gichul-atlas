@@ -179428,5 +179428,1011 @@
   "stem": "최고차항의 계수가 $1$인 삼차함수 $f(x)$와 실수 $t$가 다음 조건을 만족시킨다.\n등식 $f(a)+1=f'(a)(a-t)$를 만족시키는 실수 $a$의 값이 $6$ 하나뿐이기 위한 필요충분조건은 $-2<t<k$이다.\n$f(8)$의 값을 구하시오. (단, $k$는 $-2$보다 큰 상수이다.)",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q1",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 1,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-02]",
+   "[12대수01-03]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "유리수 지수",
+   "지수법칙"
+  ],
+  "stem": "$27^{\\frac{1}{3}}$의 값은?",
+  "choices": [
+   "$3$",
+   "$6$",
+   "$9$",
+   "$12$",
+   "$15$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q2",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 2,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "집합과 명제",
+  "standards": [
+   "[10공수2-02-03]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "집합의 연산",
+   "차집합"
+  ],
+  "stem": "두 집합 $A=\\{1, 3, 5, 7\\}$, $B=\\{1, 5\\}$에 대하여 집합 $A-B$의 모든 원소의 합은?",
+  "choices": [
+   "$8$",
+   "$9$",
+   "$10$",
+   "$11$",
+   "$12$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q3",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 3,
+   "subject": "나형"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-03]",
+   "[12미적Ⅱ-01-02]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "등비수열의 극한",
+   "수열의 극한의 성질"
+  ],
+  "stem": "$\\lim_{n \\to \\infty} \\frac{3 \\times 4^n+2^n}{4^n+3}$의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q4",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 4,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "함수와 그래프",
+  "standards": [
+   "[10공수2-03-03]",
+   "[10공수2-03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "역함수",
+   "함숫값"
+  ],
+  "stem": "그림은 함수 $f:X \\to Y$를 나타낸 것이다.\n$f(2)+f^{-1}(3)$의 값은?",
+  "choices": [
+   "$4$",
+   "$5$",
+   "$6$",
+   "$7$",
+   "$8$"
+  ],
+  "figure": "images/kice-2019-09-na-q4-fig.png",
+  "figureWidthMm": 33,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q5",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 5,
+   "subject": "나형"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-03]",
+   "[12확통02-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "여사건의 확률",
+   "확률의 덧셈정리"
+  ],
+  "stem": "두 사건 $A$, $B$에 대하여 $\\mathrm{P}(A)=\\frac{1}{2}$, $\\mathrm{P}(A \\cap B^C)=\\frac{1}{5}$일 때, $\\mathrm{P}(A^C \\cup B^C)$의 값은? (단, $A^C$은 $A$의 여사건이다.)",
+  "choices": [
+   "$\\frac{2}{5}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{3}{5}$",
+   "$\\frac{7}{10}$",
+   "$\\frac{4}{5}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q6",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 6,
+   "subject": "나형"
+  },
+  "subject": "미적분I",
+  "unit": "함수의 극한과 연속",
+  "standards": [
+   "[12미적Ⅰ-01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "좌극한과 우극한",
+   "함수의 그래프"
+  ],
+  "stem": "함수 $y=f(x)$의 그래프가 그림과 같다.\n$\\lim_{x \\to 1-} f(x)+\\lim_{x \\to 2+} f(x)$의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "figure": "images/kice-2019-09-na-q6-fig.png",
+  "figureWidthMm": 48,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q7",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 7,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "집합과 명제",
+  "standards": [
+   "[10공수2-02-06]",
+   "[10공수1-02-09]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "충분조건",
+   "연립일차부등식"
+  ],
+  "stem": "실수 $x$에 대한 두 조건 $p$, $q$가 다음과 같다.\n$p: x-\\frac{a}{2}=1$,\n$q: 2 \\leq 2x-1 \\leq 12$\n$p$가 $q$이기 위한 충분조건이 되도록 하는 자연수 $a$의 개수는?",
+  "choices": [
+   "$11$",
+   "$12$",
+   "$13$",
+   "$14$",
+   "$15$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q8",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 8,
+   "subject": "나형"
+  },
+  "subject": "미적분I",
+  "unit": "적분",
+  "standards": [
+   "[12미적Ⅰ-03-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "정적분의 계산",
+   "다항함수의 정적분"
+  ],
+  "stem": "$\\int_{0}^{2} (3x^2+2x)dx$의 값은?",
+  "choices": [
+   "$6$",
+   "$8$",
+   "$10$",
+   "$12$",
+   "$14$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q9",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 9,
+   "subject": "나형"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "이항정리",
+   "전개식의 계수"
+  ],
+  "stem": "다항식 $(x+a)^5$의 전개식에서 $x^3$의 계수가 $40$일 때, $x$의 계수는? (단, $a$는 상수이다.)",
+  "choices": [
+   "$60$",
+   "$65$",
+   "$70$",
+   "$75$",
+   "$80$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q10",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 10,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "함수와 그래프",
+  "standards": [
+   "[10공수2-03-05]",
+   "[10공수2-01-06]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "무리함수의 그래프",
+   "평행이동"
+  ],
+  "stem": "무리함수 $y=\\sqrt{3x}$의 그래프를 $x$축의 방향으로 $1$만큼, $y$축의 방향으로 $2$만큼 평행이동하면 함수 $y=\\sqrt{3x+a}+b$의 그래프와 일치한다. $a+b$의 값은? (단, $a$, $b$는 상수이다.)",
+  "choices": [
+   "$-4$",
+   "$-3$",
+   "$-2$",
+   "$-1$",
+   "$0$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q11",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 11,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-06]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "수열의 귀납적 정의",
+   "항의 값"
+  ],
+  "stem": "수열 $\\{a_n\\}$이 모든 자연수 $n$에 대하여\n$a_n a_{n+1}=2n$\n이고 $a_3=1$일 때, $a_2+a_5$의 값은?",
+  "choices": [
+   "$\\frac{13}{3}$",
+   "$\\frac{16}{3}$",
+   "$\\frac{19}{3}$",
+   "$\\frac{22}{3}$",
+   "$\\frac{25}{3}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q12",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 12,
+   "subject": "나형"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "조건부확률",
+   "확률의 뜻"
+  ],
+  "stem": "여학생이 $40$명이고 남학생이 $60$명인 어느 학교 전체 학생을 대상으로 축구와 야구에 대한 선호도를 조사하였다. 이 학교 학생의 $70\\%$가 축구를 선택하였으며, 나머지 $30\\%$는 야구를 선택하였다. 이 학교의 학생 중 임의로 뽑은 $1$명이 축구를 선택한 남학생일 확률은 $\\frac{2}{5}$이다. 이 학교의 학생 중 임의로 뽑은 $1$명이 야구를 선택한 학생일 때, 이 학생이 여학생일 확률은? (단, 조사에서 모든 학생들은 축구와 야구 중 한 가지만 선택하였다.)",
+  "choices": [
+   "$\\frac{1}{4}$",
+   "$\\frac{1}{3}$",
+   "$\\frac{5}{12}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{7}{12}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q13",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 13,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "등차수열의 일반항",
+   "절댓값"
+  ],
+  "stem": "등차수열 $\\{a_n\\}$에 대하여\n$a_1=-15$, $|a_3|-a_4=0$\n일 때, $a_7$의 값은?",
+  "choices": [
+   "$21$",
+   "$23$",
+   "$25$",
+   "$27$",
+   "$29$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q14",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 14,
+   "subject": "나형"
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-10]",
+   "[12미적Ⅰ-02-04]",
+   "[10공수1-02-11]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "속도와 운동 방향",
+   "도함수의 활용",
+   "이차부등식"
+  ],
+  "stem": "수직선 위를 움직이는 점 $\\mathrm{P}$의 시각 $t$ $(t \\geq 0)$에서의 위치 $x$가\n$x=t^3-5t^2+at+5$\n이다. 점 $\\mathrm{P}$가 움직이는 방향이 바뀌지 <u>않도록</u> 하는 자연수 $a$의 최솟값은?",
+  "choices": [
+   "$9$",
+   "$10$",
+   "$11$",
+   "$12$",
+   "$13$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q15",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 15,
+   "subject": "나형"
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-09]",
+   "[12미적Ⅰ-02-07]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "방정식의 실근의 개수",
+   "극대와 극소"
+  ],
+  "stem": "방정식 $x^3-3x^2-9x-k=0$의 서로 다른 실근의 개수가 $3$이 되도록 하는 정수 $k$의 최댓값은?",
+  "choices": [
+   "$2$",
+   "$4$",
+   "$6$",
+   "$8$",
+   "$10$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q16",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 16,
+   "subject": "나형"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "중복조합",
+   "나누어 넣는 경우의 수"
+  ],
+  "stem": "서로 다른 종류의 사탕 $3$개와 같은 종류의 구슬 $7$개를 같은 종류의 주머니 $3$개에 남김없이 나누어 넣으려고 한다. 각 주머니에 사탕과 구슬이 각각 $1$개 이상씩 들어가도록 나누어 넣는 경우의 수는?",
+  "choices": [
+   "$11$",
+   "$12$",
+   "$13$",
+   "$14$",
+   "$15$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q17",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 17,
+   "subject": "나형"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-07]",
+   "[12확통03-06]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "모비율의 추정",
+   "신뢰구간",
+   "표본비율"
+  ],
+  "stem": "어느 지역의 고등학생 중에서 $100$명을 임의추출하여 조사한 결과, 최근 $1$년 이내에 헌혈을 한 학생이 $30$명이었다. 이 결과를 이용하여, 이 지역 전체 고등학생 중 최근 $1$년 이내에 헌혈을 한 학생의 비율 $p$에 대한 신뢰도 $95\\%$의 신뢰구간을 구하면\n$0.3-1.96 \\times \\sqrt{a} \\leq p \\leq 0.3+1.96 \\times \\sqrt{a}$\n이다. 상수 $a$의 값은? (단, $Z$가 표준정규분포를 따르는 확률변수일 때, $\\mathrm{P}(0 \\leq Z \\leq 1.96)=0.475$로 계산한다.)",
+  "choices": [
+   "$0.0021$",
+   "$0.0024$",
+   "$0.0027$",
+   "$0.003$",
+   "$0.0033$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q18",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 18,
+   "subject": "나형"
+  },
+  "subject": "미적분I",
+  "unit": "함수의 극한과 연속",
+  "standards": [
+   "[12미적Ⅰ-01-03]",
+   "[12미적Ⅰ-01-01]",
+   "[12미적Ⅰ-01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "함수의 연속",
+   "좌극한과 우극한",
+   "절댓값을 포함한 함수"
+  ],
+  "stem": "닫힌 구간 $[-1, 1]$에서 정의된 함수 $y=f(x)$의 그래프가 그림과 같다.\n닫힌 구간 $[-1, 1]$에서 두 함수 $g(x)$, $h(x)$가\n$g(x)=f(x)+|f(x)|$, $h(x)=f(x)+f(-x)$\n일 때, <보기>에서 옳은 것만을 있는 대로 고른 것은?\n<보기>\nㄱ. $\\lim_{x \\to 0} g(x)=0$\nㄴ. 함수 $|h(x)|$는 $x=0$에서 연속이다.\nㄷ. 함수 $g(x)|h(x)|$는 $x=0$에서 연속이다.",
+  "choices": [
+   "ㄱ",
+   "ㄷ",
+   "ㄱ, ㄴ",
+   "ㄴ, ㄷ",
+   "ㄱ, ㄴ, ㄷ"
+  ],
+  "figure": "images/kice-2019-09-na-q18-fig.png",
+  "figureWidthMm": 47,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q19",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 19,
+   "subject": "나형"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-05]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "등비급수의 활용",
+   "닮음비와 넓이의 비",
+   "부채꼴의 넓이"
+  ],
+  "stem": "그림과 같이 $\\overline{\\mathrm{A_1B_1}}=3$, $\\overline{\\mathrm{B_1C_1}}=1$인 직사각형 $\\mathrm{OA_1B_1C_1}$이 있다. 중심이 $\\mathrm{C_1}$이고 반지름의 길이가 $\\overline{\\mathrm{B_1C_1}}$인 원과 선분 $\\mathrm{OC_1}$의 교점을 $\\mathrm{D_1}$, 중심이 $\\mathrm{O}$이고 반지름의 길이가 $\\overline{\\mathrm{OD_1}}$인 원과 선분 $\\mathrm{A_1B_1}$의 교점을 $\\mathrm{E_1}$이라 하자. 직사각형 $\\mathrm{OA_1B_1C_1}$에 호 $\\mathrm{B_1D_1}$, 호 $\\mathrm{D_1E_1}$, 선분 $\\mathrm{B_1E_1}$로 둘러싸인 <icon:images/kice-2019-09-na-q19-icon.png:1.3> 모양의 도형을 그리고 색칠하여 얻은 그림을 $R_1$이라 하자.\n그림 $R_1$에 선분 $\\mathrm{OA_1}$ 위의 점 $\\mathrm{A_2}$와 호 $\\mathrm{D_1E_1}$ 위의 점 $\\mathrm{B_2}$, 선분 $\\mathrm{OD_1}$ 위의 점 $\\mathrm{C_2}$와 점 $\\mathrm{O}$를 꼭짓점으로 하고 $\\overline{\\mathrm{A_2B_2}}:\\overline{\\mathrm{B_2C_2}}=3:1$인 직사각형 $\\mathrm{OA_2B_2C_2}$를 그리고, 그림 $R_1$을 얻은 것과 같은 방법으로 직사각형 $\\mathrm{OA_2B_2C_2}$에 <icon:images/kice-2019-09-na-q19-icon.png:1.3> 모양의 도형을 그리고 색칠하여 얻은 그림을 $R_2$라 하자.\n이와 같은 과정을 계속하여 $n$번째 얻은 그림 $R_n$에 색칠되어 있는 부분의 넓이를 $S_n$이라 할 때, $\\lim_{n \\to \\infty} S_n$의 값은?",
+  "choices": [
+   "$4-\\frac{2\\sqrt{3}}{3}-\\frac{7}{9}\\pi$",
+   "$5-\\frac{5\\sqrt{3}}{6}-\\frac{35}{36}\\pi$",
+   "$6-\\sqrt{3}-\\frac{7}{6}\\pi$",
+   "$7-\\frac{7\\sqrt{3}}{6}-\\frac{49}{36}\\pi$",
+   "$8-\\frac{4\\sqrt{3}}{3}-\\frac{14}{9}\\pi$"
+  ],
+  "figure": "images/kice-2019-09-na-q19-fig.png",
+  "figureWidthMm": 57,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q20",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 20,
+   "subject": "나형"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-05]",
+   "[12확통02-06]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "독립시행의 확률",
+   "경우의 수"
+  ],
+  "stem": "상자 $\\mathrm{A}$와 상자 $\\mathrm{B}$에 각각 $6$개의 공이 들어 있다. 동전 $1$개를 사용하여 다음 시행을 한다.\n동전을 한 번 던져\n앞면이 나오면 상자 $\\mathrm{A}$에서 공 $1$개를 꺼내어 상자 $\\mathrm{B}$에 넣고,\n뒷면이 나오면 상자 $\\mathrm{B}$에서 공 $1$개를 꺼내어 상자 $\\mathrm{A}$에 넣는다.\n위의 시행을 $6$번 반복할 때, 상자 $\\mathrm{B}$에 들어 있는 공의 개수가 $6$번째 시행 후 처음으로 $8$이 될 확률은?",
+  "choices": [
+   "$\\frac{1}{64}$",
+   "$\\frac{3}{64}$",
+   "$\\frac{5}{64}$",
+   "$\\frac{7}{64}$",
+   "$\\frac{9}{64}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q21",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 21,
+   "subject": "나형"
+  },
+  "subject": "미적분I",
+  "unit": "적분",
+  "standards": [
+   "[12미적Ⅰ-03-03]",
+   "[12미적Ⅰ-03-04]",
+   "[12미적Ⅰ-02-07]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "정적분으로 정의된 함수",
+   "정적분의 성질",
+   "사차함수의 그래프"
+  ],
+  "stem": "사차함수 $f(x)=x^4+ax^2+b$에 대하여 $x \\geq 0$에서 정의된 함수\n$g(x)=\\int_{-x}^{2x} \\{f(t)-|f(t)|\\} dt$\n가 다음 조건을 만족시킨다.\n(가) $0<x<1$에서 $g(x)=c_1$ ($c_1$은 상수)\n(나) $1<x<5$에서 $g(x)$는 감소한다.\n(다) $x>5$에서 $g(x)=c_2$ ($c_2$는 상수)\n$f(\\sqrt{2})$의 값은? (단, $a$, $b$는 상수이다.)",
+  "choices": [
+   "$40$",
+   "$42$",
+   "$44$",
+   "$46$",
+   "$48$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q22",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 22,
+   "subject": "나형"
+  },
+  "subject": "공통수학1",
+  "unit": "경우의 수",
+  "standards": [
+   "[10공수1-03-02]",
+   "[10공수1-03-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 9,
+  "concepts": [
+   "순열의 수",
+   "조합의 수"
+  ],
+  "stem": "${}_{3}\\mathrm{P}_{2}+{}_{3}\\mathrm{C}_{2}$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q23",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 23,
+   "subject": "나형"
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-04]",
+   "[12미적Ⅰ-02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 13,
+  "concepts": [
+   "다항함수의 도함수",
+   "미분계수"
+  ],
+  "stem": "함수 $f(x)=x^3+5x^2+1$에 대하여 $f'(1)$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q24",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 24,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "함수와 그래프",
+  "standards": [
+   "[10공수2-03-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 5,
+  "concepts": [
+   "유리함수의 그래프",
+   "점근선"
+  ],
+  "stem": "유리함수 $y=\\frac{ax+2}{x+b}$의 그래프의 두 점근선의 교점의 좌표가 $(-2, 3)$일 때, $a+b$의 값을 구하시오. (단, $a$, $b$는 상수이다.)",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q25",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 25,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-04]",
+   "[12대수01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 6,
+  "concepts": [
+   "로그의 뜻과 성질",
+   "유리수 지수"
+  ],
+  "stem": "양수 $a$에 대하여 $a^{\\frac{1}{2}}=8$일 때, $\\log_{2} a$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q26",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 26,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 10,
+  "concepts": [
+   "등비수열의 일반항",
+   "수열의 합과 일반항의 관계"
+  ],
+  "stem": "모든 항이 양수인 등비수열 $\\{a_n\\}$의 첫째항부터 제$n$항까지의 합을 $S_n$이라 하자.\n$S_4-S_3=2$, $S_6-S_5=50$\n일 때, $a_5$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q27",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 27,
+   "subject": "나형"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-03]",
+   "[12확통03-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 80,
+  "concepts": [
+   "이항분포의 분산",
+   "확률변수 aX+b의 분산"
+  ],
+  "stem": "이항분포 $\\mathrm{B}\\left(n, \\frac{1}{2}\\right)$을 따르는 확률변수 $X$에 대하여 $\\mathrm{V}\\left(\\frac{1}{2}X+1\\right)=5$일 때, $n$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q28",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 28,
+   "subject": "나형"
+  },
+  "subject": "미적분I",
+  "unit": "적분",
+  "standards": [
+   "[12미적Ⅰ-03-06]",
+   "[12미적Ⅰ-03-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 12,
+  "concepts": [
+   "속도와 거리",
+   "정적분의 활용"
+  ],
+  "stem": "시각 $t=0$일 때 동시에 원점을 출발하여 수직선 위를 움직이는 두 점 $\\mathrm{P}$, $\\mathrm{Q}$의 시각 $t$ $(t \\geq 0)$에서의 속도가 각각\n$v_1(t)=3t^2+t$, $v_2(t)=2t^2+3t$\n이다. 출발한 후 두 점 $\\mathrm{P}$, $\\mathrm{Q}$의 속도가 같아지는 순간 두 점 $\\mathrm{P}$, $\\mathrm{Q}$ 사이의 거리를 $a$라 할 때, $9a$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q29",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 29,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-02]",
+   "[12대수03-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 8,
+  "concepts": [
+   "등차수열의 합",
+   "∑의 활용",
+   "규칙 찾기"
+  ],
+  "stem": "좌표평면에서 그림과 같이 길이가 $1$인 선분이 수직으로 만나도록 연결된 경로가 있다. 이 경로를 따라 원점에서 멀어지도록 움직이는 점 $\\mathrm{P}$의 위치를 나타내는 점 $\\mathrm{A}_n$을 다음과 같은 규칙으로 정한다.\n(ⅰ) $\\mathrm{A}_0$은 원점이다.\n(ⅱ) $n$이 자연수일 때, $\\mathrm{A}_n$은 점 $\\mathrm{A}_{n-1}$에서 점 $\\mathrm{P}$가 경로를 따라 $\\frac{2n-1}{25}$만큼 이동한 위치에 있는 점이다.\n예를 들어, 점 $\\mathrm{A}_2$와 $\\mathrm{A}_6$의 좌표는 각각 $\\left(\\frac{4}{25}, 0\\right)$, $\\left(1, \\frac{11}{25}\\right)$이다. 자연수 $n$에 대하여 점 $\\mathrm{A}_n$ 중 직선 $y=x$ 위에 있는 점을 원점에서 가까운 순서대로 나열할 때, 두 번째 점의 $x$좌표를 $a$라 하자. $a$의 값을 구하시오.",
+  "choices": [],
+  "figure": "images/kice-2019-09-na-q29-fig.png",
+  "figureWidthMm": 50,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "kice-2019-09-na-q30",
+  "area": "math",
+  "src": {
+   "org": "kice",
+   "year": 2019,
+   "month": 9,
+   "grade": "고3",
+   "no": 30,
+   "subject": "나형"
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-08]",
+   "[12미적Ⅰ-02-04]",
+   "[10공수2-03-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 40,
+  "concepts": [
+   "삼차함수의 그래프",
+   "합성함수와 방정식",
+   "미분계수"
+  ],
+  "stem": "최고차항의 계수가 양수인 삼차함수 $f(x)$에 대하여 방정식\n$(f \\circ f)(x)=x$\n의 모든 실근이 $0$, $1$, $a$, $2$, $b$이다.\n$f'(1)<0$, $f'(2)<0$, $f'(0)-f'(1)=6$\n일 때, $f(5)$의 값을 구하시오. (단, $1<a<2<b$)",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
