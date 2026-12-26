@@ -161250,5 +161250,1014 @@
   "stem": "최고차항의 계수가 $6\\pi$인 삼차함수 $f(x)$에 대하여 함수 $g(x)=\\frac{1}{2+\\sin (f(x))}$이 $x=\\alpha$에서 극대 또는 극소이고, $\\alpha\\ge 0$인 모든 $\\alpha$를 작은 수부터 크기순으로 나열한 것을 $\\alpha_1$, $\\alpha_2$, $\\alpha_3$, $\\alpha_4$, $\\alpha_5$, $\\cdots$라 할 때, $g(x)$는 다음 조건을 만족시킨다.\n(가) $\\alpha_1=0$이고 $g(\\alpha_1)=\\frac{2}{5}$이다.\n(나) $\\frac{1}{g(\\alpha_5)}=\\frac{1}{g(\\alpha_2)}+\\frac{1}{2}$\n$g'\\left(-\\frac{1}{2}\\right)=a\\pi$라 할 때, $a^2$의 값을 구하시오.\n(단, $0<f(0)<\\frac{\\pi}{2}$)",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q1",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 1
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수01-10]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "근호를 포함한 식의 덧셈과 뺄셈",
+   "제곱근의 성질"
+  ],
+  "stem": "$\\sqrt{18}-4\\sqrt{2}+\\sqrt{2}$의 값은?",
+  "choices": [
+   "$-2\\sqrt{2}$",
+   "$-\\sqrt{2}$",
+   "$0$",
+   "$\\sqrt{2}$",
+   "$2\\sqrt{2}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q2",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 2
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수02-12]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "일차부등식",
+   "부등식의 자연수 해"
+  ],
+  "stem": "일차부등식 $x-5 \\leq 7$의 해 중 자연수의 개수는?",
+  "choices": [
+   "$10$",
+   "$11$",
+   "$12$",
+   "$13$",
+   "$14$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q3",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 3
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수02-19]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "인수분해",
+   "제곱의 차"
+  ],
+  "stem": "$26^{2}-24^{2}$의 값은?",
+  "choices": [
+   "$60$",
+   "$70$",
+   "$80$",
+   "$90$",
+   "$100$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q4",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 4
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수02-09]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "다항식의 덧셈과 뺄셈",
+   "식의 대입"
+  ],
+  "stem": "$a=2x+y$, $b=x-2y$일 때, $2(a-b)-(a-3b)$를 $x$, $y$에 대한 식으로 나타낸 것은?",
+  "choices": [
+   "$x-3y$",
+   "$x-y$",
+   "$x+y$",
+   "$3x-y$",
+   "$3x+y$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q5",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 5
+  },
+  "subject": "중학교",
+  "unit": "확률과 통계",
+  "standards": [
+   "[9수04-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "최빈값",
+   "대푯값"
+  ],
+  "stem": "어느 농장에서 나온 달걀 $10$개의 무게가 다음과 같다. (단위: g)\n$45$ $48$ $49$ $47$ $43$\n$43$ $42$ $43$ $41$ $45$\n이 자료의 최빈값은?",
+  "choices": [
+   "$41$g",
+   "$43$g",
+   "$45$g",
+   "$47$g",
+   "$49$g"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q6",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 6
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수01-06]",
+   "[9수01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "유한소수",
+   "유리수와 소수",
+   "소인수분해"
+  ],
+  "stem": "분수 $\\frac{n}{2^{4} \\times 7}$을 소수로 나타내면 유한소수가 된다. $n$의 값이 될 수 있는 두 자리 자연수 중 가장 작은 수는?",
+  "choices": [
+   "$11$",
+   "$12$",
+   "$13$",
+   "$14$",
+   "$15$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q7",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 7
+  },
+  "subject": "중학교",
+  "unit": "함수",
+  "standards": [
+   "[9수02-18]",
+   "[9수02-13]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "일차함수의 그래프의 교점",
+   "연립일차방정식"
+  ],
+  "stem": "두 일차함수 $y=x+3$, $y=2x-3$의 그래프의 교점의 좌표를 $(a, b)$라 할 때, $a+b$의 값은?",
+  "choices": [
+   "$15$",
+   "$16$",
+   "$17$",
+   "$18$",
+   "$19$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q8",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 8
+  },
+  "subject": "중학교",
+  "unit": "함수",
+  "standards": [
+   "[9수02-22]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "이차함수의 최솟값",
+   "이차함수의 그래프의 꼭짓점"
+  ],
+  "stem": "이차함수 $y=x^{2}+2x+a$의 최솟값이 $4$일 때, 상수 $a$의 값은?",
+  "choices": [
+   "$3$",
+   "$4$",
+   "$5$",
+   "$6$",
+   "$7$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q9",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 9
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "소인수분해",
+   "소인수의 지수"
+  ],
+  "stem": "$1$이 아닌 자연수 $n$을 소인수분해할 때, 소인수 $2$가 곱해진 개수를 $A(n)$, 소인수 $3$이 곱해진 개수를 $B(n)$이라 하자. 예를 들어, $12=2^{2} \\times 3$이므로 $A(12)=2$, $B(12)=1$이다. $A(180)+B(180)$의 값은?",
+  "choices": [
+   "$3$",
+   "$4$",
+   "$5$",
+   "$6$",
+   "$7$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q10",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 10
+  },
+  "subject": "중학교",
+  "unit": "확률과 통계",
+  "standards": [
+   "[9수04-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "상대도수",
+   "상대도수의 분포 그래프"
+  ],
+  "stem": "A 고등학교 학생 $200$명과 B 고등학교 학생 $300$명의 하루 평균 수면 시간을 조사한 상대도수의 그래프가 그림과 같다. 두 고등학교 A, B에서 조사한 학생들 중 하루 평균 수면 시간이 $7$시간 이상 $8$시간 미만인 학생 수를 각각 $a$, $b$라 할 때, $a-b$의 값은?",
+  "choices": [
+   "$-30$",
+   "$-15$",
+   "$0$",
+   "$15$",
+   "$30$"
+  ],
+  "figure": "images/edu-2018-03-g1-q10-fig.png",
+  "figureWidthMm": 57,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q11",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 11
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-07]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "회전체",
+   "회전체의 단면",
+   "원의 넓이"
+  ],
+  "stem": "그림과 같이 삼각형 ABC의 꼭짓점 A, B, C에서 직선 $l$에 내린 수선의 발을 각각 D, E, F라 할 때, $\\overline{\\mathrm{AD}}=\\overline{\\mathrm{CF}}=4$, $\\overline{\\mathrm{BE}}=6$이다. 삼각형 ABC를 직선 $l$을 회전축으로 하여 $1$회전시킬 때 생기는 회전체를 회전축에 수직인 평면으로 자른 단면의 넓이의 최댓값은?",
+  "choices": [
+   "$14\\pi$",
+   "$16\\pi$",
+   "$18\\pi$",
+   "$20\\pi$",
+   "$22\\pi$"
+  ],
+  "figure": "images/edu-2018-03-g1-q11-fig.png",
+  "figureWidthMm": 30,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q12",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 12
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-16]",
+   "[9수03-15]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "삼각비",
+   "피타고라스 정리",
+   "이등변삼각형"
+  ],
+  "stem": "그림과 같이 $\\overline{\\mathrm{AB}}=\\overline{\\mathrm{AC}}$인 이등변삼각형 ABC의 꼭짓점 C에서 변 AB에 내린 수선의 발을 H라 하자. $\\overline{\\mathrm{AH}}:\\overline{\\mathrm{HB}}=3:2$일 때, 삼각형 BCH에서 $\\tan B$의 값은?",
+  "choices": [
+   "$2$",
+   "$\\frac{9}{4}$",
+   "$\\frac{5}{2}$",
+   "$\\frac{11}{4}$",
+   "$3$"
+  ],
+  "figure": "images/edu-2018-03-g1-q12-fig.png",
+  "figureWidthMm": 47,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q13",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 13
+  },
+  "subject": "중학교",
+  "unit": "확률과 통계",
+  "standards": [
+   "[9수04-06]",
+   "[9수04-05]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "확률",
+   "경우의 수",
+   "삼각형의 넓이"
+  ],
+  "stem": "그림과 같이 한 변의 길이가 $1$인 여러 개의 정사각형으로 이루어진 도형이 있다. 한 개의 주사위를 두 번 던져 첫 번째 나온 눈의 수의 길이만큼 점 A에서 오른쪽 방향으로 이동한 점을 B라 하고, 두 번째 나온 눈의 수의 길이만큼 점 B에서 위쪽 방향으로 이동한 점을 C라 하자. 삼각형 ABC의 넓이가 $15$ 이상이 될 확률은?",
+  "choices": [
+   "$\\frac{1}{36}$",
+   "$\\frac{1}{18}$",
+   "$\\frac{1}{12}$",
+   "$\\frac{1}{9}$",
+   "$\\frac{5}{36}$"
+  ],
+  "figure": "images/edu-2018-03-g1-q13-fig.png",
+  "figureWidthMm": 40,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q14",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 14
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-19]",
+   "[9수03-09]",
+   "[9수03-05]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "접선과 현이 이루는 각",
+   "원주각",
+   "이등변삼각형의 성질"
+  ],
+  "stem": "그림과 같이 원 위의 세 점 A, B, C와 원 밖의 한 점 P에 대하여 직선 PC는 원의 접선이고 세 점 A, B, P는 한 직선 위에 있다. $\\overline{\\mathrm{AB}}=\\overline{\\mathrm{AC}}$, $\\angle \\mathrm{APC}=42^{\\circ}$일 때, $\\angle \\mathrm{CAB}$의 크기는?",
+  "choices": [
+   "$24^{\\circ}$",
+   "$26^{\\circ}$",
+   "$28^{\\circ}$",
+   "$30^{\\circ}$",
+   "$32^{\\circ}$"
+  ],
+  "figure": "images/edu-2018-03-g1-q14-fig.png",
+  "figureWidthMm": 45,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q15",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 15
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "직각삼각형의 합동",
+   "사다리꼴의 넓이"
+  ],
+  "stem": "그림과 같이 $\\angle \\mathrm{B}=\\angle \\mathrm{C}=90^{\\circ}$인 사다리꼴 ABCD의 넓이가 $36$이다. 변 BC의 중점 M에서 변 AD에 내린 수선의 발을 H라 할 때, $\\overline{\\mathrm{BM}}=\\overline{\\mathrm{MH}}=4$이다. 선분 AD의 길이는?",
+  "choices": [
+   "$9$",
+   "$10$",
+   "$11$",
+   "$12$",
+   "$13$"
+  ],
+  "figure": "images/edu-2018-03-g1-q15-fig.png",
+  "figureWidthMm": 44,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q16",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 16
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-13]",
+   "[9수03-11]",
+   "[9수03-09]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "삼각형의 닮음",
+   "평행사변형의 성질",
+   "이등변삼각형",
+   "넓이의 비"
+  ],
+  "stem": "그림과 같이 평행사변형 $\\mathrm{ABCD}$에서 $\\angle \\mathrm{A}$의 이등분선이 변 $\\mathrm{BC}$와 만나는 점을 $\\mathrm{E}$, 변 $\\mathrm{DC}$의 연장선과 만나는 점을 $\\mathrm{F}$라 하자.\n다음은 $\\overline{\\mathrm{AB}} : \\overline{\\mathrm{AD}}=2 : 3$이고 평행사변형 $\\mathrm{ABCD}$의 넓이가 $30$일 때, 삼각형 $\\mathrm{BFE}$의 넓이를 구하는 과정이다.\n$\\overline{\\mathrm{AB}}$ ∥ $\\overline{\\mathrm{DF}}$이므로 $\\angle \\mathrm{DFA}=\\angle \\mathrm{BAF}$\n그러므로 삼각형 $\\mathrm{DAF}$는 $\\overline{\\mathrm{DA}}=\\overline{\\mathrm{DF}}$인 이등변삼각형이다.\n$\\overline{\\mathrm{CF}}=\\overline{\\mathrm{DF}}-\\overline{\\mathrm{DC}}=\\overline{\\mathrm{DA}}-\\overline{\\mathrm{AB}}$이므로\n$\\overline{\\mathrm{CF}}=$ [(가)] $\\times \\overline{\\mathrm{AB}}$\n$\\triangle \\mathrm{ABE}$ ∽ $\\triangle \\mathrm{FCE}$이므로\n$\\overline{\\mathrm{EF}}=$ [(나)] $\\times \\overline{\\mathrm{AF}}$\n$\\overline{\\mathrm{AB}}$ ∥ $\\overline{\\mathrm{DF}}$이므로 삼각형 $\\mathrm{ABF}$의 넓이는 삼각형 $\\mathrm{ABD}$의 넓이와 같다.\n따라서 삼각형 $\\mathrm{BFE}$의 넓이는 [(다)]이다.\n위의 (가), (나), (다)에 들어갈 알맞은 수를 각각 $a$, $b$, $c$라 할 때, $abc$의 값은?",
+  "choices": [
+   "$\\frac{1}{3}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{2}{3}$",
+   "$\\frac{5}{6}$",
+   "$1$"
+  ],
+  "figure": "images/edu-2018-03-g1-q16-fig.png",
+  "figureWidthMm": 41,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q17",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 17
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수01-07]",
+   "[9수01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "제곱근의 성질",
+   "소인수분해",
+   "제곱수"
+  ],
+  "stem": "자연수 $n$에 대하여 $\\sqrt{na}$가 자연수가 되도록 하는 가장 작은 자연수 $a$를 $f(n)$이라 하자. 예를 들면 $f(3)=3$, $f(4)=1$이다. $f(n)=2$인 $300$ 이하의 자연수 $n$의 개수는?",
+  "choices": [
+   "$10$",
+   "$12$",
+   "$14$",
+   "$16$",
+   "$18$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q18",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 18
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-13]",
+   "[9수03-15]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "직각삼각형의 닮음",
+   "피타고라스 정리"
+  ],
+  "stem": "그림과 같이 $\\overline{\\mathrm{AB}}=3a$, $\\overline{\\mathrm{AC}}=2a$이고 $\\angle \\mathrm{C}=90^{\\circ}$인 직각삼각형 $\\mathrm{ABC}$가 있다. 점 $\\mathrm{C}$에서 변 $\\mathrm{AB}$에 내린 수선의 발을 $\\mathrm{D}$, 점 $\\mathrm{D}$에서 변 $\\mathrm{BC}$에 내린 수선의 발을 $\\mathrm{E}$라 할 때, 선분 $\\mathrm{DE}$의 길이가 자연수가 되도록 하는 자연수 $a$의 값 중 가장 작은 수는?",
+  "choices": [
+   "$5$",
+   "$6$",
+   "$7$",
+   "$8$",
+   "$9$"
+  ],
+  "figure": "images/edu-2018-03-g1-q18-fig.png",
+  "figureWidthMm": 47,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q19",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 19
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-14]",
+   "[9수03-11]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "삼각형의 중점을 연결한 선분",
+   "사다리꼴의 중점을 연결한 선분",
+   "직사각형의 성질"
+  ],
+  "stem": "그림과 같이 육각형 $\\mathrm{ABCDEF}$에서 사각형 $\\mathrm{BDEF}$는 둘레의 길이가 $88$인 직사각형이다. 네 변 $\\mathrm{AB}$, $\\mathrm{BC}$, $\\mathrm{CD}$, $\\mathrm{FA}$의 각각의 중점 $\\mathrm{P}$, $\\mathrm{Q}$, $\\mathrm{R}$, $\\mathrm{S}$에 대하여 세 선분 $\\mathrm{CA}$, $\\mathrm{RS}$, $\\mathrm{DF}$가 다음 조건을 만족시킨다.\n(가) $\\overline{\\mathrm{CA}}$ ∥ $\\overline{\\mathrm{RS}}$ ∥ $\\overline{\\mathrm{DF}}$\n(나) $\\overline{\\mathrm{CA}}=38$, $\\overline{\\mathrm{DF}}=32$\n사각형 $\\mathrm{PQRS}$의 둘레의 길이는?",
+  "choices": [
+   "$68$",
+   "$70$",
+   "$72$",
+   "$74$",
+   "$76$"
+  ],
+  "figure": "images/edu-2018-03-g1-q19-fig.png",
+  "figureWidthMm": 46,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q20",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 20
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-14]",
+   "[9수03-09]",
+   "[9수03-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "평행선과 선분의 길이의 비",
+   "이등변삼각형의 성질",
+   "삼각형의 합동"
+  ],
+  "stem": "그림과 같이 삼각형 $\\mathrm{ABC}$에서 $\\angle \\mathrm{A}$의 이등분선이 변 $\\mathrm{BC}$와 만나는 점을 $\\mathrm{D}$라 할 때, $\\overline{\\mathrm{AB}}=\\overline{\\mathrm{AD}}$이다. 점 $\\mathrm{C}$에서 선분 $\\mathrm{AD}$의 연장선에 내린 수선의 발을 $\\mathrm{E}$, 선분 $\\mathrm{CE}$의 연장선과 선분 $\\mathrm{AB}$의 연장선이 만나는 점을 $\\mathrm{F}$라 하자. 점 $\\mathrm{F}$를 지나면서 선분 $\\mathrm{AE}$와 평행한 직선이 선분 $\\mathrm{CB}$의 연장선과 만나는 점을 $\\mathrm{G}$라 할 때, <보기>에서 옳은 것만을 있는 대로 고른 것은?\n<보기>\nㄱ. $\\overline{\\mathrm{BF}}=\\overline{\\mathrm{GF}}$\nㄴ. $\\overline{\\mathrm{DE}}=\\frac{3}{5}\\overline{\\mathrm{BF}}$\nㄷ. $\\overline{\\mathrm{AE}}=\\frac{1}{2}(\\overline{\\mathrm{AB}}+\\overline{\\mathrm{AC}})$",
+  "choices": [
+   "ㄱ",
+   "ㄱ, ㄴ",
+   "ㄱ, ㄷ",
+   "ㄴ, ㄷ",
+   "ㄱ, ㄴ, ㄷ"
+  ],
+  "figure": "images/edu-2018-03-g1-q20-fig.png",
+  "figureWidthMm": 47,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q21",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 21
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-18]",
+   "[9수03-17]",
+   "[9수03-06]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "원의 접선의 성질",
+   "삼각비의 활용",
+   "부채꼴의 중심각과 호"
+  ],
+  "stem": "그림과 같이 반지름의 길이가 $4$이고 중심각의 크기가 $90^{\\circ}$인 부채꼴 $\\mathrm{OAB}$의 호 $\\mathrm{AB}$를 삼등분하여, 점 $\\mathrm{B}$에 가까운 점을 $\\mathrm{P}$라 하자. 세 선분 $\\mathrm{OA}$, $\\mathrm{OB}$, $\\mathrm{AP}$에 모두 접하는 원의 반지름의 길이는?",
+  "choices": [
+   "$\\sqrt{2}$",
+   "$2\\sqrt{3}-2$",
+   "$\\sqrt{3}$",
+   "$2\\sqrt{2}-1$",
+   "$2\\sqrt{3}-1$"
+  ],
+  "figure": "images/edu-2018-03-g1-q21-fig.png",
+  "figureWidthMm": 46,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q22",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 22
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수02-08]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 48,
+  "concepts": [
+   "지수법칙",
+   "거듭제곱의 계산"
+  ],
+  "stem": "$9^2\\times(2^2)^2\\div 3^3$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 23
+  },
+  "subject": "중학교",
+  "unit": "함수",
+  "standards": [
+   "[9수02-16]",
+   "[9수02-15]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 22,
+  "concepts": [
+   "일차함수의 그래프",
+   "기울기와 y절편"
+  ],
+  "stem": "기울기가 $4$이고 점 $(2, 30)$을 지나는 일차함수 그래프의 $y$절편을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 24
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수02-20]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 10,
+  "concepts": [
+   "이차방정식의 활용",
+   "사다리꼴의 넓이"
+  ],
+  "stem": "두 밑변의 길이가 각각 $x$, $x+4$이고 높이가 $x$인 사다리꼴의 넓이가 $120$일 때, $x$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 25
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-15]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 5,
+  "concepts": [
+   "피타고라스 정리",
+   "평행사변형의 넓이"
+  ],
+  "stem": "그림과 같이 $\\overline{\\mathrm{AB}}=4$, $\\overline{\\mathrm{BC}}=6$인 평행사변형 $\\mathrm{ABCD}$의 넓이가 $6\\sqrt{11}$이다. 점 $\\mathrm{A}$에서 변 $\\mathrm{BC}$에 내린 수선의 발을 $\\mathrm{H}$라 할 때, $\\overline{\\mathrm{BH}}^2$을 구하시오. (단, $\\angle \\mathrm{B}$는 예각이다.)",
+  "choices": [],
+  "figure": "images/edu-2018-03-g1-q25-fig.png",
+  "figureWidthMm": 51,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 26
+  },
+  "subject": "중학교",
+  "unit": "함수",
+  "standards": [
+   "[9수02-22]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 16,
+  "concepts": [
+   "이차함수의 그래프",
+   "그래프의 평행이동",
+   "도형의 넓이"
+  ],
+  "stem": "그림과 같이 세 이차함수 $y=-x^2$, $y=-(x+2)^2+4$, $y=-(x+4)^2$의 그래프로 둘러싸인 부분의 넓이를 구하시오.",
+  "choices": [],
+  "figure": "images/edu-2018-03-g1-q26-fig.png",
+  "figureWidthMm": 58,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 27
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-10]",
+   "[9수03-18]",
+   "[9수03-15]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 14,
+  "concepts": [
+   "삼각형의 내심",
+   "내접원과 접선의 길이",
+   "직각삼각형"
+  ],
+  "stem": "그림과 같이 $\\overline{\\mathrm{AB}}=10$, $\\overline{\\mathrm{AC}}=24$, $\\overline{\\mathrm{BC}}=26$인 직각삼각형 $\\mathrm{ABC}$의 내심을 $\\mathrm{I}$라 하자. 점 $\\mathrm{I}$에서 변 $\\mathrm{BC}$에 내린 수선의 발을 $\\mathrm{H}$, 변 $\\mathrm{BC}$의 중점을 $\\mathrm{M}$이라 할 때, 삼각형 $\\mathrm{IHM}$의 넓이를 구하시오.",
+  "choices": [],
+  "figure": "images/edu-2018-03-g1-q27-fig.png",
+  "figureWidthMm": 24,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 28
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-14]",
+   "[9수03-13]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 15,
+  "concepts": [
+   "삼각형의 중점을 연결한 선분",
+   "삼각형의 닮음",
+   "넓이의 비"
+  ],
+  "stem": "그림과 같이 삼각형 $\\mathrm{ABC}$에서 변 $\\mathrm{AB}$의 중점을 $\\mathrm{D}$, 선분 $\\mathrm{BD}$의 중점을 $\\mathrm{E}$, 선분 $\\mathrm{CD}$의 중점을 $\\mathrm{F}$라 하자. 점 $\\mathrm{D}$를 지나고 변 $\\mathrm{BC}$에 평행한 직선이 선분 $\\mathrm{AF}$와 만나는 점을 $\\mathrm{G}$라 하고, 두 선분 $\\mathrm{EG}$, $\\mathrm{DF}$의 교점을 $\\mathrm{H}$라 할 때, 삼각형 $\\mathrm{DBC}$의 넓이는 삼각형 $\\mathrm{DHG}$의 넓이의 $k$배이다. $k$의 값을 구하시오.",
+  "choices": [],
+  "figure": "images/edu-2018-03-g1-q28-fig.png",
+  "figureWidthMm": 50,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 29
+  },
+  "subject": "중학교",
+  "unit": "기하",
+  "standards": [
+   "[9수03-07]",
+   "[9수03-15]",
+   "[9수03-14]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 180,
+  "concepts": [
+   "입체도형의 전개도",
+   "최단 거리",
+   "피타고라스 정리",
+   "삼각형의 무게중심"
+  ],
+  "stem": "그림과 같이 모든 모서리의 길이가 같은 사각뿔 $\\mathrm{ABCDE}$가 있다. 삼각형 $\\mathrm{ACD}$의 무게중심을 $\\mathrm{G}$, 삼각형 $\\mathrm{ADE}$의 무게중심을 $\\mathrm{G}^{\\prime}$이라 하자. 모서리 $\\mathrm{CD}$ 위의 점 $\\mathrm{P}$와 모서리 $\\mathrm{DE}$ 위의 점 $\\mathrm{Q}$에 대하여 $\\overline{\\mathrm{GP}}+\\overline{\\mathrm{PQ}}+\\overline{\\mathrm{QG}^{\\prime}}$의 최솟값이 $30(3\\sqrt{2}+\\sqrt{6})$일 때, 사각뿔 $\\mathrm{ABCDE}$의 한 모서리의 길이를 구하시오.",
+  "choices": [],
+  "figure": "images/edu-2018-03-g1-q29-fig.png",
+  "figureWidthMm": 54,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-03-g1-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 3,
+   "grade": "고1",
+   "no": 30
+  },
+  "subject": "중학교",
+  "unit": "대수",
+  "standards": [
+   "[9수02-04]",
+   "[9수02-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 17,
+  "concepts": [
+   "일차방정식의 활용",
+   "문자를 사용한 식",
+   "자연수의 자릿값"
+  ],
+  "stem": "그림과 같이 $1$부터 $8$까지의 자연수가 적혀 있는 $3$개의 원판을 각각 돌려서 화살표가 가리키는 수를 각각 $a$, $b$, $c$라 할 때, 네 자리의 자연수 $K=a\\times 10^3+b\\times 10^2+8\\times 10+c$이다. $K$의 각 자리의 숫자 $a$, $b$, $8$, $c$ 중 $8$은 $6$으로, $2$는 $8$로 바꾸고 나머지 숫자는 바꾸지 않고 만든 네 자리의 자연수를 $M$이라 하자. $M=3(K+2)$일 때, $a+b+c$의 값을 구하시오. (단, 화살표는 경계선을 가리키지 않는다.)",
+  "choices": [],
+  "figure": "images/edu-2018-03-g1-q30-fig.png",
+  "figureWidthMm": 64,
+  "outOfCurriculum": false
  }
 ]
