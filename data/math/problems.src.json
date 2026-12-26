@@ -173358,5 +173358,1025 @@
   "stem": "실수 전체의 집합에서 미분가능한 함수 $f(x)$에 대하여 곡선 $y=f(x)$ 위의 점 $(t, f(t))$에서의 접선의 $y$절편을 $g(t)$라 하자. 모든 실수 $t$에 대하여\n$(1+t^2)\\{g(t+1)-g(t)\\}=2t$\n이고, $\\int_{0}^{1}f(x)dx=-\\frac{\\ln 10}{4}$, $f(1)=4+\\frac{\\ln 17}{8}$일 때, $2\\{f(4)+f(-4)\\}-\\int_{-4}^{4}f(x)dx$의 값을 구하시오.",
   "choices": [],
   "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q1",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 1,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-02]",
+   "[12대수01-03]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "정수인 지수",
+   "지수법칙"
+  ],
+  "stem": "$24\\times 2^{-3}$의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q2",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 2,
+   "subject": "나형"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-02]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "수열의 극한",
+   "극한의 성질"
+  ],
+  "stem": "$\\lim_{n\\to\\infty}\\frac{2n^2-6}{n^2+n}$의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q3",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 3,
+   "subject": "나형"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-03]"
+  ],
+  "points": 2,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "이항분포",
+   "이항분포의 평균"
+  ],
+  "stem": "확률변수 $X$가 이항분포 $\\mathrm{B}\\left(12, \\frac{1}{3}\\right)$을 따를 때, $\\mathrm{E}(X)$의 값은?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q4",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 4,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "집합과 명제",
+  "standards": [
+   "[10공수2-02-03]",
+   "[10공수2-02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "여집합",
+   "교집합"
+  ],
+  "stem": "전체집합 $U=\\{x \\mid x$는 $10$ 이하의 자연수$\\}$의 두 부분집합\n$A=\\{4, 5, 6, 7, 8\\}$, $B=\\{1, 3, 4, 7, 8, 9\\}$\n에 대하여 집합 $A^{C}\\cap B$의 모든 원소의 합은?",
+  "choices": [
+   "$11$",
+   "$12$",
+   "$13$",
+   "$14$",
+   "$15$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q5",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 5,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "집합과 명제",
+  "standards": [
+   "[10공수2-02-06]",
+   "[10공수2-02-02]",
+   "[10공수1-02-11]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "충분조건",
+   "진리집합의 포함관계",
+   "이차부등식"
+  ],
+  "stem": "실수 $x$에 대한 두 조건\n$p : k\\le x\\le k+3$,\n$q : (x-3)(x-10)\\le 0$\n에 대하여 $p$가 $q$이기 위한 충분조건이 되도록 하는 실수 $k$의 최댓값은?",
+  "choices": [
+   "$4$",
+   "$5$",
+   "$6$",
+   "$7$",
+   "$8$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q6",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 6,
+   "subject": "나형"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-05]",
+   "[12확통02-06]",
+   "[12확통02-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "사건의 독립",
+   "여사건의 확률"
+  ],
+  "stem": "두 사건 $A$와 $B$는 서로 독립이고\n$\\mathrm{P}(A^{C})=\\frac{2}{3}$, $\\mathrm{P}(A\\cap B)=\\frac{1}{12}$\n일 때, $\\mathrm{P}(B)$의 값은? (단, $A^{C}$은 $A$의 여사건이다.)",
+  "choices": [
+   "$\\frac{1}{8}$",
+   "$\\frac{1}{4}$",
+   "$\\frac{3}{8}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{5}{8}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q7",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 7,
+   "subject": "나형"
+  },
+  "subject": "미적분I",
+  "unit": "함수의 극한과 연속",
+  "standards": [
+   "[12미적Ⅰ-01-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "좌극한과 우극한",
+   "함수의 그래프"
+  ],
+  "stem": "함수 $y=f(x)$의 그래프가 그림과 같다.\n$\\lim_{x\\to -1-}f(x)+\\lim_{x\\to 1+}f(x)$의 값은?",
+  "choices": [
+   "$-2$",
+   "$-1$",
+   "$0$",
+   "$1$",
+   "$2$"
+  ],
+  "figure": "images/edu-2018-07-g3-na-q7-fig.png",
+  "figureWidthMm": 52,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q8",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 8,
+   "subject": "나형"
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-02]",
+   "[12미적Ⅰ-02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "미분가능성과 연속성",
+   "미분계수"
+  ],
+  "stem": "함수\n$f(x)=\\begin{cases} x^3-ax+2 & (x\\le 2) \\\\ 5x-2a & (x>2) \\end{cases}$\n가 $x=2$에서 미분가능할 때, 상수 $a$의 값은?",
+  "choices": [
+   "$3$",
+   "$4$",
+   "$5$",
+   "$6$",
+   "$7$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q9",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 9,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "함수와 그래프",
+  "standards": [
+   "[10공수2-03-05]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "무리함수의 그래프",
+   "무리함수의 최대·최소"
+  ],
+  "stem": "함수 $y=-\\sqrt{x+3}+a$가 닫힌 구간 $[-2, 6]$에서 최댓값 $1$, 최솟값 $m$을 갖는다. 두 상수 $a$, $m$의 곱 $am$의 값은?",
+  "choices": [
+   "$4$",
+   "$2$",
+   "$0$",
+   "$-2$",
+   "$-4$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q10",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 10,
+   "subject": "나형"
+  },
+  "subject": "확률과 통계",
+  "unit": "확률",
+  "standards": [
+   "[12확통02-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "조건부확률",
+   "표를 이용한 확률"
+  ],
+  "stem": "어느 역사 동아리 $1$, $2$학년 학생 $32$명을 대상으로 박물관 $\\mathrm{A}$와 박물관 $\\mathrm{B}$에 대한 선호도를 조사하였다. 이 조사에 참여한 학생은 박물관 $\\mathrm{A}$와 박물관 $\\mathrm{B}$ 중 하나를 선택하였고, 각 학생이 선택한 박물관별 인원수는 다음과 같다.\n(단위: 명)\n구분 | $1$학년 | $2$학년 | 합계\n박물관 $\\mathrm{A}$ | $9$ | $15$ | $24$\n박물관 $\\mathrm{B}$ | $6$ | $2$ | $8$\n합계 | $15$ | $17$ | $32$\n이 조사에 참여한 역사 동아리 학생 중에서 임의로 선택한 $1$명이 박물관 $\\mathrm{A}$를 선택한 학생일 때, 이 학생이 $1$학년 학생일 확률은?",
+  "choices": [
+   "$\\frac{3}{8}$",
+   "$\\frac{5}{12}$",
+   "$\\frac{11}{24}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{13}{24}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q11",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 11,
+   "subject": "나형"
+  },
+  "subject": "미적분I",
+  "unit": "적분",
+  "standards": [
+   "[12미적Ⅰ-03-02]",
+   "[12미적Ⅰ-03-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "부정적분",
+   "적분상수"
+  ],
+  "stem": "다항함수 $f(x)$의 도함수 $f'(x)$가\n$f'(x)=3x^2-2x+7$\n이다. $f(1)=0$일 때, $f(2)$의 값은?",
+  "choices": [
+   "$7$",
+   "$8$",
+   "$9$",
+   "$10$",
+   "$11$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q12",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 12,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-05]",
+   "[12대수03-04]",
+   "[10공수1-01-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "여러 가지 수열의 합",
+   "부분분수",
+   "나머지정리"
+  ],
+  "stem": "$n$이 자연수일 때, $x$에 대한 다항식 $x^3+(1-n)x^2+n$을 $x-n$으로 나눈 나머지를 $a_n$이라 하자. $\\sum_{n=1}^{10}\\frac{1}{a_n}$의 값은?",
+  "choices": [
+   "$\\frac{7}{8}$",
+   "$\\frac{8}{9}$",
+   "$\\frac{9}{10}$",
+   "$\\frac{10}{11}$",
+   "$\\frac{11}{12}$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q13",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 13,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-06]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "수열의 귀납적 정의",
+   "이웃하는 항 사이의 관계"
+  ],
+  "stem": "수열 $\\{a_n\\}$은 $a_1=2$, $a_2=3$이고, 모든 자연수 $n$에 대하여\n$a_{n+2}-a_{n+1}+2a_n=5$\n를 만족시킨다. $a_6$의 값은?",
+  "choices": [
+   "$-1$",
+   "$0$",
+   "$1$",
+   "$2$",
+   "$3$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q14",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 14,
+   "subject": "나형"
+  },
+  "subject": "미적분I",
+  "unit": "적분",
+  "standards": [
+   "[12미적Ⅰ-03-06]",
+   "[12미적Ⅰ-03-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "속도와 위치",
+   "정적분의 활용"
+  ],
+  "stem": "원점을 동시에 출발하여 수직선 위를 움직이는 두 점 $\\mathrm{P}$, $\\mathrm{Q}$의 시각 $t$ $(t\\ge 0)$에서의 속도가 각각 $3t^2+6t-6$, $10t-6$이다. 두 점 $\\mathrm{P}$, $\\mathrm{Q}$가 출발 후 $t=a$에서 다시 만날 때, 상수 $a$의 값은?",
+  "choices": [
+   "$1$",
+   "$\\frac{3}{2}$",
+   "$2$",
+   "$\\frac{5}{2}$",
+   "$3$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q15",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 15,
+   "subject": "나형"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-01]",
+   "[10공수1-03-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "같은 것이 있는 순열",
+   "합의 법칙"
+  ],
+  "stem": "한 개의 주사위를 세 번 던져 나오는 눈의 수를 차례로 $a$, $b$, $c$라 하자. $a+b+c=14$를 만족시키는 모든 순서쌍 $(a, b, c)$의 개수는?",
+  "choices": [
+   "$11$",
+   "$12$",
+   "$13$",
+   "$14$",
+   "$15$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q16",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 16,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "함수와 그래프",
+  "standards": [
+   "[10공수2-03-02]",
+   "[10공수2-03-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "합성함수",
+   "합성함수의 그래프",
+   "그래프의 교점"
+  ],
+  "stem": "닫힌 구간 $[0, 2]$에서 정의된 함수 $f(x)=\\begin{cases} 2x & (0 \\leq x < 1) \\\\ -x+3 & (1 \\leq x \\leq 2) \\end{cases}$에 대하여 합성함수 $y=(f \\circ f)(x)$의 그래프와 직선 $y=\\frac{1}{2}x+1$의 교점의 개수는?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "figure": "images/edu-2018-07-g3-na-q16-fig.png",
+  "figureWidthMm": 44,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q17",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 17,
+   "subject": "나형"
+  },
+  "subject": "미적분I",
+  "unit": "적분",
+  "standards": [
+   "[12미적Ⅰ-03-04]",
+   "[12미적Ⅰ-02-09]",
+   "[12미적Ⅰ-02-07]",
+   "[12미적Ⅰ-02-08]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 2,
+  "concepts": [
+   "정적분",
+   "삼차함수의 그래프",
+   "방정식의 실근의 개수",
+   "극대와 극소"
+  ],
+  "stem": "최고차항의 계수가 $1$이고 $f(0)=0$인 삼차함수 $f(x)$가 다음 조건을 만족시킨다.\n(가) $f(2)=f(5)$\n(나) 방정식 $f(x)-p=0$의 서로 다른 실근의 개수가 $2$가 되게 하는 실수 $p$의 최댓값은 $f(2)$이다.\n$\\int_{0}^{2} f(x)dx$의 값은?",
+  "choices": [
+   "$25$",
+   "$28$",
+   "$31$",
+   "$34$",
+   "$37$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q18",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 18,
+   "subject": "나형"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-02]",
+   "[12확통03-01]",
+   "[12확통01-01]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 3,
+  "concepts": [
+   "이산확률변수의 기댓값",
+   "확률분포",
+   "같은 것이 있는 순열"
+  ],
+  "stem": "서로 같은 흰 공 $4$개와 서로 같은 검은 공 $3$개가 들어 있는 주머니에서 임의로 공을 한 개씩 모두 꺼낼 때, 꺼낸 순서대로 $1$부터 $7$까지의 번호를 부여한다. $4$개의 흰 공에 부여된 번호 중 두 번째로 작은 번호를 확률변수 $X$라 할 때, 다음은 $\\mathrm{E}(X)$를 구하는 과정이다.\n공에 번호를 부여하는 모든 경우의 수를 $N$이라 하면 $N$은 서로 같은 흰 공 $4$개와 서로 같은 검은 공 $3$개를 일렬로 나열하는 경우의 수와 같으므로 $N=$ (가) 이고, 확률변수 $X$가 가질 수 있는 값은 $2$, $3$, $4$, $5$이다.\n(ⅰ) $X=2$일 때,\n번호 $2$가 부여된 흰 공 앞에 흰 공 $1$개, 번호 $2$가 부여된 흰 공 뒤에 흰 공 $2$개와 검은 공 $3$개를 나열하는 경우의 수는 $1 \\times \\frac{5!}{2! \\times 3!}$이므로\n$\\mathrm{P}(X=2)=\\frac{10}{N}$\n(ⅱ) $X=3$일 때,\n번호 $3$이 부여된 흰 공 앞에 흰 공 $1$개와 검은 공 $1$개, 번호 $3$이 부여된 흰 공 뒤에 흰 공 $2$개와 검은 공 $2$개를 나열하는 경우의 수는 $2! \\times \\frac{4!}{2! \\times 2!}$이므로\n$\\mathrm{P}(X=3)=\\frac{12}{N}$\n(ⅲ) $X=4$일 때,\n번호 $4$가 부여된 흰 공 앞에 흰 공 $1$개와 검은 공 $2$개, 번호 $4$가 부여된 흰 공 뒤에 흰 공 $2$개와 검은 공 $1$개를 나열하는 경우의 수는 (나) 이므로\n$\\mathrm{P}(X=4)=\\frac{(나)}{N}$\n(ⅳ) $X=5$일 때,\n확률질량함수의 성질에 의하여\n$\\mathrm{P}(X=5)=1-\\{\\mathrm{P}(X=2)+\\mathrm{P}(X=3)+\\mathrm{P}(X=4)\\}$\n따라서 $\\mathrm{E}(X)=\\sum_{k=2}^{5}\\{k \\times \\mathrm{P}(X=k)\\}=$ (다)\n위의 (가), (나), (다)에 알맞은 수를 각각 $a$, $b$, $c$라 할 때, $a+b+5c$의 값은?",
+  "choices": [
+   "$56$",
+   "$58$",
+   "$60$",
+   "$62$",
+   "$64$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q19",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 19,
+   "subject": "나형"
+  },
+  "subject": "미적분II",
+  "unit": "수열의 극한",
+  "standards": [
+   "[12미적Ⅱ-01-05]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "등비급수의 활용",
+   "닮음비와 넓이의 비",
+   "부채꼴의 넓이"
+  ],
+  "stem": "그림과 같이 한 변의 길이가 $4$인 정삼각형 $\\mathrm{A_1B_1C_1}$이 있다. 세 선분 $\\mathrm{B_1C_1}$, $\\mathrm{C_1A_1}$, $\\mathrm{A_1B_1}$의 중점을 각각 $\\mathrm{A_2}$, $\\mathrm{B_2}$, $\\mathrm{C_2}$라 하자. 선분 $\\mathrm{C_1C_2}$를 지름으로 하는 반원의 호와 선분 $\\mathrm{B_2A_2}$의 연장선이 만나는 점을 $\\mathrm{P_1}$, 선분 $\\mathrm{B_1B_2}$를 지름으로 하는 반원의 호와 선분 $\\mathrm{C_2A_2}$의 연장선이 만나는 점을 $\\mathrm{Q_1}$이라 하자. 두 선분 $\\mathrm{C_2A_2}$, $\\mathrm{A_2P_1}$과 호 $\\mathrm{P_1C_2}$로 둘러싸인 영역과 두 선분 $\\mathrm{B_2A_2}$, $\\mathrm{A_2Q_1}$과 호 $\\mathrm{Q_1B_2}$로 둘러싸인 영역에 색칠하여 얻은 그림을 $R_1$이라 하자.\n그림 $R_1$에서 정삼각형 $\\mathrm{A_2B_2C_2}$의 세 변 $\\mathrm{B_2C_2}$, $\\mathrm{C_2A_2}$, $\\mathrm{A_2B_2}$의 중점을 각각 $\\mathrm{A_3}$, $\\mathrm{B_3}$, $\\mathrm{C_3}$이라 하자. 선분 $\\mathrm{C_2C_3}$을 지름으로 하는 반원의 호와 선분 $\\mathrm{B_3A_3}$의 연장선이 만나는 점을 $\\mathrm{P_2}$, 선분 $\\mathrm{B_2B_3}$을 지름으로 하는 반원의 호와 선분 $\\mathrm{C_3A_3}$의 연장선이 만나는 점을 $\\mathrm{Q_2}$라 하자. 두 선분 $\\mathrm{C_3A_3}$, $\\mathrm{A_3P_2}$와 호 $\\mathrm{P_2C_3}$으로 둘러싸인 영역과 두 선분 $\\mathrm{B_3A_3}$, $\\mathrm{A_3Q_2}$와 호 $\\mathrm{Q_2B_3}$으로 둘러싸인 영역에 색칠하여 얻은 그림을 $R_2$라 하자.\n이와 같은 과정을 계속하여 $n$번째 얻은 그림 $R_n$에 색칠되어 있는 부분의 넓이를 $S_n$이라 할 때, $\\lim_{n \\to \\infty} S_n$의 값은?",
+  "choices": [
+   "$\\frac{6\\pi-4\\sqrt{3}}{3}$",
+   "$\\frac{6\\pi-2\\sqrt{3}}{3}$",
+   "$\\frac{6\\pi-\\sqrt{3}}{3}$",
+   "$\\frac{8\\pi-4\\sqrt{3}}{3}$",
+   "$\\frac{8\\pi-2\\sqrt{3}}{3}$"
+  ],
+  "figure": "images/edu-2018-07-g3-na-q19-fig.png",
+  "figureWidthMm": 77,
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q20",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 20,
+   "subject": "나형"
+  },
+  "subject": "미적분I",
+  "unit": "적분",
+  "standards": [
+   "[12미적Ⅰ-03-03]",
+   "[12미적Ⅰ-03-04]",
+   "[12미적Ⅰ-02-07]",
+   "[12미적Ⅰ-02-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 5,
+  "concepts": [
+   "정적분의 성질",
+   "그래프가 y축에 대하여 대칭인 함수",
+   "함수의 증가와 감소"
+  ],
+  "stem": "최고차항의 계수가 $1$인 사차함수 $f(x)$가 모든 실수 $x$에 대하여 $f'(-x)=-f'(x)$를 만족시킨다. $f'(1)=0$, $f(1)=2$일 때, <보기>에서 옳은 것만을 있는 대로 고른 것은?\n<보기>\nㄱ. $f'(-1)=0$\nㄴ. 모든 실수 $k$에 대하여 $\\int_{-k}^{0} f(x)dx=\\int_{0}^{k} f(x)dx$\nㄷ. $0<t<1$인 모든 실수 $t$에 대하여 $\\int_{-t}^{t} f(x)dx<6t$",
+  "choices": [
+   "ㄱ",
+   "ㄷ",
+   "ㄱ, ㄴ",
+   "ㄴ, ㄷ",
+   "ㄱ, ㄴ, ㄷ"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q21",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 21,
+   "subject": "나형"
+  },
+  "subject": "미적분I",
+  "unit": "적분",
+  "standards": [
+   "[12미적Ⅰ-03-04]",
+   "[12미적Ⅰ-03-03]",
+   "[12미적Ⅰ-02-07]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "선택형",
+  "answer": 1,
+  "concepts": [
+   "정적분",
+   "극대와 극소",
+   "절댓값을 포함한 함수"
+  ],
+  "stem": "함수 $f(x)=(x-1)|x-a|$의 극댓값이 $1$일 때, $\\int_{0}^{4} f(x)dx$의 값은? (단, $a$는 상수이다.)",
+  "choices": [
+   "$\\frac{4}{3}$",
+   "$\\frac{3}{2}$",
+   "$\\frac{5}{3}$",
+   "$\\frac{11}{6}$",
+   "$2$"
+  ],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q22",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 22,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "지수함수와 로그함수",
+  "standards": [
+   "[12대수01-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 2,
+  "concepts": [
+   "로그의 성질",
+   "로그의 계산"
+  ],
+  "stem": "$\\log_{6}3+\\log_{6}12$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q23",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 23,
+   "subject": "나형"
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-04]",
+   "[12미적Ⅰ-02-01]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 21,
+  "concepts": [
+   "다항함수의 도함수",
+   "미분계수"
+  ],
+  "stem": "함수 $f(x)=2x^3-3x+1$에 대하여 $f'(2)$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q24",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 24,
+   "subject": "나형"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-03]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 60,
+  "concepts": [
+   "이항정리",
+   "전개식의 계수"
+  ],
+  "stem": "$(2x-1)^6$의 전개식에서 $x^2$의 계수를 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q25",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 25,
+   "subject": "나형"
+  },
+  "subject": "대수",
+  "unit": "수열",
+  "standards": [
+   "[12대수03-02]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "단답형",
+  "answer": 43,
+  "concepts": [
+   "등차수열의 일반항",
+   "등차수열의 합"
+  ],
+  "stem": "등차수열 $\\{a_n\\}$의 첫째항부터 제$n$항까지의 합을 $S_n$이라 하자. $a_2=7$, $S_7-S_5=50$일 때, $a_{11}$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q26",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 26,
+   "subject": "나형"
+  },
+  "subject": "확률과 통계",
+  "unit": "경우의 수",
+  "standards": [
+   "[12확통01-02]",
+   "[10공수1-03-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 84,
+  "concepts": [
+   "중복조합",
+   "조합"
+  ],
+  "stem": "서로 같은 $8$개의 공을 남김없이 서로 다른 $4$개의 상자에 넣으려고 할 때, 빈 상자의 개수가 $1$이 되도록 넣는 경우의 수를 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q27",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 27,
+   "subject": "나형"
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-05]",
+   "[12미적Ⅰ-02-01]",
+   "[12미적Ⅰ-02-04]",
+   "[12미적Ⅰ-01-02]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 20,
+  "concepts": [
+   "미분계수",
+   "접선의 기울기",
+   "함수의 극한의 성질"
+  ],
+  "stem": "최고차항의 계수가 $1$이고 $f(0)=2$인 삼차함수 $f(x)$가 $\\lim_{x \\to 1}\\frac{f(x)-x^2}{x-1}=-2$를 만족시킨다. 곡선 $y=f(x)$ 위의 점 $(3, f(3))$에서의 접선의 기울기를 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q28",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 28,
+   "subject": "나형"
+  },
+  "subject": "확률과 통계",
+  "unit": "통계",
+  "standards": [
+   "[12확통03-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 112,
+  "concepts": [
+   "정규분포의 대칭성",
+   "표준정규분포",
+   "정규분포의 표준화"
+  ],
+  "stem": "확률변수 $X$는 평균이 $m$, 표준편차가 $8$인 정규분포를 따르고, 다음 조건을 만족시킨다.\n(가) $\\mathrm{P}(X \\leq k)+\\mathrm{P}(X \\leq 100+k)=1$\n(나) $\\mathrm{P}(X \\geq 2k)=0.0668$\n$m$의 값을 오른쪽 표준정규분포표를 이용하여 구하시오. (단, $k$는 상수이다.)\n$z$ | $\\mathrm{P}(0 \\leq Z \\leq z)$\n$0.5$ | $0.1915$\n$1.0$ | $0.3413$\n$1.5$ | $0.4332$\n$2.0$ | $0.4772$",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q29",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 29,
+   "subject": "나형"
+  },
+  "subject": "공통수학2",
+  "unit": "집합과 명제",
+  "standards": [
+   "[10공수2-02-02]",
+   "[10공수2-02-01]",
+   "[10공수1-03-03]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 144,
+  "concepts": [
+   "부분집합",
+   "원소의 개수",
+   "조합"
+  ],
+  "stem": "전체집합 $U=\\{2, 2^2, 2^3, 2^4, 2^5, 2^6\\}$의 서로 다른 부분집합을 $A_i$ $(i=1, 2, 3, \\cdots, 64)$라 하자. $n(A_i) \\geq 3$을 만족시키는 모든 집합 $A_i$에 대하여 각 집합의 가장 작은 원소를 모두 더한 값을 구하시오. (단, $n(A)$는 집합 $A$의 원소의 개수이다.)",
+  "choices": [],
+  "outOfCurriculum": false
+ },
+ {
+  "id": "edu-2018-07-g3-na-q30",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2018,
+   "month": 7,
+   "grade": "고3",
+   "no": 30,
+   "subject": "나형"
+  },
+  "subject": "미적분I",
+  "unit": "미분",
+  "standards": [
+   "[12미적Ⅰ-02-09]",
+   "[12미적Ⅰ-02-05]",
+   "[12미적Ⅰ-02-08]",
+   "[12미적Ⅰ-01-03]",
+   "[12대수03-04]"
+  ],
+  "points": 4,
+  "rate": null,
+  "type": "단답형",
+  "answer": 82,
+  "concepts": [
+   "접선의 기울기",
+   "그래프와 직선의 교점의 개수",
+   "함수의 불연속",
+   "절댓값을 포함한 함수의 그래프"
+  ],
+  "stem": "함수 $f(x)=x^3-12x$와 실수 $t$에 대하여 점 $(a, f(a))$를 지나고 기울기가 $t$인 직선이 함수 $y=|f(x)|$의 그래프와 만나는 점의 개수를 $g(t)$라 하자. 함수 $g(t)$가 다음 조건을 만족시킨다.\n함수 $g(t)$가 $t=k$에서 불연속이 되는 $k$의 값 중에서 가장 작은 값은 $0$이다.\n$\\sum_{n=1}^{36} g(n)$의 값을 구하시오.",
+  "choices": [],
+  "outOfCurriculum": false
  }
 ]
