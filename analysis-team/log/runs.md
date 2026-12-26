@@ -325,3 +325,4 @@
 - 2026-12-26T15:26+09:00 · edu-2018-03-g2-ga 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low, 오르빗 opus-medium · cloud
 - 2026-12-26T15:26+09:00 · edu-2018-03-g3-na 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low, 오르빗 opus-medium · cloud
 - 2026-12-26T15:30+09:00 · edu-2018-03-g3-ga 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low, 오르빗 opus-medium · cloud
+- 2026-12-26T15:31+09:00 · edu-2018-04-g3-na 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet, 분류 opus-low(q6 지정값 수정), 오르빗 opus-medium · cloud
