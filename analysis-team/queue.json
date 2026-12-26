@@ -5305,8 +5305,9 @@
     30
    ],
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "doing",
+   "next_no": 1,
+   "owner": "session_01TFRRCm8wCqxE2KnQUC8Yd6"
   },
   {
    "id": "edu-2018-04-g3-na",
@@ -5343,8 +5344,9 @@
     30
    ],
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "doing",
+   "next_no": 1,
+   "owner": "session_01TFRRCm8wCqxE2KnQUC8Yd6"
   },
   {
    "id": "edu-2018-03-g3-na",
