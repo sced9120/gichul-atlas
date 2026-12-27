@@ -5495,8 +5495,8 @@
     30
    ],
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "finished_at": "2026-12-28"
   },
   {
    "id": "edu-2017-11-g2-na",
@@ -5514,8 +5514,8 @@
     30
    ],
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "finished_at": "2026-12-28"
   },
   {
    "id": "edu-2017-11-g1",
@@ -5533,8 +5533,8 @@
     30
    ],
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "finished_at": "2026-12-28"
   },
   {
    "id": "edu-2017-10-g3-ga",
