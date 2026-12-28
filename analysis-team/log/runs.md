@@ -359,3 +359,4 @@
 - 2026-12-29T03:43+09:00 · kice-2018-09-ga 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-medium(그림 폭 4건 지정값 수정) · cloud
 - 2026-12-29T03:50+09:00 · kice-2018-09-na 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-medium(q15 그림 다시 자름·재검수 PASS) · cloud
 - 2026-12-29T03:53+09:00 · edu-2017-09-g2-ga 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-medium(q20 기호 폭 지정값 수정·재검수 PASS) · cloud
+- 2026-12-29T03:55+09:00 · edu-2017-09-g2-na 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium→sonnet-high(q19), 분류 opus-low, 오르빗 opus-medium(q21 지정값 수정·재검수 PASS) · cloud
