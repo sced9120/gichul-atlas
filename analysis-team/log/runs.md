@@ -360,3 +360,5 @@
 - 2026-12-29T03:50+09:00 · kice-2018-09-na 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-medium(q15 그림 다시 자름·재검수 PASS) · cloud
 - 2026-12-29T03:53+09:00 · edu-2017-09-g2-ga 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-medium(q20 기호 폭 지정값 수정·재검수 PASS) · cloud
 - 2026-12-29T03:55+09:00 · edu-2017-09-g2-na 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium→sonnet-high(q19), 분류 opus-low, 오르빗 opus-medium(q21 지정값 수정·재검수 PASS) · cloud
+- 2026-12-29T03:56+09:00 · edu-2017-09-g1 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-medium(q12·q13 지정값 수정·재검수 PASS) · cloud
+- 2026-12-29T03:56+09:00 · 실행 요약(22회) · 시험지 6개 · 추가 180 · 확인 필요 0 · 걸린 시간 18분 · 큐 14개 남음
