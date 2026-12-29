@@ -5685,8 +5685,8 @@
     30
    ],
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "finished_at": "2026-12-30T03:42+09:00"
   },
   {
    "id": "edu-2017-07-g3-na",
@@ -5704,8 +5704,8 @@
     30
    ],
    "count": 30,
-   "status": "todo",
-   "next_no": 1
+   "status": "done",
+   "finished_at": "2026-12-30T03:42+09:00"
   },
   {
    "id": "kice-2018-06-ga",
