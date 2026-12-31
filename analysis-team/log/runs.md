@@ -377,3 +377,4 @@
 - 2026-12-31T03:50+09:00 · edu-2017-03-g2-ga 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-medium · cloud
 - 2026-12-31T03:50+09:00 · 실행 요약(24회) · 시험지 6개 · 추가 179 · 확인 필요 1 · 걸린 시간 13분 · 큐 2개 남음
 - 2027-01-01T03:44+09:00 · edu-2017-03-g1 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium (q13 → medium), 분류 opus-low, 오르빗 opus-medium(q13·q21 재검수 PASS, q11 분류 선생님 확인 거리) · cloud
+- 2027-01-01T03:44+09:00 · edu-2017-03-g2-na 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-medium · cloud
