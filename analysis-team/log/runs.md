@@ -392,3 +392,4 @@
 - 2027-01-02T18:46+09:00 · edu-2016-09-g2-na 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-medium · cloud
 - 2027-01-02T18:49+09:00 · kice-2017-09-ga 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium (q13 → medium), 분류 opus-low, 오르빗 opus-medium(q13 재검수 PASS) · cloud
 - 2027-01-02T18:50+09:00 · kice-2017-09-na 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium (q17·q21·q29 → medium), 분류 opus-low, 오르빗 opus-medium(그림 3건 재검수 PASS) · cloud
+- 2027-01-02T18:50+09:00 · 실행 요약 · 시험지 6개 · 추가 180 · 확인 필요 0 · 걸린 시간 12분 · 큐 176개 남음
