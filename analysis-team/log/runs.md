@@ -379,6 +379,7 @@
 - 2027-01-01T03:44+09:00 · edu-2017-03-g1 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium (q13 → medium), 분류 opus-low, 오르빗 opus-medium(q13·q21 재검수 PASS, q11 분류 선생님 확인 거리) · cloud
 - 2027-01-01T03:44+09:00 · edu-2017-03-g2-na 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-medium · cloud
 - 2027-01-01T03:44+09:00 · 실행 요약 · 시험지 2개 · 추가 60 · 확인 필요 0 · 걸린 시간 5분 · 큐 0개 남음
+- 2027-01-02 · 선생님 결정 · edu-2017-03-g1-q11 계급값 평균 [9수04-02]·교육과정 안 그대로, edu-2017-04-g3-ga-q13 [12미적Ⅱ-02-09] 빼고 [12미적Ⅱ-02-01]·[12미적Ⅰ-02-04]로 추가, 자연수의 분할은 나열로 풀리면 공통수학1 [10공수1-03-01]·교육과정 안(kice-2018-06-ga-q7·kice-2018-06-na-q8·kice-2018-11-na-q8 고침, P·S 기호 문항 edu-2018-03-g3-ga-q24 는 그대로). 세 기준을 classifier.md·legacy-map.md 에 적음
 - 2027-01-02T14:43+09:00 · edu-2016-11-g1 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-medium · cloud
 - 2027-01-02T14:45+09:00 · edu-2016-11-g2-ga 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-medium · cloud
 - 2027-01-02T14:45+09:00 · edu-2016-11-g2-na 1–30 · 추가 30 · 확인 필요 0 · 수준: 전사 sonnet-low/medium, 분류 opus-low, 오르빗 opus-medium · cloud
