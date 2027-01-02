@@ -89,7 +89,7 @@ def key_answers(path: str, want: range, subject: str | None, types: dict, order:
 
 def std_type(no: int, e: dict) -> str:
     """번호로 정해지는 유형. 2015 가·나형·고1·고2(30문항): 1–21 선택, 22–30 단답 / 2022학년도~ 고3: 1–15·23–28 선택."""
-    split = (e.get("range") or [1, 30])[1] <= 22 or (e.get("range") or [1])[0] >= 23 or e["grade"] == "고3" and e.get("subject") not in ("가형", "나형")
+    split = (e.get("range") or [1, 30])[1] <= 22 or (e.get("range") or [1])[0] >= 23 or e["grade"] == "고3" and e.get("subject") not in ("가형", "나형", "A형", "B형")
     if split:
         return "선택형" if no <= 15 or 23 <= no <= 28 else "단답형"
     return "선택형" if no <= 21 else "단답형"
