@@ -186796,10 +186796,10 @@
    "no": 8,
    "subject": "나형"
   },
-  "subject": "확률과 통계",
+  "subject": "공통수학1",
   "unit": "경우의 수",
   "standards": [
-   "[12확통01-02]"
+   "[10공수1-03-01]"
   ],
   "points": 3,
   "rate": null,
@@ -186817,7 +186817,7 @@
    "$8$",
    "$10$"
   ],
-  "outOfCurriculum": true
+  "outOfCurriculum": false
  },
  {
   "id": "kice-2018-11-na-q9",
@@ -199955,10 +199955,10 @@
    "no": 7,
    "subject": "가형"
   },
-  "subject": "확률과 통계",
+  "subject": "공통수학1",
   "unit": "경우의 수",
   "standards": [
-   "[12확통01-02]"
+   "[10공수1-03-01]"
   ],
   "points": 3,
   "rate": null,
@@ -199976,7 +199976,7 @@
    "$9$",
    "$11$"
   ],
-  "outOfCurriculum": true
+  "outOfCurriculum": false
  },
  {
   "id": "kice-2018-06-ga-q8",
@@ -201023,10 +201023,10 @@
    "no": 8,
    "subject": "나형"
   },
-  "subject": "확률과 통계",
+  "subject": "공통수학1",
   "unit": "경우의 수",
   "standards": [
-   "[12확통01-02]"
+   "[10공수1-03-01]"
   ],
   "points": 3,
   "rate": null,
@@ -201044,7 +201044,7 @@
    "$9$",
    "$11$"
   ],
-  "outOfCurriculum": true
+  "outOfCurriculum": false
  },
  {
   "id": "kice-2018-06-na-q9",
@@ -205146,6 +205146,42 @@
    "$11$",
    "$12$"
   ]
+ },
+ {
+  "id": "edu-2017-04-g3-ga-q13",
+  "area": "math",
+  "src": {
+   "org": "edu",
+   "year": 2017,
+   "month": 4,
+   "grade": "고3",
+   "no": 13,
+   "subject": "가형"
+  },
+  "subject": "미적분II",
+  "unit": "미분법",
+  "standards": [
+   "[12미적Ⅱ-02-01]",
+   "[12미적Ⅰ-02-04]"
+  ],
+  "points": 3,
+  "rate": null,
+  "type": "선택형",
+  "answer": 4,
+  "concepts": [
+   "이계도함수",
+   "로그함수의 미분",
+   "곱의 미분법"
+  ],
+  "stem": "함수 $f(x)=12x\\ln x-x^3+2x$에 대하여 $f''(a)=0$인 실수 $a$의 값은?",
+  "choices": [
+   "$\\frac{1}{2}$",
+   "$\\frac{\\sqrt{2}}{2}$",
+   "$1$",
+   "$\\sqrt{2}$",
+   "$2$"
+  ],
+  "outOfCurriculum": false
  },
  {
   "id": "edu-2017-04-g3-ga-q14",
