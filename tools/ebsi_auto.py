@@ -30,7 +30,8 @@ STATE = ROOT / "analysis-team" / "ebsi-backfill.json"
 DOWNLOADER = ROOT / "tools" / "download_ebsi.py"
 GRADE_CODE = {"고1": "01", "고2": "02", "고3": "03"}
 # 제목에서 찾는 선택과목·유형 (긴 것부터)
-SUBJECTS = [("확률과 통계", "확률과통계"), ("확률과통계", "확률과통계"), ("미적분", "미적분"),
+SUBJECTS = [("가형-이산수학", "가형이산"), ("가형-확률과통계", "가형확통"), ("수학A", "A형"), ("수학B", "B형"),
+            ("확률과 통계", "확률과통계"), ("확률과통계", "확률과통계"), ("미적분", "미적분"),
             ("기하", "기하"), ("가형", "가형"), ("나형", "나형")]
 
 
@@ -75,6 +76,8 @@ def inbox_name(it: dict) -> str | None:
         return None
     y, m = ym
     tag = subject_tag(it.get("title", ""))
+    if "예비" in it.get("title", ""):  # 수능 예비시행은 같은 달 학평과 이름이 겹치지 않게
+        tag = f"{tag}예비"
     return f"{y % 100:02d}{m:02d}{g}" + (f"_{tag}" if tag else "")
 
 
